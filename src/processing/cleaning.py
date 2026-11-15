@@ -1,0 +1,1 @@
+"""Pembersihan hasil ekstraksi dokumen."""

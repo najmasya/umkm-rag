@@ -1,0 +1,1 @@
+"""Halaman profil usaha UMKM."""
