@@ -1,0 +1,11 @@
+[project]
+name = "umkm-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "sentence-transformers>=3.4,<6",
+    "streamlit>=1.40,<2",
+    "transformers>=4.48,<5",
+]

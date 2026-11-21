@@ -1,0 +1,11 @@
+{
+  "qdrant_url": "http://127.0.0.1:6334",
+  "ollama_url": "http://127.0.0.1:11435",
+  "embedding": "intfloat/multilingual-e5-small",
+  "embedding_batch_size": 32,
+  "cpu_threads": 4,
+  "generator": "qwen2.5:1.5b",
+  "generator_tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+  "num_ctx": 8192,
+  "num_predict": 512
+}

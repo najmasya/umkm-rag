@@ -1,0 +1,8 @@
+[
+  {
+    "id": "ump-sumbar-2025",
+    "question": "Berapa UMP Sumatera Barat tahun 2025?",
+    "reference": "Menurut chunk di korpus, UMP Sumatera Barat berlaku mulai 1 Januari 2025 sebesar Rp2.811.449,00 per bulan.",
+    "relevant_chunk_ids": ["DOC-383_C0001"]
+  }
+]
