@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-280",
+  "original_filename": "PIP - Penyaluran UMi Pro bagi UMKM Pekalongan 2026.md",
+  "document_title": "PIP - Penyaluran UMi Pro bagi UMKM Pekalongan 2026",
+  "document_type": "Dokumen Panduan/Informasi",
+  "publication_year": "2026",
+  "issuing_institution": "Kemenkop UKM / Lembaga Keuangan",
+  "topic": "Pembiayaan & Permodalan UMKM",
+  "subtopic": "Dokumen Pembiayaan",
+  "status_hukum": "TERHIMPUN",
+  "effective_date": "2026-01-01",
+  "source_path": "corpus/dokumen pembiayaan/PIP - Penyaluran UMi Pro bagi UMKM Pekalongan 2026.md",
+  "markdown_file": "extracted/markdown/PIP - Penyaluran UMi Pro bagi UMKM Pekalongan 2026.md",
+  "json_file": "extracted/json/PIP - Penyaluran UMi Pro bagi UMKM Pekalongan 2026.json",
+  "extraction_method": "PLAINTEXT_MD",
+  "total_pages": 1,
+  "char_count": 888,
+  "chunk_count": 1,
+  "text": "# Penyaluran UMi Pro bagi UMKM Pekalongan\n\nJenis: ringkasan berita resmi Pusat Investasi Pemerintah (PIP), Kementerian Keuangan, 13 Maret 2026.\n\nSumber: https://pip.kemenkeu.go.id/berita/180/salurkan-rp-2625-m-untuk-umkm-pekalongan-pip-dukung-program-priotitas-nasional\n\nPIP melaporkan kerja sama dengan Koperasi Simpan Pinjam Jasa (Kospin Jasa) untuk menyalurkan pembiayaan dengan total plafon Rp262,5 miliar. Pembiayaan itu ditujukan untuk pengembangan usaha mikro di Jawa Tengah dan sekitarnya. Berita tersebut menyebut plafon produk UMi Pro hingga Rp100 juta per debitur dan target sedikitnya 2.625 pelaku usaha mikro. Angka 2.625 adalah target, bukan jumlah penerima yang sudah dilaporkan.\n\nBerita ini memberi contoh bagaimana PIP bekerja sama dengan koperasi untuk memperluas akses modal. PIP juga menyebut pelatihan dan pendampingan sebagai bagian dari dukungan untuk pelaku usaha.",
+  "chunks": [
+    {
+      "chunk_id": "DOC-280_C0001",
+      "doc_id": "DOC-280",
+      "document_title": "PIP - Penyaluran UMi Pro bagi UMKM Pekalongan 2026",
+      "heading_path": "PIP - Penyaluran UMi Pro bagi UMKM Pekalongan 2026 > Pembukaan / Umum",
+      "content": "# Penyaluran UMi Pro bagi UMKM Pekalongan\n\nJenis: ringkasan berita resmi Pusat Investasi Pemerintah (PIP), Kementerian Keuangan, 13 Maret 2026.\n\nSumber: https://pip.kemenkeu.go.id/berita/180/salurkan-rp-2625-m-untuk-umkm-pekalongan-pip-dukung-program-priotitas-nasional\n\nPIP melaporkan kerja sama dengan Koperasi Simpan Pinjam Jasa (Kospin Jasa) untuk menyalurkan pembiayaan dengan total plafon Rp262,5 miliar. Pembiayaan itu ditujukan untuk pengembangan usaha mikro di Jawa Tengah dan sekitarnya. Berita tersebut menyebut plafon produk UMi Pro hingga Rp100 juta per debitur dan target sedikitnya 2.625 pelaku usaha mikro. Angka 2.625 adalah target, bukan jumlah penerima yang sudah dilaporkan.\n\nBerita ini memberi contoh bagaimana PIP bekerja sama dengan koperasi untuk memperluas akses modal. PIP juga menyebut pelatihan dan pendampingan sebagai bagian dari dukungan untuk pelaku usaha.",
+      "token_estimate": 109,
+      "topic": "Pembiayaan & Permodalan UMKM",
+      "status_hukum": "TERHIMPUN",
+      "effective_date": "2026-01-01",
+      "publication_year": "2026",
+      "source_path": "corpus/dokumen pembiayaan/PIP - Penyaluran UMi Pro bagi UMKM Pekalongan 2026.md"
+    }
+  ]
+}

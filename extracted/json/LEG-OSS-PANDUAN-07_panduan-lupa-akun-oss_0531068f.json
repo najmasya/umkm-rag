@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-236",
+  "original_filename": "LEG-OSS-PANDUAN-07_panduan-lupa-akun-oss_0531068f.pdf",
+  "document_title": "LEG-OSS-PANDUAN-07 panduan-lupa-akun-oss 0531068f",
+  "document_type": "Buku Panduan / Petunjuk Teknis",
+  "publication_year": null,
+  "issuing_institution": "Kementerian Investasi/BKPM",
+  "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+  "subtopic": "Panduan",
+  "status_hukum": "TERHIMPUN",
+  "effective_date": null,
+  "source_path": "corpus/Dokumen Legalitas/panduan/LEG-OSS-PANDUAN-07_panduan-lupa-akun-oss_0531068f.pdf",
+  "markdown_file": "extracted/markdown/LEG-OSS-PANDUAN-07_panduan-lupa-akun-oss_0531068f.md",
+  "json_file": "extracted/json/LEG-OSS-PANDUAN-07_panduan-lupa-akun-oss_0531068f.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 3,
+  "char_count": 873,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nPANDUAN LUPA AKUN OSS\nJika Anda lupa nomor ponsel, email dan username untuk masuk ke OSS, silahkan ikuti\nlangkah-langkah di bawah ini:\n1.​ Masuk ke akun anda melalui https://oss.go.id/ , klik MASUK ​\n\n2.​ Klik Butuh Bantuan?\n\n3.​ Klik Lupa Akun.\n\n<!-- Page 2 -->\n4.​ Jawablah pertanyaan “Sudah punya NIB?”\n●​ Jika sudah memiliki NIB maka klik Sudah, jika belum memiliki maka klik Belum.\n●​ Isi Nomor Induk Berusaha (NIB).\n●​ Selanjutnya, masukkan kode captcha yang muncul, klik LANJUT\n\n●​ Jika belum memiliki NIB maka klik Belum.\n●​ Isi Nomor Induk Kewarganegaraan (NIK) pemilik akun yang terdaftar di OSS.\n\n<!-- Page 3 -->\n●​ Selanjutnya, masukkan kode captcha yang muncul, klik LANJUT\n\n5.​ Selanjutnya, akan muncul petunjuk data akun yang terdaftar di OSS mulai dari NIK,\nEmail dan Nomor Ponsel. Silakan masuk dengan email atau nomor ponsel yang\nterdaftar",
+  "chunks": [
+    {
+      "chunk_id": "DOC-236_C0001",
+      "doc_id": "DOC-236",
+      "document_title": "LEG-OSS-PANDUAN-07 panduan-lupa-akun-oss 0531068f",
+      "heading_path": "LEG-OSS-PANDUAN-07 panduan-lupa-akun-oss 0531068f > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nPANDUAN LUPA AKUN OSS\nJika Anda lupa nomor ponsel, email dan username untuk masuk ke OSS, silahkan ikuti\nlangkah-langkah di bawah ini:\n1.​ Masuk ke akun anda melalui https://oss.go.id/ , klik MASUK ​\n\n2.​ Klik Butuh Bantuan?\n\n3.​ Klik Lupa Akun.\n\n<!-- Page 2 -->\n4.​ Jawablah pertanyaan “Sudah punya NIB?”\n●​ Jika sudah memiliki NIB maka klik Sudah, jika belum memiliki maka klik Belum.\n●​ Isi Nomor Induk Berusaha (NIB).\n●​ Selanjutnya, masukkan kode captcha yang muncul, klik LANJUT\n\n●​ Jika belum memiliki NIB maka klik Belum.\n●​ Isi Nomor Induk Kewarganegaraan (NIK) pemilik akun yang terdaftar di OSS.\n\n<!-- Page 3 -->\n●​ Selanjutnya, masukkan kode captcha yang muncul, klik LANJUT\n\n5.​ Selanjutnya, akan muncul petunjuk data akun yang terdaftar di OSS mulai dari NIK,\nEmail dan Nomor Ponsel. Silakan masuk dengan email atau nomor ponsel yang\nterdaftar",
+      "token_estimate": 144,
+      "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+      "status_hukum": "TERHIMPUN",
+      "effective_date": null,
+      "publication_year": null,
+      "source_path": "corpus/Dokumen Legalitas/panduan/LEG-OSS-PANDUAN-07_panduan-lupa-akun-oss_0531068f.pdf"
+    }
+  ]
+}

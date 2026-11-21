@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-232",
+  "original_filename": "LEG-OSS-PANDUAN-03_panduan-pembuatan-nib_6b4fe7cf.pdf",
+  "document_title": "LEG-OSS-PANDUAN-03 panduan-pembuatan-nib 6b4fe7cf",
+  "document_type": "Buku Panduan / Petunjuk Teknis",
+  "publication_year": null,
+  "issuing_institution": "Kementerian Investasi/BKPM",
+  "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+  "subtopic": "Panduan",
+  "status_hukum": "TERHIMPUN",
+  "effective_date": null,
+  "source_path": "corpus/Dokumen Legalitas/panduan/LEG-OSS-PANDUAN-03_panduan-pembuatan-nib_6b4fe7cf.pdf",
+  "markdown_file": "extracted/markdown/LEG-OSS-PANDUAN-03_panduan-pembuatan-nib_6b4fe7cf.md",
+  "json_file": "extracted/json/LEG-OSS-PANDUAN-03_panduan-pembuatan-nib_6b4fe7cf.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 17,
+  "char_count": 1534,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nPANDUAN PEMBUATAN NIB\n1.\nLogin ke Aplikasi OSS “dengan akun UMK”\n2.\nPada beranda, pilih menu “Kelola NIB”\n\n<!-- Page 2 -->\n3.\nSelanjutnya, pilih “Tambah Bidang Usaha”\n\n<!-- Page 3 -->\n4.\nLengkapi Jenis Usaha, Bidang Usaha, Ruang Lingkup Usaha, dan Pilih Bidang\nUsaha yang Sesuai dengan KBLI dan kemudian pilih “Lanjut”\n\n<!-- Page 4 -->\n5.\nSetelah Anda melengkapi data di atas, kemudian lengkapi data Luas Lahan,\nSatuan, dan Modal Usaha. Selanjutnya pilih “Validasi Risiko”\n\n<!-- Page 5 -->\n6.\nSetelah melakukan Validasi Risiko, kemudian lengkapi data “Perizinan Usaha” dan\npilih “Lanjut”\n\n<!-- Page 6 -->\n7.\nLengkapi data mengenai “Lokasi Usaha” dan pilih “Lanjut”\n\n<!-- Page 7 -->\n8.\nPilih “Tambah Produk atau Jasa”\n\n<!-- Page 8 -->\n9.\nSetelah itu, lengkapi data Produk/Jasa dan pilih “Simpan”\n\n<!-- Page 9 -->\n10. Setelah berhasil menyimpan produk, maka terdapat pemberitahuan seperti di bawah\nini dan kemudian pilih “Kembali”\n\n<!-- Page 10 -->\n11. Klik “Simpan”\n\n<!-- Page 11 -->\n12. Setelah data disimpan, maka akan ada keterangan “Data Usaha Anda Berhasil\nDisimpan”\n\n<!-- Page 12 -->\n13. Pada Pengurusan NIB, cari nama usaha yang sudah diajukan tadi. Setelah itu, klik\nusaha tersebut\n\n<!-- Page 13 -->\n14. Klik “Kelola”\n\n<!-- Page 14 -->\n15. Kemudian pilih “Proses Penerbitan NIB”\n\n<!-- Page 15 -->\n16. Klik “Terbitkan”\n\n<!-- Page 16 -->\n17. Pada bagian Pernyataan Mandiri, klik tanda centang “Saya sudah membaca dan\nmenyetujui” dan klik “Simpan”\n\n<!-- Page 17 -->\n18. Tampilan saat NIB sudah berhasil diterbitkan",
+  "chunks": [
+    {
+      "chunk_id": "DOC-232_C0001",
+      "doc_id": "DOC-232",
+      "document_title": "LEG-OSS-PANDUAN-03 panduan-pembuatan-nib 6b4fe7cf",
+      "heading_path": "LEG-OSS-PANDUAN-03 panduan-pembuatan-nib 6b4fe7cf > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nPANDUAN PEMBUATAN NIB\n1.\nLogin ke Aplikasi OSS “dengan akun UMK”\n2.\nPada beranda, pilih menu “Kelola NIB”\n\n<!-- Page 2 -->\n3.\nSelanjutnya, pilih “Tambah Bidang Usaha”\n\n<!-- Page 3 -->\n4.\nLengkapi Jenis Usaha, Bidang Usaha, Ruang Lingkup Usaha, dan Pilih Bidang\nUsaha yang Sesuai dengan KBLI dan kemudian pilih “Lanjut”\n\n<!-- Page 4 -->\n5.\nSetelah Anda melengkapi data di atas, kemudian lengkapi data Luas Lahan,\nSatuan, dan Modal Usaha. Selanjutnya pilih “Validasi Risiko”\n\n<!-- Page 5 -->\n6.\nSetelah melakukan Validasi Risiko, kemudian lengkapi data “Perizinan Usaha” dan\npilih “Lanjut”\n\n<!-- Page 6 -->\n7.\nLengkapi data mengenai “Lokasi Usaha” dan pilih “Lanjut”\n\n<!-- Page 7 -->\n8.\nPilih “Tambah Produk atau Jasa”\n\n<!-- Page 8 -->\n9.\nSetelah itu, lengkapi data Produk/Jasa dan pilih “Simpan”\n\n<!-- Page 9 -->\n10. Setelah berhasil menyimpan produk, maka terdapat pemberitahuan seperti di bawah\nini dan kemudian pilih “Kembali”\n\n<!-- Page 10 -->\n11. Klik “Simpan”\n\n<!-- Page 11 -->\n12. Setelah data disimpan, maka akan ada keterangan “Data Usaha Anda Berhasil\nDisimpan”\n\n<!-- Page 12 -->\n13. Pada Pengurusan NIB, cari nama usaha yang sudah diajukan tadi. Setelah itu, klik\nusaha tersebut\n\n<!-- Page 13 -->\n14. Klik “Kelola”\n\n<!-- Page 14 -->\n15. Kemudian pilih “Proses Penerbitan NIB”\n\n<!-- Page 15 -->\n16. Klik “Terbitkan”\n\n<!-- Page 16 -->\n17. Pada bagian Pernyataan Mandiri, klik tanda centang “Saya sudah membaca dan\nmenyetujui” dan klik “Simpan”\n\n<!-- Page 17 -->\n18. Tampilan saat NIB sudah berhasil diterbitkan",
+      "token_estimate": 253,
+      "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+      "status_hukum": "TERHIMPUN",
+      "effective_date": null,
+      "publication_year": null,
+      "source_path": "corpus/Dokumen Legalitas/panduan/LEG-OSS-PANDUAN-03_panduan-pembuatan-nib_6b4fe7cf.pdf"
+    }
+  ]
+}

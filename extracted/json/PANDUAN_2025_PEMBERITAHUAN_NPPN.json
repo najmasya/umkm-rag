@@ -1,0 +1,48 @@
+{
+  "document_id": "DOC-042",
+  "original_filename": "PANDUAN_2025_PEMBERITAHUAN_NPPN.pdf",
+  "document_title": "Buku Panduan Pemberitahuan Penggunaan NPPN",
+  "document_type": "Panduan / Publikasi DJP",
+  "publication_year": "2025",
+  "issuing_institution": "Direktorat Jenderal Pajak",
+  "topic": "Pencatatan dan Pembukuan",
+  "subtopic": "Pemberitahuan penggunaan NPPN",
+  "status_hukum": "BERLAKU",
+  "effective_date": "2025-03",
+  "source_path": "corpus/pajak/PANDUAN_2025_PEMBERITAHUAN_NPPN.pdf",
+  "markdown_file": "extracted/markdown/PANDUAN_2025_PEMBERITAHUAN_NPPN.md",
+  "json_file": "extracted/json/PANDUAN_2025_PEMBERITAHUAN_NPPN.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 26,
+  "char_count": 3476,
+  "chunk_count": 2,
+  "text": "<!-- Page 1 -->\nwww.pajak.go.id\nPanduan\n#KemenkeuTepercaya\nPemberitahuan\nPenggunaan\nNorma Penghitungan\nPenghasilan Neto (NPPN)\n\n<!-- Page 2 -->\nLOGIN\nSisi\nWajib\nPajak\n\n<!-- Page 3 -->\nKunjungi Coretax DJP, Login\n3\nAkses Coretax melalui\nhttps://coretaxdjp.pajak.go.id/\n1\n2\nMasukan NIK sebagai ID\nPengguna [1]\n(Pastikan NIK dan NPWP sudah\npadan)\nKata Sandi [2]\n(dapat diisi apapun terlebih\ndahulu, Password akan dibuat\npada langkah selanjutnya)\nKode Captcha [3]\nLogin [4]\n3\n4\n\n<!-- Page 4 -->\nKunjungi Coretax DJP, Login\n4\nPilih metode pengiriman\nlink verifikasi dan\npembuatan password.\nWP dapat memilih alamat\nemail atau nomor\nhandphone yang telah\nterdaftar di DJP. [1]\nCentang Pernyataan [2]\nKirim [3]\n1\n2\n3\n\n<!-- Page 5 -->\nBUAT KO* DJP\nSisi\nWajib\nPajak\n*Kode Otorisasi\n\n<!-- Page 6 -->\nBuat Kode Otorisasi DJP\n6\nPilih Modul Portal saya [1]\nPilih Submodul\nPermintaan Kode\nOtorisasi/Sertifikat Elektronik [2]\n1\n2\n\n<!-- Page 7 -->\nBuat Kode Otorisasi DJP\n7\n•\nScroll kebawah pilih Rincian Sertifikat, lalu Pilih Kode Otorisasi DJP [1],\n•\nBuat Passphrase [2], (sebaiknya dicatat agar tidak lupa), passphrase akan digunakan untuk\n•\nmengotorisasi transaksi di Coretax\n•\nKlik Pernyataan [3]\n•\nSimpan\n•\n\n1\n2\n3\n\n<!-- Page 8 -->\nBuat Kode Otorisasi DJP\n8\n•\nPastikan notifikasi “Sertifikat Digital Berhasil Dibuat” [1] muncul pada layar\n•\nUnduh Bukti Tanda Terima [2],\n\n1\n2\n\n<!-- Page 9 -->\nPemberitahan\nPenggunaan NPPN\nSisi\nWajib\nPajak\n\n<!-- Page 10 -->\nPemberitahuan Penggunaan NPPN\n10\nPada halaman awal\nCoretax DJP, Pilih\nModul ”Layanan\nWajib Pajak” [1]\n1\n\n<!-- Page 11 -->\nPemberitahuan Penggunaan NPPN\n11\nPilih submodul\n”Layanan Administrasi” [2]\n2\n\n<!-- Page 12 -->\nPemberitahuan Penggunaan NPPN\n12\nPilih ”Buat Permohonan\nLayanan Administrasi” [3]\n3\n\n<!-- Page 13 -->\nCatatan:\nBapak/Ibu\njuga\nmemanfaatkan\nfitur\ndengan mengetik “NP\nPemberitahuan Penggunaan NPPN\n13\n•\nPilih “AS.04 Pemberitahuan\nPenggunaan NPPN dan\nPembukuan Stelsel Kas” [4]\n•\nKemudian pilih “AS.04-01\nPemberitahuan\nPenggunaan Norma\nPenghitungan Penghasilan\nNeto (NPPN)” [5]\n4\n5\n\n<!-- Page 14 -->\nPemberitahuan Penggunaan NPPN\n14\nPilih Simpan [6]\n6\n\n<!-- Page 15 -->\nPemberitahuan Penggunaan NPPN\n15\nPilih Alur Kasus [7]\n7\n\n<!-- Page 16 -->\nPemberitahuan Penggunaan NPPN\n16\n•\nIsi data [8]\n•\nSetujui pernyataan\nWajib Pajak dengan\nmencentang kotak [9]\n8\n9\n\n<!-- Page 17 -->\nPemberitahuan Penggunaan NPPN\n17\nGulir/scroll ke bawah\nLalu klik Simpan [10]\n10\n\n<!-- Page 18 -->\nPemberitahuan Penggunaan NPPN\n18\nGulir/scroll ke bawah\nLalu klik Create PDF [11]\n11\n\n<!-- Page 19 -->\nPemberitahuan Penggunaan NPPN\n19\nIsi Formulir Dokumen\nLalu Klik Simpan [12]\n12\n\n<!-- Page 20 -->\nPemberitahuan Penggunaan NPPN\n20\n•\nPilih Sign [13] dan\ntandatangani dengan\nsertifikat elektronik\nWajib Pajak (KO DJP)\n•\nKlik Simpan [14]\n13\n14\n\n<!-- Page 21 -->\nPemberitahuan Penggunaan NPPN\n21\n•\nMuncul\nNotifikasi Sukses [15]\n•\nSubmit [16]\n15\n16\n\n<!-- Page 22 -->\nPemberitahuan Penggunaan NPPN\n22\nDokumen hasil\nPenyampaian\nPemberitahuan\nPenggunaan NPPN [17]\n17\n\n<!-- Page 23 -->\nPemberitahuan Penggunaan NPPN\n23\nStatus penggunaan NPPN\noleh WP, yang dapat\ndilihat melalui Modul\n“Portal Saya” [18]\nPilih submodul\n“Profil Saya” [19]\nKemudian pilih\n“Fasilitas Aktif” [20]\n18\n19\n20\n\n<!-- Page 24 -->\nPemberitahuan Penggunaan NPPN\n24\nPastikan BPE sudah\nmasuk pada\n“Daftar Fasilitas saya”\n•\nPilih Modul\n“Layanan Wajib Pajak” [21]\n•\nPilih Submodul\n“Layanan Administrasi” [22]\n•\nKlik “Daftar Fasilitas Saya” [23]\n21\n22\n23\n\n<!-- Page 26 -->\nwww.pajak.go.id",
+  "chunks": [
+    {
+      "chunk_id": "DOC-042_C0001_1",
+      "doc_id": "DOC-042",
+      "document_title": "Buku Panduan Pemberitahuan Penggunaan NPPN",
+      "heading_path": "Buku Panduan Pemberitahuan Penggunaan NPPN > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nwww.pajak.go.id\nPanduan\n#KemenkeuTepercaya\nPemberitahuan\nPenggunaan\nNorma Penghitungan\nPenghasilan Neto (NPPN)\n\n<!-- Page 2 -->\nLOGIN\nSisi\nWajib\nPajak\n\n<!-- Page 3 -->\nKunjungi Coretax DJP, Login\n3\nAkses Coretax melalui\nhttps://coretaxdjp.pajak.go.id/\n1\n2\nMasukan NIK sebagai ID\nPengguna [1]\n(Pastikan NIK dan NPWP sudah\npadan)\nKata Sandi [2]\n(dapat diisi apapun terlebih\ndahulu, Password akan dibuat\npada langkah selanjutnya)\nKode Captcha [3]\nLogin [4]\n3\n4\n\n<!-- Page 4 -->\nKunjungi Coretax DJP, Login\n4\nPilih metode pengiriman\nlink verifikasi dan\npembuatan password.\nWP dapat memilih alamat\nemail atau nomor\nhandphone yang telah\nterdaftar di DJP. [1]\nCentang Pernyataan [2]\nKirim [3]\n1\n2\n3\n\n<!-- Page 5 -->\nBUAT KO* DJP\nSisi\nWajib\nPajak\n*Kode Otorisasi\n\n<!-- Page 6 -->\nBuat Kode Otorisasi DJP\n6\nPilih Modul Portal saya [1]\nPilih Submodul\nPermintaan Kode\nOtorisasi/Sertifikat Elektronik [2]\n1\n2\n\n<!-- Page 7 -->\nBuat Kode Otorisasi DJP\n7\n•\nScroll kebawah pilih Rincian Sertifikat, lalu Pilih Kode Otorisasi DJP [1],\n•\nBuat Passphrase [2], (sebaiknya dicatat agar tidak lupa), passphrase akan digunakan untuk\n•\nmengotorisasi transaksi di Coretax\n•\nKlik Pernyataan [3]\n•\nSimpan\n•\n\n1\n2\n3\n\n<!-- Page 8 -->\nBuat Kode Otorisasi DJP\n8\n•\nPastikan notifikasi “Sertifikat Digital Berhasil Dibuat” [1] muncul pada layar\n•\nUnduh Bukti Tanda Terima [2],\n\n1\n2\n\n<!-- Page 9 -->\nPemberitahan\nPenggunaan NPPN\nSisi\nWajib\nPajak\n\n<!-- Page 10 -->\nPemberitahuan Penggunaan NPPN\n10\nPada halaman awal\nCoretax DJP, Pilih\nModul ”Layanan\nWajib Pajak” [1]\n1\n\n<!-- Page 11 -->\nPemberitahuan Penggunaan NPPN\n11\nPilih submodul\n”Layanan Administrasi” [2]\n2\n\n<!-- Page 12 -->\nPemberitahuan Penggunaan NPPN\n12\nPilih ”Buat Permohonan\nLayanan Administrasi” [3]\n3\n\n<!-- Page 13 -->\nCatatan:\nBapak/Ibu\njuga\nmemanfaatkan\nfitur\ndengan mengetik “NP\nPemberitahuan Penggunaan NPPN\n13\n•\nPilih “AS.04 Pemberitahuan\nPenggunaan NPPN dan\nPembukuan Stelsel Kas” [4]\n•\nKemudian pilih “AS.04-01\nPemberitahuan\nPenggunaan Norma\nPenghitungan Penghasilan\nNeto (NPPN)” [5]\n4\n5\n\n<!-- Page 14 -->\nPemberitahuan Penggunaan NPPN\n14\nPilih Simpan [6]\n6\n\n<!-- Page 15 -->\nPemberitahuan Penggunaan NPPN\n15\nPilih Alur Kasus [7]\n7\n\n<!-- Page 16 -->\nPemberitahuan Penggunaan NPPN\n16\n•\nIsi data [8]\n•\nSetujui pernyataan\nWajib Pajak dengan\nmencentang kotak [9]\n8\n9\n\n<!-- Page 17 -->\nPemberitahuan Penggunaan NPPN\n17\nGulir/scroll ke bawah\nLalu klik Simpan [10]\n10\n\n<!-- Page 18 -->\nPemberitahuan Penggunaan NPPN\n18\nGulir/scroll ke bawah\nLalu klik Create PDF [11]\n11\n\n<!-- Page 19 -->\nPemberitahuan Penggunaan NPPN\n19\nIsi Formulir Dokumen\nLalu Klik Simpan [12]\n12\n\n<!-- Page 20 -->\nPemberitahuan Penggunaan NPPN\n20\n•\nPilih Sign [13] dan\ntandatangani dengan\nsertifikat elektronik\nWajib Pajak (KO DJP)\n•\nKlik Simpan [14]\n13\n14\n\n<!-- Page 21 -->\nPemberitahuan Penggunaan NPPN\n21\n•\nMuncul\nNotifikasi Sukses [15]\n•\nSubmit [16]\n15\n16\n\n<!-- Page 22 -->\nPemberitahuan Penggunaan NPPN\n22\nDokumen hasil\nPenyampaian\nPemberitahuan\nPenggunaan NPPN [17]\n17",
+      "token_estimate": 479,
+      "topic": "Pencatatan dan Pembukuan",
+      "status_hukum": "BERLAKU",
+      "effective_date": "2025-03",
+      "publication_year": "2025",
+      "source_path": "corpus/pajak/PANDUAN_2025_PEMBERITAHUAN_NPPN.pdf"
+    },
+    {
+      "chunk_id": "DOC-042_C0001_2",
+      "doc_id": "DOC-042",
+      "document_title": "Buku Panduan Pemberitahuan Penggunaan NPPN",
+      "heading_path": "Buku Panduan Pemberitahuan Penggunaan NPPN > Pembukaan / Umum",
+      "content": "<!-- Page 23 -->\nPemberitahuan Penggunaan NPPN\n23\nStatus penggunaan NPPN\noleh WP, yang dapat\ndilihat melalui Modul\n“Portal Saya” [18]\nPilih submodul\n“Profil Saya” [19]\nKemudian pilih\n“Fasilitas Aktif” [20]\n18\n19\n20\n\n<!-- Page 24 -->\nPemberitahuan Penggunaan NPPN\n24\nPastikan BPE sudah\nmasuk pada\n“Daftar Fasilitas saya”\n•\nPilih Modul\n“Layanan Wajib Pajak” [21]\n•\nPilih Submodul\n“Layanan Administrasi” [22]\n•\nKlik “Daftar Fasilitas Saya” [23]\n21\n22\n23\n\n<!-- Page 26 -->\nwww.pajak.go.id",
+      "token_estimate": 77,
+      "topic": "Pencatatan dan Pembukuan",
+      "status_hukum": "BERLAKU",
+      "effective_date": "2025-03",
+      "publication_year": "2025",
+      "source_path": "corpus/pajak/PANDUAN_2025_PEMBERITAHUAN_NPPN.pdf"
+    }
+  ]
+}

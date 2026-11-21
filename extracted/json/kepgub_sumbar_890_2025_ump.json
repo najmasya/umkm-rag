@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-383",
+  "original_filename": "kepgub_sumbar_890_2025_ump.pdf",
+  "document_title": "Keputusan Gubernur Sumatera Barat Penetapan Upah Minimum (Kepgub Sumbar 890 2025 Ump)",
+  "document_type": "Keputusan Gubernur",
+  "publication_year": 2025,
+  "issuing_institution": "Pemerintah Provinsi Sumatera Barat",
+  "topic": "Ketenagakerjaan",
+  "subtopic": "Pengupahan & UMK",
+  "status_hukum": "BERLAKU",
+  "effective_date": "2025-01-01",
+  "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/sumatera_barat/kepgub_sumbar_890_2025_ump.pdf",
+  "markdown_file": "extracted/markdown/kepgub_sumbar_890_2025_ump.md",
+  "json_file": "extracted/json/kepgub_sumbar_890_2025_ump.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 1,
+  "char_count": 983,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nMenimbang :\na. bahwa untuk menjaga stabilitas daya beli pekerja dan produktivitas usaha di Sumatera Barat;\nb. bahwa Dewan Pengupahan Daerah Provinsi Sumatera Barat telah memberikan saran dan\npertimbangan penyesuaian UMP.\nMengingat :\n1. Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Perppu Cipta Kerja;\n3. Peraturan Pemerintah Nomor 36 Tahun 2021 jo PP Nomor 51 Tahun 2023 tentang Pengupahan.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Upah Minimum Provinsi Sumatera Barat Tahun 2025 sebesar Rp2.811.449,00 (dua juta\ndelapan ratus sebelas ribu empat ratus empat puluh sembilan rupiah) per bulan.\nKEDUA :\nUpah Minimum Provinsi berlaku bagi pekerja/buruh dengan masa kerja kurang dari 1 (satu) tahun.\nKETIGA :\nPengusaha dilarang membayar upah lebih rendah dari Upah Minimum Provinsi sebagaimana dimaksud\ndalam Diktum KESATU.\nKEEMPAT :\nKeputusan ini berlaku terhitung mulai tanggal 1 Januari 2025.",
+  "chunks": [
+    {
+      "chunk_id": "DOC-383_C0001",
+      "doc_id": "DOC-383",
+      "document_title": "Keputusan Gubernur Sumatera Barat Penetapan Upah Minimum (Kepgub Sumbar 890 2025 Ump)",
+      "heading_path": "Keputusan Gubernur Sumatera Barat Penetapan Upah Minimum (Kepgub Sumbar 890 2025 Ump) > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nMenimbang :\na. bahwa untuk menjaga stabilitas daya beli pekerja dan produktivitas usaha di Sumatera Barat;\nb. bahwa Dewan Pengupahan Daerah Provinsi Sumatera Barat telah memberikan saran dan\npertimbangan penyesuaian UMP.\nMengingat :\n1. Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Perppu Cipta Kerja;\n3. Peraturan Pemerintah Nomor 36 Tahun 2021 jo PP Nomor 51 Tahun 2023 tentang Pengupahan.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Upah Minimum Provinsi Sumatera Barat Tahun 2025 sebesar Rp2.811.449,00 (dua juta\ndelapan ratus sebelas ribu empat ratus empat puluh sembilan rupiah) per bulan.\nKEDUA :\nUpah Minimum Provinsi berlaku bagi pekerja/buruh dengan masa kerja kurang dari 1 (satu) tahun.\nKETIGA :\nPengusaha dilarang membayar upah lebih rendah dari Upah Minimum Provinsi sebagaimana dimaksud\ndalam Diktum KESATU.\nKEEMPAT :\nKeputusan ini berlaku terhitung mulai tanggal 1 Januari 2025.",
+      "token_estimate": 145,
+      "topic": "Ketenagakerjaan",
+      "status_hukum": "BERLAKU",
+      "effective_date": "2025-01-01",
+      "publication_year": 2025,
+      "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/sumatera_barat/kepgub_sumbar_890_2025_ump.pdf"
+    }
+  ]
+}

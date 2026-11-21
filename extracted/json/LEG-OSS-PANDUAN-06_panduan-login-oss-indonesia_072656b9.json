@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-235",
+  "original_filename": "LEG-OSS-PANDUAN-06_panduan-login-oss-indonesia_072656b9.pdf",
+  "document_title": "LEG-OSS-PANDUAN-06 panduan-login-oss-indonesia 072656b9",
+  "document_type": "Buku Panduan / Petunjuk Teknis",
+  "publication_year": null,
+  "issuing_institution": "Kementerian Investasi/BKPM",
+  "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+  "subtopic": "Panduan",
+  "status_hukum": "TERHIMPUN",
+  "effective_date": null,
+  "source_path": "corpus/Dokumen Legalitas/panduan/LEG-OSS-PANDUAN-06_panduan-login-oss-indonesia_072656b9.pdf",
+  "markdown_file": "extracted/markdown/LEG-OSS-PANDUAN-06_panduan-login-oss-indonesia_072656b9.md",
+  "json_file": "extracted/json/LEG-OSS-PANDUAN-06_panduan-login-oss-indonesia_072656b9.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 6,
+  "char_count": 412,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nPANDUAN LOGIN OSS INDONESIA\n1.\nInstall Aplikasi OSS Indonesia\n\n<!-- Page 2 -->\n2.\nBuka Aplikasi OSS Indonesia dan pilih “Lanjut”\n\n<!-- Page 3 -->\n3.\nSelanjutnya, klik “Mulai”\n\n<!-- Page 4 -->\n4.\nKemudian, pilih “Masuk”\n\n<!-- Page 5 -->\n5.\nMasuk menggunakan Nomor Ponsel, Email, Username/NIB beserta password yang\nsesuai. Selanjutnya klik “Masuk”\n\n<!-- Page 6 -->\n6.\nTampilan saat berhasil “Login”",
+  "chunks": [
+    {
+      "chunk_id": "DOC-235_C0001",
+      "doc_id": "DOC-235",
+      "document_title": "LEG-OSS-PANDUAN-06 panduan-login-oss-indonesia 072656b9",
+      "heading_path": "LEG-OSS-PANDUAN-06 panduan-login-oss-indonesia 072656b9 > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nPANDUAN LOGIN OSS INDONESIA\n1.\nInstall Aplikasi OSS Indonesia\n\n<!-- Page 2 -->\n2.\nBuka Aplikasi OSS Indonesia dan pilih “Lanjut”\n\n<!-- Page 3 -->\n3.\nSelanjutnya, klik “Mulai”\n\n<!-- Page 4 -->\n4.\nKemudian, pilih “Masuk”\n\n<!-- Page 5 -->\n5.\nMasuk menggunakan Nomor Ponsel, Email, Username/NIB beserta password yang\nsesuai. Selanjutnya klik “Masuk”\n\n<!-- Page 6 -->\n6.\nTampilan saat berhasil “Login”",
+      "token_estimate": 68,
+      "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+      "status_hukum": "TERHIMPUN",
+      "effective_date": null,
+      "publication_year": null,
+      "source_path": "corpus/Dokumen Legalitas/panduan/LEG-OSS-PANDUAN-06_panduan-login-oss-indonesia_072656b9.pdf"
+    }
+  ]
+}

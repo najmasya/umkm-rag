@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-352",
+  "original_filename": "kepgub_babel_189_2025_umk.pdf",
+  "document_title": "Keputusan Gubernur Bangka Belitung Penetapan Upah Minimum (Kepgub Babel 189 2025 Umk)",
+  "document_type": "Keputusan Gubernur",
+  "publication_year": 2025,
+  "issuing_institution": "Pemerintah Provinsi Bangka Belitung",
+  "topic": "Ketenagakerjaan",
+  "subtopic": "Pengupahan & UMK",
+  "status_hukum": "BERLAKU",
+  "effective_date": "2025-01-01",
+  "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/bangka_belitung/kepgub_babel_189_2025_umk.pdf",
+  "markdown_file": "extracted/markdown/kepgub_babel_189_2025_umk.md",
+  "json_file": "extracted/json/kepgub_babel_189_2025_umk.json",
+  "extraction_method": "PDFPLUMBER_TABLE_AWARE",
+  "total_pages": 2,
+  "char_count": 1247,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nMenimbang :\na. bahwa untuk memberikan kepastian hukum penetapan upah minimum pada kabupaten dan kota\ndi Bangka Belitung;\nb. bahwa usulan Bupati dan Walikota se-Provinsi Kepulauan Bangka Belitung telah diverifikasi.\nMengingat :\n1. Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Cipta Kerja;\n3. Peraturan Pemerintah Nomor 51 Tahun 2023 tentang Pengupahan.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Besaran Upah Minimum Kabupaten/Kota di Provinsi Kepulauan Bangka Belitung Tahun\n2025 sebagaimana Lampiran.\nKEDUA :\nPengusaha dilarang memberikan upah di bawah batas minimum yang ditetapkan.\nKETIGA :\nKeputusan ini mulai berlaku pada tanggal 1 Januari 2025.\n\n<!-- Page 2 -->\nLAMPIRAN KEPUTUSAN GUBERNUR KEPULAUAN BANGKA BELITUNG\nBESARAN UPAH MINIMUM KABUPATEN/KOTA TAHUN 2025\n\n| No | Kabupaten / Kota | Besaran UMK 2025 (Rp) |\n| --- | --- | --- |\n| 1 | Kota Pangkalpinang | Rp3.720.000,00 |\n| 2 | Kabupaten Bangka | Rp3.655.000,00 |\n| 3 | Kabupaten Bangka Barat | Rp3.640.000,00 |\n| 4 | Kabupaten Bangka Tengah | Rp3.640.000,00 |\n| 5 | Kabupaten Bangka Selatan | Rp3.640.000,00 |\n| 6 | Kabupaten Belitung | Rp3.640.000,00 |\n| 7 | Kabupaten Belitung Timur | Rp3.640.000,00 |",
+  "chunks": [
+    {
+      "chunk_id": "DOC-352_C0001",
+      "doc_id": "DOC-352",
+      "document_title": "Keputusan Gubernur Bangka Belitung Penetapan Upah Minimum (Kepgub Babel 189 2025 Umk)",
+      "heading_path": "Keputusan Gubernur Bangka Belitung Penetapan Upah Minimum (Kepgub Babel 189 2025 Umk) > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nMenimbang :\na. bahwa untuk memberikan kepastian hukum penetapan upah minimum pada kabupaten dan kota\ndi Bangka Belitung;\nb. bahwa usulan Bupati dan Walikota se-Provinsi Kepulauan Bangka Belitung telah diverifikasi.\nMengingat :\n1. Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Cipta Kerja;\n3. Peraturan Pemerintah Nomor 51 Tahun 2023 tentang Pengupahan.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Besaran Upah Minimum Kabupaten/Kota di Provinsi Kepulauan Bangka Belitung Tahun\n2025 sebagaimana Lampiran.\nKEDUA :\nPengusaha dilarang memberikan upah di bawah batas minimum yang ditetapkan.\nKETIGA :\nKeputusan ini mulai berlaku pada tanggal 1 Januari 2025.\n\n<!-- Page 2 -->\nLAMPIRAN KEPUTUSAN GUBERNUR KEPULAUAN BANGKA BELITUNG\nBESARAN UPAH MINIMUM KABUPATEN/KOTA TAHUN 2025\n\n| No | Kabupaten / Kota | Besaran UMK 2025 (Rp) |\n| --- | --- | --- |\n| 1 | Kota Pangkalpinang | Rp3.720.000,00 |\n| 2 | Kabupaten Bangka | Rp3.655.000,00 |\n| 3 | Kabupaten Bangka Barat | Rp3.640.000,00 |\n| 4 | Kabupaten Bangka Tengah | Rp3.640.000,00 |\n| 5 | Kabupaten Bangka Selatan | Rp3.640.000,00 |\n| 6 | Kabupaten Belitung | Rp3.640.000,00 |\n| 7 | Kabupaten Belitung Timur | Rp3.640.000,00 |",
+      "token_estimate": 200,
+      "topic": "Ketenagakerjaan",
+      "status_hukum": "BERLAKU",
+      "effective_date": "2025-01-01",
+      "publication_year": 2025,
+      "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/bangka_belitung/kepgub_babel_189_2025_umk.pdf"
+    }
+  ]
+}
