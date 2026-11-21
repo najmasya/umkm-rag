@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-297",
+  "original_filename": "PANGAN-002.json",
+  "document_title": "PANGAN-002",
+  "document_type": "Dokumen Panduan/Informasi",
+  "publication_year": null,
+  "issuing_institution": "Badan Pangan Nasional / Kementan",
+  "topic": "Standar & Pangan Olahan",
+  "subtopic": " Meta",
+  "status_hukum": "TERHIMPUN",
+  "effective_date": null,
+  "source_path": "corpus/pangan/_meta/PANGAN-002.json",
+  "markdown_file": "extracted/markdown/PANGAN-002.md",
+  "json_file": "extracted/json/PANGAN-002.json",
+  "extraction_method": "PLAINTEXT_JSON",
+  "total_pages": 1,
+  "char_count": 1857,
+  "chunk_count": 1,
+  "text": "{\n\"document id\": \"PANGAN-002\",\n\"title\": \"Jenis Pangan yang Wajib dan Tidak Wajib Mengurus SPP-IRT\",\n\"institution\": \"Badan POM\",\n\"document type\": \"artikel\",\n\"domain\": \"perizinan produk pangan\",\n\"document number\": \"\",\n\"year\": \"2026\",\n\"published date\": \"2026-04-10\",\n\"effective date\": \"\",\n\"status\": \"berlaku\",\n\"status note\": \"Dokumen non-regulasi; halaman aktif\",\n\"status source text\": \"\",\n\"is duplicate\": \"tidak\",\n\"duplicate of\": \"\",\n\"supersedes document id\": \"\",\n\"superseded by\": \"\",\n\"source url\": \"https://indramayu.pom.go.id/berita/jenis-pangan-yang-wajib-dan-tidak-wajib-mengurus-spp-irt\",\n\"metadata page url\": \"https://indramayu.pom.go.id/berita/jenis-pangan-yang-wajib-dan-tidak-wajib-mengurus-spp-irt\",\n\"resolved url\": \"https://indramayu.pom.go.id/berita/jenis-pangan-yang-wajib-dan-tidak-wajib-mengurus-spp-irt\",\n\"accessed at\": \"2026-11-19T08:49:38+00:00\",\n\"http status\": 200,\n\"content type\": \"text/html; charset=UTF-8\",\n\"file path\": \"data/raw/pangan/artikel/PANGAN-002 jenis-pangan-yang-wajib-dan-tidak-wajib-mengurus-spp-irt e7b72307.html\",\n\"text path\": \"\",\n\"file hash sha256\": \"e7b72307e6089e0673f2e034dac90ea79224091c1f6f9c3dd02683ca091c427e\",\n\"file size bytes\": 48735,\n\"language\": \"id\",\n\"verification status\": \"verified primary\",\n\"kbli version\": \"\",\n\"notes\": \"Fase 1 | Judul halaman: Berita | Loka POM di Kabupaten Indramayu\",\n\"umkm relevance\": \"direct\",\n\"umkm evidence\": \"Bagi pelaku usaha mikro dan kecil, memahami kategori produk menjadi langkah penting agar tidak salah dalam mengajukan izin edar.\",\n\"rights status\": \"government\",\n\"usage note\": \"Sumber pemerintah; kutip dengan atribusi.\",\n\"author\": \"Brandoctors\",\n\"isbn\": \"\",\n\"publisher\": \"Badan POM\",\n\"source kind\": \"external\",\n\"note\": \"Metadata direkam otomatis dari halaman resmi; status keberlakuan mengikuti sumber primer dan wajib diverifikasi ulang sebelum digunakan untuk jawaban.\"\n}",
+  "chunks": [
+    {
+      "chunk_id": "DOC-297_C0001",
+      "doc_id": "DOC-297",
+      "document_title": "PANGAN-002",
+      "heading_path": "PANGAN-002 > Pembukaan / Umum",
+      "content": "{\n\"document id\": \"PANGAN-002\",\n\"title\": \"Jenis Pangan yang Wajib dan Tidak Wajib Mengurus SPP-IRT\",\n\"institution\": \"Badan POM\",\n\"document type\": \"artikel\",\n\"domain\": \"perizinan produk pangan\",\n\"document number\": \"\",\n\"year\": \"2026\",\n\"published date\": \"2026-04-10\",\n\"effective date\": \"\",\n\"status\": \"berlaku\",\n\"status note\": \"Dokumen non-regulasi; halaman aktif\",\n\"status source text\": \"\",\n\"is duplicate\": \"tidak\",\n\"duplicate of\": \"\",\n\"supersedes document id\": \"\",\n\"superseded by\": \"\",\n\"source url\": \"https://indramayu.pom.go.id/berita/jenis-pangan-yang-wajib-dan-tidak-wajib-mengurus-spp-irt\",\n\"metadata page url\": \"https://indramayu.pom.go.id/berita/jenis-pangan-yang-wajib-dan-tidak-wajib-mengurus-spp-irt\",\n\"resolved url\": \"https://indramayu.pom.go.id/berita/jenis-pangan-yang-wajib-dan-tidak-wajib-mengurus-spp-irt\",\n\"accessed at\": \"2026-11-19T08:49:38+00:00\",\n\"http status\": 200,\n\"content type\": \"text/html; charset=UTF-8\",\n\"file path\": \"data/raw/pangan/artikel/PANGAN-002 jenis-pangan-yang-wajib-dan-tidak-wajib-mengurus-spp-irt e7b72307.html\",\n\"text path\": \"\",\n\"file hash sha256\": \"e7b72307e6089e0673f2e034dac90ea79224091c1f6f9c3dd02683ca091c427e\",\n\"file size bytes\": 48735,\n\"language\": \"id\",\n\"verification status\": \"verified primary\",\n\"kbli version\": \"\",\n\"notes\": \"Fase 1 | Judul halaman: Berita | Loka POM di Kabupaten Indramayu\",\n\"umkm relevance\": \"direct\",\n\"umkm evidence\": \"Bagi pelaku usaha mikro dan kecil, memahami kategori produk menjadi langkah penting agar tidak salah dalam mengajukan izin edar.\",\n\"rights status\": \"government\",\n\"usage note\": \"Sumber pemerintah; kutip dengan atribusi.\",\n\"author\": \"Brandoctors\",\n\"isbn\": \"\",\n\"publisher\": \"Badan POM\",\n\"source kind\": \"external\",\n\"note\": \"Metadata direkam otomatis dari halaman resmi; status keberlakuan mengikuti sumber primer dan wajib diverifikasi ulang sebelum digunakan untuk jawaban.\"\n}",
+      "token_estimate": 183,
+      "topic": "Standar & Pangan Olahan",
+      "status_hukum": "TERHIMPUN",
+      "effective_date": null,
+      "publication_year": null,
+      "source_path": "corpus/pangan/_meta/PANGAN-002.json"
+    }
+  ]
+}

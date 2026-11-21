@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-070",
+  "original_filename": "PANDUAN_LAYANAN_PAJAK_NPPN.html",
+  "document_title": "Panduan Layanan Pajak DJP - Pemberitahuan Penggunaan Norma Penghitungan Penghasilan Neto (NPPN)",
+  "document_type": "Halaman Panduan Resmi DJP (HTML)",
+  "publication_year": "2025",
+  "issuing_institution": "Direktorat Jenderal Pajak",
+  "topic": "Pencatatan dan Pembukuan",
+  "subtopic": "Pemberitahuan NPPN & pembukuan stelsel kas; dasar hukum PMK 81/2024",
+  "status_hukum": "BERLAKU",
+  "effective_date": "PERLU_VERIFIKASI",
+  "source_path": "corpus/pajak/PANDUAN_LAYANAN_PAJAK_NPPN.html",
+  "markdown_file": "extracted/markdown/PANDUAN_LAYANAN_PAJAK_NPPN.md",
+  "json_file": "extracted/json/PANDUAN_LAYANAN_PAJAK_NPPN.json",
+  "extraction_method": "BEAUTIFULSOUP_HTML",
+  "total_pages": 1,
+  "char_count": 1664,
+  "chunk_count": 1,
+  "text": "Pendaftaran Wajib Pajak\n# Pemberitahuan Penggunaan Norma Penghitungan Penghasilan Neto (NPPN)\n## Informasi Umum\n1. Norma Penghitungan Penghasilan Neto adalah pedoman untuk menentukan besarnya penghasilan neto yang dibuat dan disempurnakan secara terus menerus serta diterbitkan oleh Direktur Jenderal Pajak sebagaimana diatur dalam Pasal 14 Undang-Undang Pajak Penghasilan. (PMK 81 Tahun 2024)\n2. Pemberitahuan harus disampaikan dalam jangka waktu 3 (tiga) bulan pertama dari Tahun Pajak yang bersangkutan.\n3. Dalam hal Wajib Pajak baru terdaftar pada Tahun Pajak yang bersangkutan, pemberitahuan dilakukan paling lambat:\na. pada 3 (tiga) bulan sejak saat terdaftar; atau\nb. pada akhir Tahun Pajak,\ntergantung peristiwa yang terjadi terlebih dahulu\n## Persyaratan\nPemberitahuan Penggunaan Norma Penghitungan Penghasilan Neto (NPPN)\n## Prosedur dan Alur Modul\nWajib Pajak OP/Kuasa mengakses Portal Wajib Pajak dan login dengan NIK/NPWP Pribadi 16 digit\nKuasa memilih impersonating sebagai Badan/ OP yang diwakili\nWajib Pajak OP/Kuasa memilih menu \"Layanan Wajib Pajak\" lalu pilih \"Layanan Administrasi\" dan klik \" Buat Permohonan Layanan Administrasi\"\nKuasa memilih \"Nomor Penunjukan\"\nWajib Pajak OP/Kuasa memilih jenis layanan \"Pemberitahuan Penggunaan NPPN dan Pembukuan Stelsel Kas\" dan jenis sub-layanan \"Pemberitahuan Penggunaan Norma Penghitungan Penghasilan Neto (NPPN)\"\nWajib Pajak OP/Kuasa klik \"Alur Kasus\" lalu mengisi data-data pemberitahuan, klik \"Simpan\", klik \"Create PDF\" dan tanda tangan dalam dokumen menggunakan sign Wajib Pajak OP/Wakil/Kuasa dan klik \"Submit\"\nSistem akan otomatis menerbitkan dokumen \"Bukti Penerimaan Elektronik (BPE)\"\nSelesai",
+  "chunks": [
+    {
+      "chunk_id": "DOC-070_C0001",
+      "doc_id": "DOC-070",
+      "document_title": "Panduan Layanan Pajak DJP - Pemberitahuan Penggunaan Norma Penghitungan Penghasilan Neto (NPPN)",
+      "heading_path": "Panduan Layanan Pajak DJP - Pemberitahuan Penggunaan Norma Penghitungan Penghasilan Neto (NPPN) > Pembukaan / Umum",
+      "content": "Pendaftaran Wajib Pajak\n# Pemberitahuan Penggunaan Norma Penghitungan Penghasilan Neto (NPPN)\n## Informasi Umum\n1. Norma Penghitungan Penghasilan Neto adalah pedoman untuk menentukan besarnya penghasilan neto yang dibuat dan disempurnakan secara terus menerus serta diterbitkan oleh Direktur Jenderal Pajak sebagaimana diatur dalam Pasal 14 Undang-Undang Pajak Penghasilan. (PMK 81 Tahun 2024)\n2. Pemberitahuan harus disampaikan dalam jangka waktu 3 (tiga) bulan pertama dari Tahun Pajak yang bersangkutan.\n3. Dalam hal Wajib Pajak baru terdaftar pada Tahun Pajak yang bersangkutan, pemberitahuan dilakukan paling lambat:\na. pada 3 (tiga) bulan sejak saat terdaftar; atau\nb. pada akhir Tahun Pajak,\ntergantung peristiwa yang terjadi terlebih dahulu\n## Persyaratan\nPemberitahuan Penggunaan Norma Penghitungan Penghasilan Neto (NPPN)\n## Prosedur dan Alur Modul\nWajib Pajak OP/Kuasa mengakses Portal Wajib Pajak dan login dengan NIK/NPWP Pribadi 16 digit\nKuasa memilih impersonating sebagai Badan/ OP yang diwakili\nWajib Pajak OP/Kuasa memilih menu \"Layanan Wajib Pajak\" lalu pilih \"Layanan Administrasi\" dan klik \" Buat Permohonan Layanan Administrasi\"\nKuasa memilih \"Nomor Penunjukan\"\nWajib Pajak OP/Kuasa memilih jenis layanan \"Pemberitahuan Penggunaan NPPN dan Pembukuan Stelsel Kas\" dan jenis sub-layanan \"Pemberitahuan Penggunaan Norma Penghitungan Penghasilan Neto (NPPN)\"\nWajib Pajak OP/Kuasa klik \"Alur Kasus\" lalu mengisi data-data pemberitahuan, klik \"Simpan\", klik \"Create PDF\" dan tanda tangan dalam dokumen menggunakan sign Wajib Pajak OP/Wakil/Kuasa dan klik \"Submit\"\nSistem akan otomatis menerbitkan dokumen \"Bukti Penerimaan Elektronik (BPE)\"\nSelesai",
+      "token_estimate": 223,
+      "topic": "Pencatatan dan Pembukuan",
+      "status_hukum": "BERLAKU",
+      "effective_date": "PERLU_VERIFIKASI",
+      "publication_year": "2025",
+      "source_path": "corpus/pajak/PANDUAN_LAYANAN_PAJAK_NPPN.html"
+    }
+  ]
+}
