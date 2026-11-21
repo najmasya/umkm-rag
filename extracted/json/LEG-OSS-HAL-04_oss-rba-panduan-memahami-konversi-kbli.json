@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-225",
+  "original_filename": "LEG-OSS-HAL-04_oss-rba-panduan-memahami-konversi-kbli.html",
+  "document_title": "LEG-OSS-HAL-04 oss-rba-panduan-memahami-konversi-kbli",
+  "document_type": "Buku Panduan / Petunjuk Teknis",
+  "publication_year": null,
+  "issuing_institution": "Kementerian Investasi/BKPM",
+  "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+  "subtopic": "Halaman Informasi",
+  "status_hukum": "TERHIMPUN",
+  "effective_date": null,
+  "source_path": "corpus/Dokumen Legalitas/halaman_informasi/LEG-OSS-HAL-04_oss-rba-panduan-memahami-konversi-kbli.html",
+  "markdown_file": "extracted/markdown/LEG-OSS-HAL-04_oss-rba-panduan-memahami-konversi-kbli.md",
+  "json_file": "extracted/json/LEG-OSS-HAL-04_oss-rba-panduan-memahami-konversi-kbli.json",
+  "extraction_method": "BEAUTIFULSOUP_HTML",
+  "total_pages": 1,
+  "char_count": 1668,
+  "chunk_count": 1,
+  "text": "OSS RBA - Panduan memahami konversi KBLI\ncampaign\nBagi Pelaku Usaha yang memiliki data proyek transisi sebelum penerapan PP 28 (5 Oktober 2025) dengan persyaratan tata ruang telah terbit namun perizinan berusahanya belum rampung, silakan mengakses panduan\nPengajuan Perizinan Berusaha (Data Lama).\nclose\nchevron left\n2\nchevron right\nPanduan memahami konversi KBLI\nPerubahan dari KBLI 2020 ke KBLI 2025 dikelompokkan menjadi lima jenis. Arah konversi selalu dari KBLI 2020 menuju KBLI 2025.\nTetap\n1:1\nKode tetap digunakan pada KBLI 2025. Dimungkinkan terdapat penyesuaian berupa perubahan diksi dalam judul atau perubahan dalam uraian.\nBerubah\n1:1\nKode berubah menjadi satu kode baru, dengan kemungkinan perubahan judul atau ruang lingkup.\nDipecah menjadi beberapa kode\n1:N\nSatu kode lama dipecah menjadi beberapa kode baru.\nDigabung menjadi satu kode\nN:1\nBeberapa kode lama digabung menjadi satu kode baru.\nKode lama ditata ulang\nN:N\nKode lama ditata ulang menjadi beberapa kode baru.\n## Catatan & Sumber Data\nInformasi konversi ini membantu memahami hubungan KBLI 2020 dengan KBLI 2025. Sebelum mendaftarkan legalitas berusaha dalam Sistem OSS, pastikan anda terlebih dahulu memeriksa uraian di setiap kode KBLI dan ruang lingkup kegiatan yang berlaku. Informasi ini ditujukan sebagai referensi, dan bukan merupakan keputusan hukum.\nKembali ke daftar konversi\nJl. Jenderal Gatot Subroto No.44, Jakarta 12190 Indonesia\nEmail\nTatap Muka\nPanggilan Video\nFitur dan Layanan\nPengaduan Masyarakat\nLapor\nKetentuan & Kebijakan\nKebijakan Privasi\nTentang OSS\n###### Pencarian NIB\nCek keabsahan NIB yang Anda miliki.\n© 2025 Lembaga OSS - Kementerian Investasi dan Hilirisasi/BKPM",
+  "chunks": [
+    {
+      "chunk_id": "DOC-225_C0001",
+      "doc_id": "DOC-225",
+      "document_title": "LEG-OSS-HAL-04 oss-rba-panduan-memahami-konversi-kbli",
+      "heading_path": "LEG-OSS-HAL-04 oss-rba-panduan-memahami-konversi-kbli > Pembukaan / Umum",
+      "content": "OSS RBA - Panduan memahami konversi KBLI\ncampaign\nBagi Pelaku Usaha yang memiliki data proyek transisi sebelum penerapan PP 28 (5 Oktober 2025) dengan persyaratan tata ruang telah terbit namun perizinan berusahanya belum rampung, silakan mengakses panduan\nPengajuan Perizinan Berusaha (Data Lama).\nclose\nchevron left\n2\nchevron right\nPanduan memahami konversi KBLI\nPerubahan dari KBLI 2020 ke KBLI 2025 dikelompokkan menjadi lima jenis. Arah konversi selalu dari KBLI 2020 menuju KBLI 2025.\nTetap\n1:1\nKode tetap digunakan pada KBLI 2025. Dimungkinkan terdapat penyesuaian berupa perubahan diksi dalam judul atau perubahan dalam uraian.\nBerubah\n1:1\nKode berubah menjadi satu kode baru, dengan kemungkinan perubahan judul atau ruang lingkup.\nDipecah menjadi beberapa kode\n1:N\nSatu kode lama dipecah menjadi beberapa kode baru.\nDigabung menjadi satu kode\nN:1\nBeberapa kode lama digabung menjadi satu kode baru.\nKode lama ditata ulang\nN:N\nKode lama ditata ulang menjadi beberapa kode baru.\n## Catatan & Sumber Data\nInformasi konversi ini membantu memahami hubungan KBLI 2020 dengan KBLI 2025. Sebelum mendaftarkan legalitas berusaha dalam Sistem OSS, pastikan anda terlebih dahulu memeriksa uraian di setiap kode KBLI dan ruang lingkup kegiatan yang berlaku. Informasi ini ditujukan sebagai referensi, dan bukan merupakan keputusan hukum.\nKembali ke daftar konversi\nJl. Jenderal Gatot Subroto No.44, Jakarta 12190 Indonesia\nEmail\nTatap Muka\nPanggilan Video\nFitur dan Layanan\nPengaduan Masyarakat\nLapor\nKetentuan & Kebijakan\nKebijakan Privasi\nTentang OSS\n###### Pencarian NIB\nCek keabsahan NIB yang Anda miliki.\n© 2025 Lembaga OSS - Kementerian Investasi dan Hilirisasi/BKPM",
+      "token_estimate": 243,
+      "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+      "status_hukum": "TERHIMPUN",
+      "effective_date": null,
+      "publication_year": null,
+      "source_path": "corpus/Dokumen Legalitas/halaman_informasi/LEG-OSS-HAL-04_oss-rba-panduan-memahami-konversi-kbli.html"
+    }
+  ]
+}

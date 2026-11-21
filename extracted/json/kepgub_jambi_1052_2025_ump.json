@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-357",
+  "original_filename": "kepgub_jambi_1052_2025_ump.pdf",
+  "document_title": "Keputusan Gubernur Jambi Penetapan Upah Minimum (Kepgub Jambi 1052 2025 Ump)",
+  "document_type": "Keputusan Gubernur",
+  "publication_year": 2025,
+  "issuing_institution": "Pemerintah Provinsi Jambi",
+  "topic": "Ketenagakerjaan",
+  "subtopic": "Pengupahan & UMK",
+  "status_hukum": "BERLAKU",
+  "effective_date": "2025-01-01",
+  "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/jambi/kepgub_jambi_1052_2025_ump.pdf",
+  "markdown_file": "extracted/markdown/kepgub_jambi_1052_2025_ump.md",
+  "json_file": "extracted/json/kepgub_jambi_1052_2025_ump.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 1,
+  "char_count": 761,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nMenimbang :\na. bahwa untuk mewujudkan penghasilan yang layak bagi pekerja/buruh di Provinsi Jambi;\nb. bahwa penghitungan penyesuaian UMP Jambi Tahun 2025 telah sesuai dengan formula PP 51\nTahun 2023.\nMengingat :\n1. Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Cipta Kerja;\n3. Peraturan Pemerintah Nomor 36 Tahun 2021 jo PP Nomor 51 Tahun 2023.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Upah Minimum Provinsi Jambi Tahun 2025 sebesar Rp3.037.121,00 (tiga juta tiga puluh\ntujuh ribu seratus dua puluh satu rupiah) per bulan.\nKEDUA :\nUpah Minimum Provinsi berlaku bagi pekerja/buruh dengan masa kerja di bawah satu tahun.\nKETIGA :\nKeputusan ini berlaku mulai tanggal 1 Januari 2025.",
+  "chunks": [
+    {
+      "chunk_id": "DOC-357_C0001",
+      "doc_id": "DOC-357",
+      "document_title": "Keputusan Gubernur Jambi Penetapan Upah Minimum (Kepgub Jambi 1052 2025 Ump)",
+      "heading_path": "Keputusan Gubernur Jambi Penetapan Upah Minimum (Kepgub Jambi 1052 2025 Ump) > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nMenimbang :\na. bahwa untuk mewujudkan penghasilan yang layak bagi pekerja/buruh di Provinsi Jambi;\nb. bahwa penghitungan penyesuaian UMP Jambi Tahun 2025 telah sesuai dengan formula PP 51\nTahun 2023.\nMengingat :\n1. Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Cipta Kerja;\n3. Peraturan Pemerintah Nomor 36 Tahun 2021 jo PP Nomor 51 Tahun 2023.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Upah Minimum Provinsi Jambi Tahun 2025 sebesar Rp3.037.121,00 (tiga juta tiga puluh\ntujuh ribu seratus dua puluh satu rupiah) per bulan.\nKEDUA :\nUpah Minimum Provinsi berlaku bagi pekerja/buruh dengan masa kerja di bawah satu tahun.\nKETIGA :\nKeputusan ini berlaku mulai tanggal 1 Januari 2025.",
+      "token_estimate": 119,
+      "topic": "Ketenagakerjaan",
+      "status_hukum": "BERLAKU",
+      "effective_date": "2025-01-01",
+      "publication_year": 2025,
+      "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/jambi/kepgub_jambi_1052_2025_ump.pdf"
+    }
+  ]
+}

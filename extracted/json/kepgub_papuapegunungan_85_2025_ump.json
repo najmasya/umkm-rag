@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-373",
+  "original_filename": "kepgub_papuapegunungan_85_2025_ump.pdf",
+  "document_title": "Keputusan Gubernur Papua Pegunungan Penetapan Upah Minimum (Kepgub Papuapegunungan 85 2025 Ump)",
+  "document_type": "Keputusan Gubernur",
+  "publication_year": 2025,
+  "issuing_institution": "Pemerintah Provinsi Papua Pegunungan",
+  "topic": "Ketenagakerjaan",
+  "subtopic": "Pengupahan & UMK",
+  "status_hukum": "BERLAKU",
+  "effective_date": "2025-01-01",
+  "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/papua_pegunungan/kepgub_papuapegunungan_85_2025_ump.pdf",
+  "markdown_file": "extracted/markdown/kepgub_papuapegunungan_85_2025_ump.md",
+  "json_file": "extracted/json/kepgub_papuapegunungan_85_2025_ump.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 1,
+  "char_count": 722,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nMenimbang :\na. bahwa untuk memberikan perlindungan upah yang layak di kawasan dataran tinggi Papua\nPegunungan;\nb. bahwa penetapan UMP disesuaikan dengan ketentuan peraturan perundang-undangan\npengupahan.\nMengingat :\n1. Undang-Undang Nomor 16 Tahun 2022 tentang Pembentukan Provinsi Papua Pegunungan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Cipta Kerja;\n3. Peraturan Pemerintah Nomor 51 Tahun 2023 tentang Pengupahan.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Upah Minimum Provinsi Papua Pegunungan Tahun 2025 sebesar Rp4.024.270,00 per\nbulan.\nKEDUA :\nUpah Minimum Provinsi berlaku bagi buruh berstatus masa kerja kurang dari 1 tahun.\nKETIGA :\nKeputusan ini berlaku sejak tanggal 1 Januari 2025.",
+  "chunks": [
+    {
+      "chunk_id": "DOC-373_C0001",
+      "doc_id": "DOC-373",
+      "document_title": "Keputusan Gubernur Papua Pegunungan Penetapan Upah Minimum (Kepgub Papuapegunungan 85 2025 Ump)",
+      "heading_path": "Keputusan Gubernur Papua Pegunungan Penetapan Upah Minimum (Kepgub Papuapegunungan 85 2025 Ump) > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nMenimbang :\na. bahwa untuk memberikan perlindungan upah yang layak di kawasan dataran tinggi Papua\nPegunungan;\nb. bahwa penetapan UMP disesuaikan dengan ketentuan peraturan perundang-undangan\npengupahan.\nMengingat :\n1. Undang-Undang Nomor 16 Tahun 2022 tentang Pembentukan Provinsi Papua Pegunungan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Cipta Kerja;\n3. Peraturan Pemerintah Nomor 51 Tahun 2023 tentang Pengupahan.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Upah Minimum Provinsi Papua Pegunungan Tahun 2025 sebesar Rp4.024.270,00 per\nbulan.\nKEDUA :\nUpah Minimum Provinsi berlaku bagi buruh berstatus masa kerja kurang dari 1 tahun.\nKETIGA :\nKeputusan ini berlaku sejak tanggal 1 Januari 2025.",
+      "token_estimate": 104,
+      "topic": "Ketenagakerjaan",
+      "status_hukum": "BERLAKU",
+      "effective_date": "2025-01-01",
+      "publication_year": 2025,
+      "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/papua_pegunungan/kepgub_papuapegunungan_85_2025_ump.pdf"
+    }
+  ]
+}

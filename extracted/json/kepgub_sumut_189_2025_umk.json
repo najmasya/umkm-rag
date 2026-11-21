@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-350",
+  "original_filename": "kepgub_sumut_189_2025_umk.pdf",
+  "document_title": "Keputusan Gubernur Sumatera Utara Penetapan Upah Minimum (Kepgub Sumut 189 2025 Umk)",
+  "document_type": "Keputusan Gubernur",
+  "publication_year": 2025,
+  "issuing_institution": "Pemerintah Provinsi Sumatera Utara",
+  "topic": "Ketenagakerjaan",
+  "subtopic": "Pengupahan & UMK",
+  "status_hukum": "BERLAKU",
+  "effective_date": "2025-01-01",
+  "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/sumatera_utara/kepgub_sumut_189_2025_umk.pdf",
+  "markdown_file": "extracted/markdown/kepgub_sumut_189_2025_umk.md",
+  "json_file": "extracted/json/kepgub_sumut_189_2025_umk.json",
+  "extraction_method": "PDFPLUMBER_TABLE_AWARE",
+  "total_pages": 2,
+  "char_count": 1835,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nMenimbang :\na. bahwa untuk menetapkan standar upah pada masing-masing Kabupaten/Kota di wilayah\nSumatera Utara;\nb. bahwa telah diterima rekomendasi besaran UMK dari masing-masing kepala daerah.\nMengingat :\n1. Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Cipta Kerja;\n3. Peraturan Pemerintah Nomor 51 Tahun 2023 tentang Pengupahan.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Besaran Upah Minimum Kabupaten/Kota di Daerah Provinsi Sumatera Utara Tahun 2025\nsebagaimana tercantum dalam Lampiran.\nKEDUA :\nPengusaha dilarang membayar upah lebih rendah dari Upah Minimum Kabupaten/Kota.\nKETIGA :\nKeputusan ini mulai berlaku pada tanggal 1 Januari 2025.\n\n<!-- Page 2 -->\nLAMPIRAN KEPUTUSAN GUBERNUR SUMATERA UTARA\nBESARAN UPAH MINIMUM KABUPATEN/KOTA TAHUN 2025\n\n| No | Kabupaten / Kota | Besaran UMK 2025 (Rp) |\n| --- | --- | --- |\n| 1 | Kota Medan | Rp3.769.082,00 |\n| 2 | Kabupaten Deli Serdang | Rp3.505.076,00 |\n| 3 | Kabupaten Karo | Rp3.358.951,00 |\n| 4 | Kabupaten Batu Bara | Rp3.451.671,00 |\n| 5 | Kabupaten Labuhanbatu | Rp3.228.339,00 |\n| 6 | Kabupaten Labuhanbatu Utara | Rp3.245.545,00 |\n| 7 | Kabupaten Labuhanbatu Selatan | Rp3.348.650,00 |\n| 8 | Kabupaten Serdang Bedagai | Rp3.111.000,00 |\n| 9 | Kabupaten Tapanuli Selatan | Rp3.090.695,00 |\n| 10 | Kabupaten Tapanuli Tengah | Rp3.085.000,00 |\n| 11 | Kabupaten Asahan | Rp3.064.084,00 |\n| 12 | Kabupaten Toba | Rp2.959.021,00 |\n| 13 | Kabupaten Mandailing Natal | Rp2.911.736,00 |\n| 14 | Kabupaten Simalungun | Rp2.896.120,00 |\n| 15 | Kota Binjai | Rp2.887.667,00 |\n| 16 | Kabupaten Tapanuli Utara | Rp2.833.432,00 |\n| 17 | Kota Tebing Tinggi | Rp2.822.726,00 |\n| 18 | Kota Pematangsiantar | Rp2.820.000,00 |\n| 19 | Kabupaten Langkat | Rp2.809.915,00 |\n| 20 | Kabupaten Dairi | Rp2.809.915,00 |",
+  "chunks": [
+    {
+      "chunk_id": "DOC-350_C0001",
+      "doc_id": "DOC-350",
+      "document_title": "Keputusan Gubernur Sumatera Utara Penetapan Upah Minimum (Kepgub Sumut 189 2025 Umk)",
+      "heading_path": "Keputusan Gubernur Sumatera Utara Penetapan Upah Minimum (Kepgub Sumut 189 2025 Umk) > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nMenimbang :\na. bahwa untuk menetapkan standar upah pada masing-masing Kabupaten/Kota di wilayah\nSumatera Utara;\nb. bahwa telah diterima rekomendasi besaran UMK dari masing-masing kepala daerah.\nMengingat :\n1. Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Cipta Kerja;\n3. Peraturan Pemerintah Nomor 51 Tahun 2023 tentang Pengupahan.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Besaran Upah Minimum Kabupaten/Kota di Daerah Provinsi Sumatera Utara Tahun 2025\nsebagaimana tercantum dalam Lampiran.\nKEDUA :\nPengusaha dilarang membayar upah lebih rendah dari Upah Minimum Kabupaten/Kota.\nKETIGA :\nKeputusan ini mulai berlaku pada tanggal 1 Januari 2025.\n\n<!-- Page 2 -->\nLAMPIRAN KEPUTUSAN GUBERNUR SUMATERA UTARA\nBESARAN UPAH MINIMUM KABUPATEN/KOTA TAHUN 2025\n\n| No | Kabupaten / Kota | Besaran UMK 2025 (Rp) |\n| --- | --- | --- |\n| 1 | Kota Medan | Rp3.769.082,00 |\n| 2 | Kabupaten Deli Serdang | Rp3.505.076,00 |\n| 3 | Kabupaten Karo | Rp3.358.951,00 |\n| 4 | Kabupaten Batu Bara | Rp3.451.671,00 |\n| 5 | Kabupaten Labuhanbatu | Rp3.228.339,00 |\n| 6 | Kabupaten Labuhanbatu Utara | Rp3.245.545,00 |\n| 7 | Kabupaten Labuhanbatu Selatan | Rp3.348.650,00 |\n| 8 | Kabupaten Serdang Bedagai | Rp3.111.000,00 |\n| 9 | Kabupaten Tapanuli Selatan | Rp3.090.695,00 |\n| 10 | Kabupaten Tapanuli Tengah | Rp3.085.000,00 |\n| 11 | Kabupaten Asahan | Rp3.064.084,00 |\n| 12 | Kabupaten Toba | Rp2.959.021,00 |\n| 13 | Kabupaten Mandailing Natal | Rp2.911.736,00 |\n| 14 | Kabupaten Simalungun | Rp2.896.120,00 |\n| 15 | Kota Binjai | Rp2.887.667,00 |\n| 16 | Kabupaten Tapanuli Utara | Rp2.833.432,00 |\n| 17 | Kota Tebing Tinggi | Rp2.822.726,00 |\n| 18 | Kota Pematangsiantar | Rp2.820.000,00 |\n| 19 | Kabupaten Langkat | Rp2.809.915,00 |\n| 20 | Kabupaten Dairi | Rp2.809.915,00 |",
+      "token_estimate": 307,
+      "topic": "Ketenagakerjaan",
+      "status_hukum": "BERLAKU",
+      "effective_date": "2025-01-01",
+      "publication_year": 2025,
+      "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/sumatera_utara/kepgub_sumut_189_2025_umk.pdf"
+    }
+  ]
+}

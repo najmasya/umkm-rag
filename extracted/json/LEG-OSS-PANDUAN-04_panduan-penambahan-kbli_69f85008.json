@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-233",
+  "original_filename": "LEG-OSS-PANDUAN-04_panduan-penambahan-kbli_69f85008.pdf",
+  "document_title": "LEG-OSS-PANDUAN-04 panduan-penambahan-kbli 69f85008",
+  "document_type": "Buku Panduan / Petunjuk Teknis",
+  "publication_year": null,
+  "issuing_institution": "Kementerian Investasi/BKPM",
+  "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+  "subtopic": "Panduan",
+  "status_hukum": "TERHIMPUN",
+  "effective_date": null,
+  "source_path": "corpus/Dokumen Legalitas/panduan/LEG-OSS-PANDUAN-04_panduan-penambahan-kbli_69f85008.pdf",
+  "markdown_file": "extracted/markdown/LEG-OSS-PANDUAN-04_panduan-penambahan-kbli_69f85008.md",
+  "json_file": "extracted/json/LEG-OSS-PANDUAN-04_panduan-penambahan-kbli_69f85008.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 11,
+  "char_count": 1086,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nPANDUAN PENAMBAHAN KBLI\n1.\nLogin ke Aplikasi OSS “dengan akun UMK”\n2.\nPada beranda, pilih menu “Kelola NIB”\n\n<!-- Page 2 -->\n3.\nSelanjutnya, pilih “Tambah Bidang Usaha”\n\n<!-- Page 3 -->\n4.\nLengkapi Jenis Usaha, Bidang Usaha, Ruang Lingkup Usaha, dan Pilih Bidang\nUsaha yang Sesuai dengan KBLI dan kemudian pilih “Lanjut”\n\n<!-- Page 4 -->\n5.\nSetelah Anda melengkapi data di atas, kemudian lengkapi data Luas Lahan,\nSatuan, dan Modal Usaha. Selanjutnya pilih “Validasi Risiko”\n\n<!-- Page 5 -->\n6.\nSetelah melakukan Validasi Risiko, kemudian lengkapi data “Perizinan Usaha” dan\npilih “Lanjut”\n\n<!-- Page 6 -->\n7.\nLengkapi data mengenai “Lokasi Usaha” dan pilih “Lanjut”\n\n<!-- Page 7 -->\n8.\nPilih “Tambah Produk atau Jasa”\n\n<!-- Page 8 -->\n9.\nSetelah itu, lengkapi data Produk/Jasa dan klik “Simpan”\n\n<!-- Page 9 -->\n10. Setelah berhasil menyimpan produk, maka terdapat pemberitahuan seperti di bawah\nini dan kemudian klik “Kembali”\n\n<!-- Page 10 -->\n11. Klik “Simpan”\n\n<!-- Page 11 -->\n12. Setelah data disimpan, maka akan ada keterangan “Data Usaha Anda Berhasil\nDisimpan”",
+  "chunks": [
+    {
+      "chunk_id": "DOC-233_C0001",
+      "doc_id": "DOC-233",
+      "document_title": "LEG-OSS-PANDUAN-04 panduan-penambahan-kbli 69f85008",
+      "heading_path": "LEG-OSS-PANDUAN-04 panduan-penambahan-kbli 69f85008 > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nPANDUAN PENAMBAHAN KBLI\n1.\nLogin ke Aplikasi OSS “dengan akun UMK”\n2.\nPada beranda, pilih menu “Kelola NIB”\n\n<!-- Page 2 -->\n3.\nSelanjutnya, pilih “Tambah Bidang Usaha”\n\n<!-- Page 3 -->\n4.\nLengkapi Jenis Usaha, Bidang Usaha, Ruang Lingkup Usaha, dan Pilih Bidang\nUsaha yang Sesuai dengan KBLI dan kemudian pilih “Lanjut”\n\n<!-- Page 4 -->\n5.\nSetelah Anda melengkapi data di atas, kemudian lengkapi data Luas Lahan,\nSatuan, dan Modal Usaha. Selanjutnya pilih “Validasi Risiko”\n\n<!-- Page 5 -->\n6.\nSetelah melakukan Validasi Risiko, kemudian lengkapi data “Perizinan Usaha” dan\npilih “Lanjut”\n\n<!-- Page 6 -->\n7.\nLengkapi data mengenai “Lokasi Usaha” dan pilih “Lanjut”\n\n<!-- Page 7 -->\n8.\nPilih “Tambah Produk atau Jasa”\n\n<!-- Page 8 -->\n9.\nSetelah itu, lengkapi data Produk/Jasa dan klik “Simpan”\n\n<!-- Page 9 -->\n10. Setelah berhasil menyimpan produk, maka terdapat pemberitahuan seperti di bawah\nini dan kemudian klik “Kembali”\n\n<!-- Page 10 -->\n11. Klik “Simpan”\n\n<!-- Page 11 -->\n12. Setelah data disimpan, maka akan ada keterangan “Data Usaha Anda Berhasil\nDisimpan”",
+      "token_estimate": 178,
+      "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+      "status_hukum": "TERHIMPUN",
+      "effective_date": null,
+      "publication_year": null,
+      "source_path": "corpus/Dokumen Legalitas/panduan/LEG-OSS-PANDUAN-04_panduan-penambahan-kbli_69f85008.pdf"
+    }
+  ]
+}

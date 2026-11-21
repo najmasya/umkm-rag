@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-229",
+  "original_filename": "LEG-OSS-HAL-10_oss-rba-mekanisme-pengawasan.html",
+  "document_title": "LEG-OSS-HAL-10 oss-rba-mekanisme-pengawasan",
+  "document_type": "Dokumen Panduan/Informasi",
+  "publication_year": null,
+  "issuing_institution": "Kementerian Investasi/BKPM",
+  "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+  "subtopic": "Halaman Informasi",
+  "status_hukum": "TERHIMPUN",
+  "effective_date": null,
+  "source_path": "corpus/Dokumen Legalitas/halaman_informasi/LEG-OSS-HAL-10_oss-rba-mekanisme-pengawasan.html",
+  "markdown_file": "extracted/markdown/LEG-OSS-HAL-10_oss-rba-mekanisme-pengawasan.md",
+  "json_file": "extracted/json/LEG-OSS-HAL-10_oss-rba-mekanisme-pengawasan.json",
+  "extraction_method": "BEAUTIFULSOUP_HTML",
+  "total_pages": 1,
+  "char_count": 760,
+  "chunk_count": 1,
+  "text": "OSS RBA - Mekanisme Pengawasan\ncampaign\nBagi Pelaku Usaha yang memiliki data proyek transisi sebelum penerapan PP 28 (5 Oktober 2025) dengan persyaratan tata ruang telah terbit namun perizinan berusahanya belum rampung, silakan mengakses panduan\nPengajuan Perizinan Berusaha (Data Lama).\nclose\nchevron left\n2\nchevron right\nMekanisme Pengawasan\n## PENGAWASAN\n## LAPORAN BERKALA\n## TINDAKAN ADMINISTRATIF PELAKU USAHA\n## SANKSI ADMINISTRATIF\n## PENGADUAN\nJl. Jenderal Gatot Subroto No.44, Jakarta 12190 Indonesia\nEmail\nTatap Muka\nPanggilan Video\nFitur dan Layanan\nPengaduan Masyarakat\nLapor\nKetentuan & Kebijakan\nKebijakan Privasi\nTentang OSS\n###### Pencarian NIB\nCek keabsahan NIB yang Anda miliki.\n© 2025 Lembaga OSS - Kementerian Investasi dan Hilirisasi/BKPM",
+  "chunks": [
+    {
+      "chunk_id": "DOC-229_C0001",
+      "doc_id": "DOC-229",
+      "document_title": "LEG-OSS-HAL-10 oss-rba-mekanisme-pengawasan",
+      "heading_path": "LEG-OSS-HAL-10 oss-rba-mekanisme-pengawasan > Pembukaan / Umum",
+      "content": "OSS RBA - Mekanisme Pengawasan\ncampaign\nBagi Pelaku Usaha yang memiliki data proyek transisi sebelum penerapan PP 28 (5 Oktober 2025) dengan persyaratan tata ruang telah terbit namun perizinan berusahanya belum rampung, silakan mengakses panduan\nPengajuan Perizinan Berusaha (Data Lama).\nclose\nchevron left\n2\nchevron right\nMekanisme Pengawasan\n## PENGAWASAN\n## LAPORAN BERKALA\n## TINDAKAN ADMINISTRATIF PELAKU USAHA\n## SANKSI ADMINISTRATIF\n## PENGADUAN\nJl. Jenderal Gatot Subroto No.44, Jakarta 12190 Indonesia\nEmail\nTatap Muka\nPanggilan Video\nFitur dan Layanan\nPengaduan Masyarakat\nLapor\nKetentuan & Kebijakan\nKebijakan Privasi\nTentang OSS\n###### Pencarian NIB\nCek keabsahan NIB yang Anda miliki.\n© 2025 Lembaga OSS - Kementerian Investasi dan Hilirisasi/BKPM",
+      "token_estimate": 107,
+      "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+      "status_hukum": "TERHIMPUN",
+      "effective_date": null,
+      "publication_year": null,
+      "source_path": "corpus/Dokumen Legalitas/halaman_informasi/LEG-OSS-HAL-10_oss-rba-mekanisme-pengawasan.html"
+    }
+  ]
+}

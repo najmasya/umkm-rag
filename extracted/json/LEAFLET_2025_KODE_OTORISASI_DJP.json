@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-045",
+  "original_filename": "LEAFLET_2025_KODE_OTORISASI_DJP.pdf",
+  "document_title": "Leaflet Panduan Memperoleh Kode Otorisasi DJP (v202512)",
+  "document_type": "Leaflet / Publikasi DJP",
+  "publication_year": "2025",
+  "issuing_institution": "Direktorat Jenderal Pajak",
+  "topic": "Administrasi Perpajakan",
+  "subtopic": "Kode Otorisasi DJP / sertifikat digital",
+  "status_hukum": "BERLAKU",
+  "effective_date": "2025-12",
+  "source_path": "corpus/pajak/LEAFLET_2025_KODE_OTORISASI_DJP.pdf",
+  "markdown_file": "extracted/markdown/LEAFLET_2025_KODE_OTORISASI_DJP.md",
+  "json_file": "extracted/json/LEAFLET_2025_KODE_OTORISASI_DJP.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 2,
+  "char_count": 2429,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nSelamat, Kode Otorisasi DJP telah\nberhasil diterbitkan\n8\nLakukan Validasi Mandiri KODJP untuk\nmemastikan KODJP Bisa Digunakan\n9\nPERMOHONAN\nKODE OTORISASI\nDJP (KODJP)\nSeri Umum\nTanda tangan elektronik\ndibutuhkan oleh Wajib Pajak\nyang melaksanakan pemenuhan\nhak dan kewajiban perpajakan\nsecara elektronik. Salah satu\njenis Tanda Tangan Elektronik\nyang diterbitkan oleh\nDirektorat Jenderal Pajak\nadalah KO DJP\nModul “Portal Saya”\nPilih “Proﬁl Saya”\nGulir ke bawah untuk\nmenemukan menu\n“Nomor Identiﬁkasi\nEksternal”\n1\n2\n3\nPilih “Digital Certiﬁcate”\n4\nPada Kolom Kode Otorisasi DJP, Gulir\nke kanan hingga menemukan kolom\nAksi. Klik “Periksa Status”\n5\nCek Kotak Masuk, untuk mendapatkan\ndokumen penerbitan KODJP\n9\nSetelah muncul notiﬁkasi sukses,\ntombol “menghasilkan” akan aktif.\nKlik pada tombol “menghasilkan”\nMuncul Notiﬁkasi Sukses\n6\n7\n8\nKontak Kami:\nPindai untuk informasi lebih lanjut:\nKring Pajak\n1500 200\nSitus Pajak\npajak.go.id\n@DitjenPajakRI\n\n<!-- Page 2 -->\nMemperoleh KO DJP\nKode Otorisasi DJP\nKunjungi coretaxdjp.pajak.go.id\nLogin\nPilih Modul “Portal Saya”\nPilih “Permintaan Kode Otorisasi/\nSertiﬁkat Elektronik\nPastikan data identitas Wajib Pajak\ntelah sesuai\n1.\nPilih Jenis Sertiﬁkat Elektronik\nPada halaman awal Coretax, pilih\nmenu “Portal Saya”\nPada dropdown list, pilih “Permintaan Kode\nOtorisasi/Sertiﬁkat Elektronik”\nWajib pajak yang melaksanakan pemenuhan hak dan kewajiban perpajakan secara\nelektronik dilakukan dengan Tanda\nTangan Elektronik. Tanda Tangan\nElektronik sendiri adalah tanda tangan yang\nterdiri atas informasi elektronik yang\ndilekatkan, terasosiasi, atau terkait dengan\ninformasi elektronik lainnya yang\ndigunakan sebagai alat veriﬁkasi dan\nautentikasi. Kode otorisasi DJP (KO DJP)\nadalah Tanda Tangan Elektronik yang\nditerbitkan oleh Direktorat Jenderal Pajak\n5\nIsikan Passphrase\n6\nChecklist Pernyataan Wajib Pajak\n7\nLogin dengan mengisikan ID Pengguna,\nKata Sandi dan Password\n2\n3\n4\nTerdapat beberapa jenis sertiﬁkat\nelektronik. Selain KO DJP, Wajib Pajak\njuga dapat memilih menggunakan\nsertiﬁkat lain yang tersertiﬁkasi seperti\nBRIN, BSSN, ID Rahasia, Peruri, dll\nUntuk tutorial kali ini, kita akan memilih\nKO DJP\nSetelah memilih “Kode Otorisasi DJP”,\nisikan passphrase yang dikehendaki\npada kolom yang tersedia\nIsikan passphrase dengan kombinasi\nminimal 1 huruf besar, 1 huruf kecil, 1\nkarakter angka, dan 1 karakter khusus\n1\nChecklist pada pernyataan Wajib Pajak\nKlik “Simpan”",
+  "chunks": [
+    {
+      "chunk_id": "DOC-045_C0001",
+      "doc_id": "DOC-045",
+      "document_title": "Leaflet Panduan Memperoleh Kode Otorisasi DJP (v202512)",
+      "heading_path": "Leaflet Panduan Memperoleh Kode Otorisasi DJP (v202512) > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nSelamat, Kode Otorisasi DJP telah\nberhasil diterbitkan\n8\nLakukan Validasi Mandiri KODJP untuk\nmemastikan KODJP Bisa Digunakan\n9\nPERMOHONAN\nKODE OTORISASI\nDJP (KODJP)\nSeri Umum\nTanda tangan elektronik\ndibutuhkan oleh Wajib Pajak\nyang melaksanakan pemenuhan\nhak dan kewajiban perpajakan\nsecara elektronik. Salah satu\njenis Tanda Tangan Elektronik\nyang diterbitkan oleh\nDirektorat Jenderal Pajak\nadalah KO DJP\nModul “Portal Saya”\nPilih “Proﬁl Saya”\nGulir ke bawah untuk\nmenemukan menu\n“Nomor Identiﬁkasi\nEksternal”\n1\n2\n3\nPilih “Digital Certiﬁcate”\n4\nPada Kolom Kode Otorisasi DJP, Gulir\nke kanan hingga menemukan kolom\nAksi. Klik “Periksa Status”\n5\nCek Kotak Masuk, untuk mendapatkan\ndokumen penerbitan KODJP\n9\nSetelah muncul notiﬁkasi sukses,\ntombol “menghasilkan” akan aktif.\nKlik pada tombol “menghasilkan”\nMuncul Notiﬁkasi Sukses\n6\n7\n8\nKontak Kami:\nPindai untuk informasi lebih lanjut:\nKring Pajak\n1500 200\nSitus Pajak\npajak.go.id\n@DitjenPajakRI\n\n<!-- Page 2 -->\nMemperoleh KO DJP\nKode Otorisasi DJP\nKunjungi coretaxdjp.pajak.go.id\nLogin\nPilih Modul “Portal Saya”\nPilih “Permintaan Kode Otorisasi/\nSertiﬁkat Elektronik\nPastikan data identitas Wajib Pajak\ntelah sesuai\n1.\nPilih Jenis Sertiﬁkat Elektronik\nPada halaman awal Coretax, pilih\nmenu “Portal Saya”\nPada dropdown list, pilih “Permintaan Kode\nOtorisasi/Sertiﬁkat Elektronik”\nWajib pajak yang melaksanakan pemenuhan hak dan kewajiban perpajakan secara\nelektronik dilakukan dengan Tanda\nTangan Elektronik. Tanda Tangan\nElektronik sendiri adalah tanda tangan yang\nterdiri atas informasi elektronik yang\ndilekatkan, terasosiasi, atau terkait dengan\ninformasi elektronik lainnya yang\ndigunakan sebagai alat veriﬁkasi dan\nautentikasi. Kode otorisasi DJP (KO DJP)\nadalah Tanda Tangan Elektronik yang\nditerbitkan oleh Direktorat Jenderal Pajak\n5\nIsikan Passphrase\n6\nChecklist Pernyataan Wajib Pajak\n7\nLogin dengan mengisikan ID Pengguna,\nKata Sandi dan Password\n2\n3\n4\nTerdapat beberapa jenis sertiﬁkat\nelektronik. Selain KO DJP, Wajib Pajak\njuga dapat memilih menggunakan\nsertiﬁkat lain yang tersertiﬁkasi seperti\nBRIN, BSSN, ID Rahasia, Peruri, dll\nUntuk tutorial kali ini, kita akan memilih\nKO DJP\nSetelah memilih “Kode Otorisasi DJP”,\nisikan passphrase yang dikehendaki\npada kolom yang tersedia\nIsikan passphrase dengan kombinasi\nminimal 1 huruf besar, 1 huruf kecil, 1\nkarakter angka, dan 1 karakter khusus\n1\nChecklist pada pernyataan Wajib Pajak\nKlik “Simpan”",
+      "token_estimate": 344,
+      "topic": "Administrasi Perpajakan",
+      "status_hukum": "BERLAKU",
+      "effective_date": "2025-12",
+      "publication_year": "2025",
+      "source_path": "corpus/pajak/LEAFLET_2025_KODE_OTORISASI_DJP.pdf"
+    }
+  ]
+}
