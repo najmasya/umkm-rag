@@ -2,6 +2,8 @@
 
 Antarmuka Streamlit untuk tanya jawab regulasi UMKM dengan kutipan dari korpus dokumen lokal.
 
+Jika sudah menerima snapshot Qdrant, ikuti [panduan pemulihan dan menjalankan proyek](PANDUAN_RESTORE.md) agar tidak perlu membuat indeks ulang.
+
 ## Menjalankan di komputer host
 
 Dari direktori proyek, siapkan dependensi, Qdrant, dan Ollama:
