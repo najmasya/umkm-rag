@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-299",
+  "original_filename": "PANGAN-004.json",
+  "document_title": "PANGAN-004",
+  "document_type": "Dokumen Panduan/Informasi",
+  "publication_year": null,
+  "issuing_institution": "Badan Pangan Nasional / Kementan",
+  "topic": "Standar & Pangan Olahan",
+  "subtopic": " Meta",
+  "status_hukum": "TERHIMPUN",
+  "effective_date": null,
+  "source_path": "corpus/pangan/_meta/PANGAN-004.json",
+  "markdown_file": "extracted/markdown/PANGAN-004.md",
+  "json_file": "extracted/json/PANGAN-004.json",
+  "extraction_method": "PLAINTEXT_JSON",
+  "total_pages": 1,
+  "char_count": 1914,
+  "chunk_count": 1,
+  "text": "{\n\"document id\": \"PANGAN-004\",\n\"title\": \"Kepala BPOM Ungkap Biaya Registrasi Pangan 0 Rupiah untuk UMK\",\n\"institution\": \"Badan POM\",\n\"document type\": \"berita\",\n\"domain\": \"perizinan produk pangan\",\n\"document number\": \"\",\n\"year\": \"2026\",\n\"published date\": \"2026-06-09\",\n\"effective date\": \"\",\n\"status\": \"berlaku\",\n\"status note\": \"Dokumen non-regulasi; halaman aktif\",\n\"status source text\": \"\",\n\"is duplicate\": \"tidak\",\n\"duplicate of\": \"\",\n\"supersedes document id\": \"\",\n\"superseded by\": \"\",\n\"source url\": \"https://www.pom.go.id/berita/kepala-bpom-ungkap-biaya-registrasi-pangan-0-rupiah-untuk-umk\",\n\"metadata page url\": \"https://www.pom.go.id/berita/kepala-bpom-ungkap-biaya-registrasi-pangan-0-rupiah-untuk-umk\",\n\"resolved url\": \"https://www.pom.go.id/berita/kepala-bpom-ungkap-biaya-registrasi-pangan-0-rupiah-untuk-umk\",\n\"accessed at\": \"2026-11-19T08:49:45+00:00\",\n\"http status\": 200,\n\"content type\": \"text/html; charset=UTF-8\",\n\"file path\": \"data/raw/pangan/berita/PANGAN-004 kepala-bpom-ungkap-biaya-registrasi-pangan-0-rupiah-untuk-um 3b773f82.html\",\n\"text path\": \"\",\n\"file hash sha256\": \"3b773f828dff09252ac59fbd7f07917fbd1bba60450bb94a779acbc7e8b47f26\",\n\"file size bytes\": 54323,\n\"language\": \"id\",\n\"verification status\": \"verified primary\",\n\"kbli version\": \"\",\n\"notes\": \"Fase 1 | Judul halaman: Kepala BPOM Ungkap Biaya Registrasi Pangan 0 Rupiah untuk UMK | Badan Pengawas Obat dan Makanan\",\n\"umkm relevance\": \"direct\",\n\"umkm evidence\": \"Pelaku usaha mikro, kecil, dan menengah (UMKM) merupakan kelompok terbesar yang memanfaatkan layanan registrasi pangan olahan.\",\n\"rights status\": \"government\",\n\"usage note\": \"Sumber pemerintah; kutip dengan atribusi.\",\n\"author\": \"Brandoctors\",\n\"isbn\": \"\",\n\"publisher\": \"Badan POM\",\n\"source kind\": \"external\",\n\"note\": \"Metadata direkam otomatis dari halaman resmi; status keberlakuan mengikuti sumber primer dan wajib diverifikasi ulang sebelum digunakan untuk jawaban.\"\n}",
+  "chunks": [
+    {
+      "chunk_id": "DOC-299_C0001",
+      "doc_id": "DOC-299",
+      "document_title": "PANGAN-004",
+      "heading_path": "PANGAN-004 > Pembukaan / Umum",
+      "content": "{\n\"document id\": \"PANGAN-004\",\n\"title\": \"Kepala BPOM Ungkap Biaya Registrasi Pangan 0 Rupiah untuk UMK\",\n\"institution\": \"Badan POM\",\n\"document type\": \"berita\",\n\"domain\": \"perizinan produk pangan\",\n\"document number\": \"\",\n\"year\": \"2026\",\n\"published date\": \"2026-06-09\",\n\"effective date\": \"\",\n\"status\": \"berlaku\",\n\"status note\": \"Dokumen non-regulasi; halaman aktif\",\n\"status source text\": \"\",\n\"is duplicate\": \"tidak\",\n\"duplicate of\": \"\",\n\"supersedes document id\": \"\",\n\"superseded by\": \"\",\n\"source url\": \"https://www.pom.go.id/berita/kepala-bpom-ungkap-biaya-registrasi-pangan-0-rupiah-untuk-umk\",\n\"metadata page url\": \"https://www.pom.go.id/berita/kepala-bpom-ungkap-biaya-registrasi-pangan-0-rupiah-untuk-umk\",\n\"resolved url\": \"https://www.pom.go.id/berita/kepala-bpom-ungkap-biaya-registrasi-pangan-0-rupiah-untuk-umk\",\n\"accessed at\": \"2026-11-19T08:49:45+00:00\",\n\"http status\": 200,\n\"content type\": \"text/html; charset=UTF-8\",\n\"file path\": \"data/raw/pangan/berita/PANGAN-004 kepala-bpom-ungkap-biaya-registrasi-pangan-0-rupiah-untuk-um 3b773f82.html\",\n\"text path\": \"\",\n\"file hash sha256\": \"3b773f828dff09252ac59fbd7f07917fbd1bba60450bb94a779acbc7e8b47f26\",\n\"file size bytes\": 54323,\n\"language\": \"id\",\n\"verification status\": \"verified primary\",\n\"kbli version\": \"\",\n\"notes\": \"Fase 1 | Judul halaman: Kepala BPOM Ungkap Biaya Registrasi Pangan 0 Rupiah untuk UMK | Badan Pengawas Obat dan Makanan\",\n\"umkm relevance\": \"direct\",\n\"umkm evidence\": \"Pelaku usaha mikro, kecil, dan menengah (UMKM) merupakan kelompok terbesar yang memanfaatkan layanan registrasi pangan olahan.\",\n\"rights status\": \"government\",\n\"usage note\": \"Sumber pemerintah; kutip dengan atribusi.\",\n\"author\": \"Brandoctors\",\n\"isbn\": \"\",\n\"publisher\": \"Badan POM\",\n\"source kind\": \"external\",\n\"note\": \"Metadata direkam otomatis dari halaman resmi; status keberlakuan mengikuti sumber primer dan wajib diverifikasi ulang sebelum digunakan untuk jawaban.\"\n}",
+      "token_estimate": 190,
+      "topic": "Standar & Pangan Olahan",
+      "status_hukum": "TERHIMPUN",
+      "effective_date": null,
+      "publication_year": null,
+      "source_path": "corpus/pangan/_meta/PANGAN-004.json"
+    }
+  ]
+}

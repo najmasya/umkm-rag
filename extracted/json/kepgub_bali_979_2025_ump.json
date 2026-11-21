@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-327",
+  "original_filename": "kepgub_bali_979_2025_ump.pdf",
+  "document_title": "Keputusan Gubernur Bali Penetapan Upah Minimum (Kepgub Bali 979 2025 Ump)",
+  "document_type": "Keputusan Gubernur",
+  "publication_year": 2025,
+  "issuing_institution": "Pemerintah Provinsi Bali",
+  "topic": "Ketenagakerjaan",
+  "subtopic": "Pengupahan & UMK",
+  "status_hukum": "BERLAKU",
+  "effective_date": "2025-01-01",
+  "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/bali/kepgub_bali_979_2025_ump.pdf",
+  "markdown_file": "extracted/markdown/kepgub_bali_979_2025_ump.md",
+  "json_file": "extracted/json/kepgub_bali_979_2025_ump.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 1,
+  "char_count": 913,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nMenimbang :\na. bahwa dalam rangka memelihara daya beli pekerja/buruh dan mendorong produktivitas daerah\nProvinsi Bali;\nb. bahwa berdasarkan hasil sidang Dewan Pengupahan Daerah Provinsi Bali telah\ndirekomendasikan penyesuaian UMP.\nMengingat :\n1. Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Perppu Cipta Kerja;\n3. Peraturan Pemerintah Nomor 51 Tahun 2023 tentang Pengupahan.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Upah Minimum Provinsi Bali Tahun 2025 sebesar Rp2.813.672,00 (dua juta delapan ratus\ntiga belas ribu enam ratus tujuh puluh dua rupiah) per bulan.\nKEDUA :\nUpah Minimum Provinsi Bali berlaku bagi pekerja/buruh dengan masa kerja kurang dari 1 (satu) tahun.\nKETIGA :\nPengusaha dilarang membayar upah lebih rendah dari Upah Minimum Provinsi.\nKEEMPAT :\nKeputusan ini mulai berlaku pada tanggal 1 Januari 2025.",
+  "chunks": [
+    {
+      "chunk_id": "DOC-327_C0001",
+      "doc_id": "DOC-327",
+      "document_title": "Keputusan Gubernur Bali Penetapan Upah Minimum (Kepgub Bali 979 2025 Ump)",
+      "heading_path": "Keputusan Gubernur Bali Penetapan Upah Minimum (Kepgub Bali 979 2025 Ump) > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nMenimbang :\na. bahwa dalam rangka memelihara daya beli pekerja/buruh dan mendorong produktivitas daerah\nProvinsi Bali;\nb. bahwa berdasarkan hasil sidang Dewan Pengupahan Daerah Provinsi Bali telah\ndirekomendasikan penyesuaian UMP.\nMengingat :\n1. Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Perppu Cipta Kerja;\n3. Peraturan Pemerintah Nomor 51 Tahun 2023 tentang Pengupahan.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Upah Minimum Provinsi Bali Tahun 2025 sebesar Rp2.813.672,00 (dua juta delapan ratus\ntiga belas ribu enam ratus tujuh puluh dua rupiah) per bulan.\nKEDUA :\nUpah Minimum Provinsi Bali berlaku bagi pekerja/buruh dengan masa kerja kurang dari 1 (satu) tahun.\nKETIGA :\nPengusaha dilarang membayar upah lebih rendah dari Upah Minimum Provinsi.\nKEEMPAT :\nKeputusan ini mulai berlaku pada tanggal 1 Januari 2025.",
+      "token_estimate": 134,
+      "topic": "Ketenagakerjaan",
+      "status_hukum": "BERLAKU",
+      "effective_date": "2025-01-01",
+      "publication_year": 2025,
+      "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/bali/kepgub_bali_979_2025_ump.pdf"
+    }
+  ]
+}

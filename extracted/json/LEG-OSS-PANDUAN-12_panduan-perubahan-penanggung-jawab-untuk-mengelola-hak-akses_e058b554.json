@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-241",
+  "original_filename": "LEG-OSS-PANDUAN-12_panduan-perubahan-penanggung-jawab-untuk-mengelola-hak-akses_e058b554.pdf",
+  "document_title": "LEG-OSS-PANDUAN-12 panduan-perubahan-penanggung-jawab-untuk-mengelola-hak-akses e058b554",
+  "document_type": "Buku Panduan / Petunjuk Teknis",
+  "publication_year": null,
+  "issuing_institution": "Kementerian Investasi/BKPM",
+  "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+  "subtopic": "Panduan",
+  "status_hukum": "TERHIMPUN",
+  "effective_date": null,
+  "source_path": "corpus/Dokumen Legalitas/panduan/LEG-OSS-PANDUAN-12_panduan-perubahan-penanggung-jawab-untuk-mengelola-hak-akses_e058b554.pdf",
+  "markdown_file": "extracted/markdown/LEG-OSS-PANDUAN-12_panduan-perubahan-penanggung-jawab-untuk-mengelola-hak-akses_e058b554.md",
+  "json_file": "extracted/json/LEG-OSS-PANDUAN-12_panduan-perubahan-penanggung-jawab-untuk-mengelola-hak-akses_e058b554.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 4,
+  "char_count": 808,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nPERUBAHAN PENANGGUNG JAWAB UNTUK MENGELOLA HAK AKSES\nJika Anda mengalami kesulitan untuk melakukan Perubahan Penanggung Jawab untuk Mengelola\nHak Akses, Anda dapat mengikuti langkah-langkah di bawah ini:\n1. Kunjungi https://oss.go.id/, pilih “MASUK”.\n\n<!-- Page 2 -->\n2. Masukkan Username dan Password Anda sebagai pengelola, lalu klik tombol MASUK.\n3. Setelah Anda memasuki Dashboard OSS, klik menu PROFIL\n\n<!-- Page 3 -->\n4. Sistem akan menampilkan Data Profil pengelola. Untuk merubah data penanggung jawab,\nsilakan klik tab ‘PENANGGUNG JAWAB’\n5. Data Penanggung Jawab akan ditampilkan secara otomati oleh sistem. Silakan klik EDIT\nFORM untuk merubah data Penanggung Jawab.\n\n<!-- Page 4 -->\n6. Lengkapi Data Penanggung Jawab terbaru, lalu klik SIMPAN untuk menyimpan Data\nPenanggung Jawab.",
+  "chunks": [
+    {
+      "chunk_id": "DOC-241_C0001",
+      "doc_id": "DOC-241",
+      "document_title": "LEG-OSS-PANDUAN-12 panduan-perubahan-penanggung-jawab-untuk-mengelola-hak-akses e058b554",
+      "heading_path": "LEG-OSS-PANDUAN-12 panduan-perubahan-penanggung-jawab-untuk-mengelola-hak-akses e058b554 > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nPERUBAHAN PENANGGUNG JAWAB UNTUK MENGELOLA HAK AKSES\nJika Anda mengalami kesulitan untuk melakukan Perubahan Penanggung Jawab untuk Mengelola\nHak Akses, Anda dapat mengikuti langkah-langkah di bawah ini:\n1. Kunjungi https://oss.go.id/, pilih “MASUK”.\n\n<!-- Page 2 -->\n2. Masukkan Username dan Password Anda sebagai pengelola, lalu klik tombol MASUK.\n3. Setelah Anda memasuki Dashboard OSS, klik menu PROFIL\n\n<!-- Page 3 -->\n4. Sistem akan menampilkan Data Profil pengelola. Untuk merubah data penanggung jawab,\nsilakan klik tab ‘PENANGGUNG JAWAB’\n5. Data Penanggung Jawab akan ditampilkan secara otomati oleh sistem. Silakan klik EDIT\nFORM untuk merubah data Penanggung Jawab.\n\n<!-- Page 4 -->\n6. Lengkapi Data Penanggung Jawab terbaru, lalu klik SIMPAN untuk menyimpan Data\nPenanggung Jawab.",
+      "token_estimate": 119,
+      "topic": "Legalitas Usaha & Perizinan Berusaha (OSS)",
+      "status_hukum": "TERHIMPUN",
+      "effective_date": null,
+      "publication_year": null,
+      "source_path": "corpus/Dokumen Legalitas/panduan/LEG-OSS-PANDUAN-12_panduan-perubahan-penanggung-jawab-untuk-mengelola-hak-akses_e058b554.pdf"
+    }
+  ]
+}

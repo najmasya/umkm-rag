@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-067",
+  "original_filename": "LAMPIRAN_4_PER_017_PJ_2015_PETUNJUK_NPPN.pdf",
+  "document_title": "Lampiran IV PER-17/PJ/2015 - Petunjuk penggunaan Norma Penghitungan Penghasilan Neto",
+  "document_type": "Lampiran Peraturan (bagian tidak terpisahkan)",
+  "publication_year": "2015",
+  "issuing_institution": "Direktorat Jenderal Pajak",
+  "topic": "Pencatatan dan Pembukuan",
+  "subtopic": "Petunjuk penggunaan NPPN; daftar pekerjaan bebas; lebih dari satu jenis usaha",
+  "status_hukum": "BERLAKU",
+  "effective_date": "2016-01-01",
+  "source_path": "corpus/pajak/LAMPIRAN_4_PER_017_PJ_2015_PETUNJUK_NPPN.pdf",
+  "markdown_file": "extracted/markdown/LAMPIRAN_4_PER_017_PJ_2015_PETUNJUK_NPPN.md",
+  "json_file": "extracted/json/LAMPIRAN_4_PER_017_PJ_2015_PETUNJUK_NPPN.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 2,
+  "char_count": 1903,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nLAMPIRAN IV\nPERATURAN DIREKTUR JENDERAL PAJAK\nNOMOR PER- 17 /PJ/2015\nTENTANG\nNORMA PENGHITUNGAN PENGHASILAN NETO\nCONTOH PEMAKAIAN NORMA\nA. Selain menjalankan usaha kantor akuntan publik di Jakarta, Nona Aurelia\nmemiliki usaha persewaan ruang kantor di kota yang sama. Sepanjang\ntahun 2016, Nona Aurelia memiliki peredaran usaha dari jasa kantor\nakuntan publik sebesar Rp1 miliar. Sedangkan dari usaha persewaan\nruang kantor\nmemperoleh\nsebesar Rp3\nmiliar.\nNona Aurelia\ntelah\nmenyampaikan pemberitahuan mengenai penggunaan Norma Penghitungan\nkepada Direktur Jenderal Pajak 3 bulan sejak awal Tahun Pajak 2016.\nKarena penghasilan yang diperoleh Nona Aurelia pada tahun 2016 dari\nusaha jasa kantor akuntan publik dan usaha persewaan ruang kantor tidak\nmelebihi Rp4,8 miliar, maka Nona Aurelia boleh menghitung penghasilan\nneto atas penghasilan yang diperoleh dari jasa kantor akuntan publik\ndengan menggunakan Norma Penghitungan Penghasilan Neto. Sedangkan\natas penghasilan yang diperoleh Nona Aurelia dari usaha persewaan ruang\nkantor dikenai PPh yang bersifat final berdasarkan PP No. 29 Tahun 1996\nsebagaimana telah diubah terakhir dengan PP No. 5 Tahun 2002 tentang\nPembayaran Pajak Penghasilan atas Penghasilan dari Persewaan Tanah\ndan/atau Bangunan.\nPenghitungan Pajak Penghasilan Nona Aurelia yang terutang pada Tahun\nPajak 2016 adalah sebagai berikut:\nPersentase penghasilan neto jasa kantor akuntan publik di kota Jakarta\nadalah sesuai dengan norma KLU 69200 untuk 10 ibukota provinsi yaitu\nsebesar 50%.\nPenghasilan Neto dari jasa\nkantor akuntan publik: 50% x Rp1.000.000.000,- = Rp500.000.000,-\nPenghasilan Tidak Kena Pajak\nsetahun untuk diri Wajib Pajak sendiri\n= Rp 24.300.000,-\nPenghasilan Kena Pajak\n= Rp475.700.000,-\nPajak Penghasilan terutang:\n5% x Rp 50.000.000,-\n= Rp 2.500.000\n15% x Rp200.000.000,-\n= Rp30.000.000\n25% x Rp225.700.000\n= Rp56.425.000\nJumlah\n= Rp88.925.000,-",
+  "chunks": [
+    {
+      "chunk_id": "DOC-067_C0001",
+      "doc_id": "DOC-067",
+      "document_title": "Lampiran IV PER-17/PJ/2015 - Petunjuk penggunaan Norma Penghitungan Penghasilan Neto",
+      "heading_path": "Lampiran IV PER-17/PJ/2015 - Petunjuk penggunaan Norma Penghitungan Penghasilan Neto > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nLAMPIRAN IV\nPERATURAN DIREKTUR JENDERAL PAJAK\nNOMOR PER- 17 /PJ/2015\nTENTANG\nNORMA PENGHITUNGAN PENGHASILAN NETO\nCONTOH PEMAKAIAN NORMA\nA. Selain menjalankan usaha kantor akuntan publik di Jakarta, Nona Aurelia\nmemiliki usaha persewaan ruang kantor di kota yang sama. Sepanjang\ntahun 2016, Nona Aurelia memiliki peredaran usaha dari jasa kantor\nakuntan publik sebesar Rp1 miliar. Sedangkan dari usaha persewaan\nruang kantor\nmemperoleh\nsebesar Rp3\nmiliar.\nNona Aurelia\ntelah\nmenyampaikan pemberitahuan mengenai penggunaan Norma Penghitungan\nkepada Direktur Jenderal Pajak 3 bulan sejak awal Tahun Pajak 2016.\nKarena penghasilan yang diperoleh Nona Aurelia pada tahun 2016 dari\nusaha jasa kantor akuntan publik dan usaha persewaan ruang kantor tidak\nmelebihi Rp4,8 miliar, maka Nona Aurelia boleh menghitung penghasilan\nneto atas penghasilan yang diperoleh dari jasa kantor akuntan publik\ndengan menggunakan Norma Penghitungan Penghasilan Neto. Sedangkan\natas penghasilan yang diperoleh Nona Aurelia dari usaha persewaan ruang\nkantor dikenai PPh yang bersifat final berdasarkan PP No. 29 Tahun 1996\nsebagaimana telah diubah terakhir dengan PP No. 5 Tahun 2002 tentang\nPembayaran Pajak Penghasilan atas Penghasilan dari Persewaan Tanah\ndan/atau Bangunan.\nPenghitungan Pajak Penghasilan Nona Aurelia yang terutang pada Tahun\nPajak 2016 adalah sebagai berikut:\nPersentase penghasilan neto jasa kantor akuntan publik di kota Jakarta\nadalah sesuai dengan norma KLU 69200 untuk 10 ibukota provinsi yaitu\nsebesar 50%.\nPenghasilan Neto dari jasa\nkantor akuntan publik: 50% x Rp1.000.000.000,- = Rp500.000.000,-\nPenghasilan Tidak Kena Pajak\nsetahun untuk diri Wajib Pajak sendiri\n= Rp 24.300.000,-\nPenghasilan Kena Pajak\n= Rp475.700.000,-\nPajak Penghasilan terutang:\n5% x Rp 50.000.000,-\n= Rp 2.500.000\n15% x Rp200.000.000,-\n= Rp30.000.000\n25% x Rp225.700.000\n= Rp56.425.000\nJumlah\n= Rp88.925.000,-",
+      "token_estimate": 268,
+      "topic": "Pencatatan dan Pembukuan",
+      "status_hukum": "BERLAKU",
+      "effective_date": "2016-01-01",
+      "publication_year": "2015",
+      "source_path": "corpus/pajak/LAMPIRAN_4_PER_017_PJ_2015_PETUNJUK_NPPN.pdf"
+    }
+  ]
+}

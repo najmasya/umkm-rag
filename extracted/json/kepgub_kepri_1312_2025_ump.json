@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-335",
+  "original_filename": "kepgub_kepri_1312_2025_ump.pdf",
+  "document_title": "Keputusan Gubernur Kepulauan Riau Penetapan Upah Minimum (Kepgub Kepri 1312 2025 Ump)",
+  "document_type": "Keputusan Gubernur",
+  "publication_year": 2025,
+  "issuing_institution": "Pemerintah Provinsi Kepulauan Riau",
+  "topic": "Ketenagakerjaan",
+  "subtopic": "Pengupahan & UMK",
+  "status_hukum": "BERLAKU",
+  "effective_date": "2025-01-01",
+  "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/kepulauan_riau/kepgub_kepri_1312_2025_ump.pdf",
+  "markdown_file": "extracted/markdown/kepgub_kepri_1312_2025_ump.md",
+  "json_file": "extracted/json/kepgub_kepri_1312_2025_ump.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 1,
+  "char_count": 696,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nMenimbang :\na. bahwa untuk menjaga kestabilan ekonomi ketenagakerjaan daerah perbatasan maritim Kepri;\nb. bahwa Dewan Pengupahan Provinsi Kepulauan Riau telah menyampaikan usulan besaran UMP.\nMengingat :\n1. Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Cipta Kerja;\n3. Peraturan Pemerintah Nomor 51 Tahun 2023 tentang Pengupahan.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Upah Minimum Provinsi Kepulauan Riau Tahun 2025 sebesar Rp3.402.492,00 per bulan.\nKEDUA :\nUpah Minimum Provinsi berlaku bagi seluruh pekerja berstatus masa kerja di bawah satu tahun.\nKETIGA :\nKeputusan ini berlaku sejak tanggal 1 Januari 2025.",
+  "chunks": [
+    {
+      "chunk_id": "DOC-335_C0001",
+      "doc_id": "DOC-335",
+      "document_title": "Keputusan Gubernur Kepulauan Riau Penetapan Upah Minimum (Kepgub Kepri 1312 2025 Ump)",
+      "heading_path": "Keputusan Gubernur Kepulauan Riau Penetapan Upah Minimum (Kepgub Kepri 1312 2025 Ump) > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nMenimbang :\na. bahwa untuk menjaga kestabilan ekonomi ketenagakerjaan daerah perbatasan maritim Kepri;\nb. bahwa Dewan Pengupahan Provinsi Kepulauan Riau telah menyampaikan usulan besaran UMP.\nMengingat :\n1. Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan;\n2. Undang-Undang Nomor 6 Tahun 2023 tentang Cipta Kerja;\n3. Peraturan Pemerintah Nomor 51 Tahun 2023 tentang Pengupahan.\n\n### MEMUTUSKAN:\nMenetapkan :\nKESATU :\nMenetapkan Upah Minimum Provinsi Kepulauan Riau Tahun 2025 sebesar Rp3.402.492,00 per bulan.\nKEDUA :\nUpah Minimum Provinsi berlaku bagi seluruh pekerja berstatus masa kerja di bawah satu tahun.\nKETIGA :\nKeputusan ini berlaku sejak tanggal 1 Januari 2025.",
+      "token_estimate": 101,
+      "topic": "Ketenagakerjaan",
+      "status_hukum": "BERLAKU",
+      "effective_date": "2025-01-01",
+      "publication_year": 2025,
+      "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/kepulauan_riau/kepgub_kepri_1312_2025_ump.pdf"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-278",
+  "original_filename": "PIP - Apa Itu Pembiayaan Ultra Mikro.md",
+  "document_title": "PIP - Apa Itu Pembiayaan Ultra Mikro",
+  "document_type": "Dokumen Panduan/Informasi",
+  "publication_year": null,
+  "issuing_institution": "Kemenkop UKM / Lembaga Keuangan",
+  "topic": "Pembiayaan & Permodalan UMKM",
+  "subtopic": "Dokumen Pembiayaan",
+  "status_hukum": "TERHIMPUN",
+  "effective_date": null,
+  "source_path": "corpus/dokumen pembiayaan/PIP - Apa Itu Pembiayaan Ultra Mikro.md",
+  "markdown_file": "extracted/markdown/PIP - Apa Itu Pembiayaan Ultra Mikro.md",
+  "json_file": "extracted/json/PIP - Apa Itu Pembiayaan Ultra Mikro.json",
+  "extraction_method": "PLAINTEXT_MD",
+  "total_pages": 1,
+  "char_count": 835,
+  "chunk_count": 1,
+  "text": "# Apa itu Pembiayaan Ultra Mikro (UMi)?\n\nJenis: ringkasan artikel resmi Pusat Investasi Pemerintah (PIP), Kementerian Keuangan.\n\nSumber: https://pip.kemenkeu.go.id/apa-itu-pembiayaan-umi\n\nPembiayaan Ultra Mikro (UMi) ditujukan bagi pelaku usaha ultra mikro yang belum dapat mengakses pembiayaan perbankan. PIP mengelola dana dari APBN dan menyalurkannya melalui mitra lembaga keuangan bukan bank (LKBB), bukan langsung kepada pelaku usaha.\n\nMenurut halaman PIP, calon penerima dapat berusaha secara perorangan atau kelompok, memiliki KTP elektronik, membutuhkan modal paling banyak Rp20 juta, dan tidak sedang menerima kredit program pemerintah lain. Skema ini menggunakan dana bergulir dan dapat disalurkan melalui pendekatan berbasis komunitas atau tanggung renteng.\n\nInformasi penyalur: https://pip.kemenkeu.go.id/data mitra debitur",
+  "chunks": [
+    {
+      "chunk_id": "DOC-278_C0001",
+      "doc_id": "DOC-278",
+      "document_title": "PIP - Apa Itu Pembiayaan Ultra Mikro",
+      "heading_path": "PIP - Apa Itu Pembiayaan Ultra Mikro > Pembukaan / Umum",
+      "content": "# Apa itu Pembiayaan Ultra Mikro (UMi)?\n\nJenis: ringkasan artikel resmi Pusat Investasi Pemerintah (PIP), Kementerian Keuangan.\n\nSumber: https://pip.kemenkeu.go.id/apa-itu-pembiayaan-umi\n\nPembiayaan Ultra Mikro (UMi) ditujukan bagi pelaku usaha ultra mikro yang belum dapat mengakses pembiayaan perbankan. PIP mengelola dana dari APBN dan menyalurkannya melalui mitra lembaga keuangan bukan bank (LKBB), bukan langsung kepada pelaku usaha.\n\nMenurut halaman PIP, calon penerima dapat berusaha secara perorangan atau kelompok, memiliki KTP elektronik, membutuhkan modal paling banyak Rp20 juta, dan tidak sedang menerima kredit program pemerintah lain. Skema ini menggunakan dana bergulir dan dapat disalurkan melalui pendekatan berbasis komunitas atau tanggung renteng.\n\nInformasi penyalur: https://pip.kemenkeu.go.id/data mitra debitur",
+      "token_estimate": 102,
+      "topic": "Pembiayaan & Permodalan UMKM",
+      "status_hukum": "TERHIMPUN",
+      "effective_date": null,
+      "publication_year": null,
+      "source_path": "corpus/dokumen pembiayaan/PIP - Apa Itu Pembiayaan Ultra Mikro.md"
+    }
+  ]
+}

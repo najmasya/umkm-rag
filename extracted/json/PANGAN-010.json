@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-305",
+  "original_filename": "PANGAN-010.json",
+  "document_title": "PANGAN-010",
+  "document_type": "Dokumen Panduan/Informasi",
+  "publication_year": null,
+  "issuing_institution": "Badan Pangan Nasional / Kementan",
+  "topic": "Standar & Pangan Olahan",
+  "subtopic": " Meta",
+  "status_hukum": "TERHIMPUN",
+  "effective_date": null,
+  "source_path": "corpus/pangan/_meta/PANGAN-010.json",
+  "markdown_file": "extracted/markdown/PANGAN-010.md",
+  "json_file": "extracted/json/PANGAN-010.json",
+  "extraction_method": "PLAINTEXT_JSON",
+  "total_pages": 1,
+  "char_count": 1976,
+  "chunk_count": 1,
+  "text": "{\n\"document id\": \"PANGAN-010\",\n\"title\": \"BPOM Luncurkan SAPA SEMESTA UMK Pangan Olahan, Kolaborasi ABG Percepat 182 UMK Peroleh Izin Edar\",\n\"institution\": \"Badan POM\",\n\"document type\": \"berita\",\n\"domain\": \"perizinan produk pangan\",\n\"document number\": \"\",\n\"year\": \"2026\",\n\"published date\": \"2026-07-27\",\n\"effective date\": \"\",\n\"status\": \"berlaku\",\n\"status note\": \"Dokumen non-regulasi; halaman aktif\",\n\"status source text\": \"\",\n\"is duplicate\": \"tidak\",\n\"duplicate of\": \"\",\n\"supersedes document id\": \"\",\n\"superseded by\": \"\",\n\"source url\": \"https://www.pom.go.id/siaran-pers/bpom-luncurkan-sapa-semesta-umk-pangan-olahan-kolaborasi-abg-percepat-182-umk-peroleh-izin-edar\",\n\"metadata page url\": \"https://www.pom.go.id/siaran-pers/bpom-luncurkan-sapa-semesta-umk-pangan-olahan-kolaborasi-abg-percepat-182-umk-peroleh-izin-edar\",\n\"resolved url\": \"https://www.pom.go.id/siaran-pers/bpom-luncurkan-sapa-semesta-umk-pangan-olahan-kolaborasi-abg-percepat-182-umk-peroleh-izin-edar\",\n\"accessed at\": \"2026-11-19T08:50:03+00:00\",\n\"http status\": 200,\n\"content type\": \"text/html; charset=UTF-8\",\n\"file path\": \"data/raw/pangan/berita/PANGAN-010 bpom-luncurkan-sapa-semesta-umk-pangan-olahan-kolaborasi-abg 9d558d1c.html\",\n\"text path\": \"\",\n\"file hash sha256\": \"9d558d1c6fc5b54b7b0d5587efbae6b806b8d53da6f1e6e6a97b59ee48d8d2ff\",\n\"file size bytes\": 59400,\n\"language\": \"id\",\n\"verification status\": \"verified primary\",\n\"kbli version\": \"\",\n\"notes\": \"Fase 1 | Judul halaman: Siaran Pers | Badan Pengawas Obat dan Makanan\",\n\"umkm relevance\": \"direct\",\n\"umkm evidence\": \"182 UMK di 14 wilayah berhasil memperoleh nomor izin edar BPOM melalui kolaborasi ABG.\",\n\"rights status\": \"government\",\n\"usage note\": \"Sumber pemerintah; kutip dengan atribusi.\",\n\"author\": \"Brandoctors\",\n\"isbn\": \"\",\n\"publisher\": \"Badan POM\",\n\"source kind\": \"external\",\n\"note\": \"Metadata direkam otomatis dari halaman resmi; status keberlakuan mengikuti sumber primer dan wajib diverifikasi ulang sebelum digunakan untuk jawaban.\"\n}",
+  "chunks": [
+    {
+      "chunk_id": "DOC-305_C0001",
+      "doc_id": "DOC-305",
+      "document_title": "PANGAN-010",
+      "heading_path": "PANGAN-010 > Pembukaan / Umum",
+      "content": "{\n\"document id\": \"PANGAN-010\",\n\"title\": \"BPOM Luncurkan SAPA SEMESTA UMK Pangan Olahan, Kolaborasi ABG Percepat 182 UMK Peroleh Izin Edar\",\n\"institution\": \"Badan POM\",\n\"document type\": \"berita\",\n\"domain\": \"perizinan produk pangan\",\n\"document number\": \"\",\n\"year\": \"2026\",\n\"published date\": \"2026-07-27\",\n\"effective date\": \"\",\n\"status\": \"berlaku\",\n\"status note\": \"Dokumen non-regulasi; halaman aktif\",\n\"status source text\": \"\",\n\"is duplicate\": \"tidak\",\n\"duplicate of\": \"\",\n\"supersedes document id\": \"\",\n\"superseded by\": \"\",\n\"source url\": \"https://www.pom.go.id/siaran-pers/bpom-luncurkan-sapa-semesta-umk-pangan-olahan-kolaborasi-abg-percepat-182-umk-peroleh-izin-edar\",\n\"metadata page url\": \"https://www.pom.go.id/siaran-pers/bpom-luncurkan-sapa-semesta-umk-pangan-olahan-kolaborasi-abg-percepat-182-umk-peroleh-izin-edar\",\n\"resolved url\": \"https://www.pom.go.id/siaran-pers/bpom-luncurkan-sapa-semesta-umk-pangan-olahan-kolaborasi-abg-percepat-182-umk-peroleh-izin-edar\",\n\"accessed at\": \"2026-11-19T08:50:03+00:00\",\n\"http status\": 200,\n\"content type\": \"text/html; charset=UTF-8\",\n\"file path\": \"data/raw/pangan/berita/PANGAN-010 bpom-luncurkan-sapa-semesta-umk-pangan-olahan-kolaborasi-abg 9d558d1c.html\",\n\"text path\": \"\",\n\"file hash sha256\": \"9d558d1c6fc5b54b7b0d5587efbae6b806b8d53da6f1e6e6a97b59ee48d8d2ff\",\n\"file size bytes\": 59400,\n\"language\": \"id\",\n\"verification status\": \"verified primary\",\n\"kbli version\": \"\",\n\"notes\": \"Fase 1 | Judul halaman: Siaran Pers | Badan Pengawas Obat dan Makanan\",\n\"umkm relevance\": \"direct\",\n\"umkm evidence\": \"182 UMK di 14 wilayah berhasil memperoleh nomor izin edar BPOM melalui kolaborasi ABG.\",\n\"rights status\": \"government\",\n\"usage note\": \"Sumber pemerintah; kutip dengan atribusi.\",\n\"author\": \"Brandoctors\",\n\"isbn\": \"\",\n\"publisher\": \"Badan POM\",\n\"source kind\": \"external\",\n\"note\": \"Metadata direkam otomatis dari halaman resmi; status keberlakuan mengikuti sumber primer dan wajib diverifikasi ulang sebelum digunakan untuk jawaban.\"\n}",
+      "token_estimate": 185,
+      "topic": "Standar & Pangan Olahan",
+      "status_hukum": "TERHIMPUN",
+      "effective_date": null,
+      "publication_year": null,
+      "source_path": "corpus/pangan/_meta/PANGAN-010.json"
+    }
+  ]
+}

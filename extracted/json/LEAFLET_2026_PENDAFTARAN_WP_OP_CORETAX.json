@@ -1,0 +1,35 @@
+{
+  "document_id": "DOC-044",
+  "original_filename": "LEAFLET_2026_PENDAFTARAN_WP_OP_CORETAX.pdf",
+  "document_title": "Leaflet Pendaftaran Wajib Pajak Orang Pribadi Penduduk pada Coretax (v20260105)",
+  "document_type": "Leaflet / Publikasi DJP",
+  "publication_year": "2026",
+  "issuing_institution": "Direktorat Jenderal Pajak",
+  "topic": "Pendaftaran dan Perubahan Data",
+  "subtopic": "Pendaftaran WP Orang Pribadi penduduk pada Coretax; NIK",
+  "status_hukum": "BERLAKU",
+  "effective_date": "2026-01-05",
+  "source_path": "corpus/pajak/LEAFLET_2026_PENDAFTARAN_WP_OP_CORETAX.pdf",
+  "markdown_file": "extracted/markdown/LEAFLET_2026_PENDAFTARAN_WP_OP_CORETAX.md",
+  "json_file": "extracted/json/LEAFLET_2026_PENDAFTARAN_WP_OP_CORETAX.json",
+  "extraction_method": "PDFPLUMBER_FITZ_DIGITAL",
+  "total_pages": 2,
+  "char_count": 1823,
+  "chunk_count": 1,
+  "text": "<!-- Page 1 -->\nLangkah terakhir, checklist konﬁrmasi\npernyataan kepatuhan\nTerakhir, Klik tombol ajukan\npermohonan\nCek secara berkala inbox e-mail anda untuk\nmendapatkan informasi terkait penerbitan\nNPWP anda\n7\nSelamat, pembuatan NPWP anda berhasil\nPENDAFTARAN\nWAJIB PAJAK\nORANG PRIBADI\nPENDUDUK\nSeri Umum\nPendaftaran Wajib Pajak\nOrang Pribadi dapat\ndilakukan secara mandiri\noleh calon Wajib Pajak\ndengan Coretax pada laman\ncoretaxdjp.pajak.go.id\nKontak Kami:\nPindai untuk informasi lebih lanjut:\nKring Pajak\n1500 200\nSitus Pajak\npajak.go.id\n@DitjenPajakRI\n\n<!-- Page 2 -->\nKlik\nKunjungi coretaxdjp.pajak.go.id\nKlik\nIsikan data dan identitas Wajib Pajak\nIsikan data sumber penghasilan, lalu\nklik\nNote: Pastikan sudah checklist pada kolom\nkode KLU\nTerdapat dua alamat yang harus diisi,\nyakni alamat domisili dan alamat\nsesuai KTP\nData pada kolom “Alamat sesuai\nKTP”, wajib disamakan tepat seperti\ndata KTP\nIsikan Data geometris sehingga\nmuncul data berupa altitude dan\nlatitude\nPastikan foto berhasil tervalidasi oleh\nsistem, klik\nKlik tombol\nJika veriﬁkasi berhasil, klik\nLakukan validasi foto,\ndapat dalam bentuk\nunggahan foto,\nmaupun ambil foto\nterbaru pada kamera\nLakukan veriﬁkasi e-mail dan Nomor\nHandphone\nTambahkan orang yang memiliki\nhubungan istimewa. Lalu klik\nInput Kode OTP yang dikirim ke inbox\ne-mail dan Nomor Handphone anda\nJika data sudah lengkap dan benar, klik\ntombol\nJika data berhasil diveriﬁkasi, klik\nPilih “Perorangan” untuk\npendaftaran Wajib Pajak\nOrang Pribadi\n1\nProses pengisian data terbagi menjadi 7\nlangkah. Calon Wajib Pajak diharapkan\nmengisi data dengan lengkap dan benar\nsesuai keadaan sebenarnya\nApabila sudah memiliki\nNIK, pilih tombol “Ya, ....”\nPilih jenis pendaftaran yang\nsesuai untuk NIK anda\nJika data berhasil diveriﬁkasi, klik\n1\n2\n3\n4\n5\n6\nAwal\nPersiapan Registrasi\nPengisian Data",
+  "chunks": [
+    {
+      "chunk_id": "DOC-044_C0001",
+      "doc_id": "DOC-044",
+      "document_title": "Leaflet Pendaftaran Wajib Pajak Orang Pribadi Penduduk pada Coretax (v20260105)",
+      "heading_path": "Leaflet Pendaftaran Wajib Pajak Orang Pribadi Penduduk pada Coretax (v20260105) > Pembukaan / Umum",
+      "content": "<!-- Page 1 -->\nLangkah terakhir, checklist konﬁrmasi\npernyataan kepatuhan\nTerakhir, Klik tombol ajukan\npermohonan\nCek secara berkala inbox e-mail anda untuk\nmendapatkan informasi terkait penerbitan\nNPWP anda\n7\nSelamat, pembuatan NPWP anda berhasil\nPENDAFTARAN\nWAJIB PAJAK\nORANG PRIBADI\nPENDUDUK\nSeri Umum\nPendaftaran Wajib Pajak\nOrang Pribadi dapat\ndilakukan secara mandiri\noleh calon Wajib Pajak\ndengan Coretax pada laman\ncoretaxdjp.pajak.go.id\nKontak Kami:\nPindai untuk informasi lebih lanjut:\nKring Pajak\n1500 200\nSitus Pajak\npajak.go.id\n@DitjenPajakRI\n\n<!-- Page 2 -->\nKlik\nKunjungi coretaxdjp.pajak.go.id\nKlik\nIsikan data dan identitas Wajib Pajak\nIsikan data sumber penghasilan, lalu\nklik\nNote: Pastikan sudah checklist pada kolom\nkode KLU\nTerdapat dua alamat yang harus diisi,\nyakni alamat domisili dan alamat\nsesuai KTP\nData pada kolom “Alamat sesuai\nKTP”, wajib disamakan tepat seperti\ndata KTP\nIsikan Data geometris sehingga\nmuncul data berupa altitude dan\nlatitude\nPastikan foto berhasil tervalidasi oleh\nsistem, klik\nKlik tombol\nJika veriﬁkasi berhasil, klik\nLakukan validasi foto,\ndapat dalam bentuk\nunggahan foto,\nmaupun ambil foto\nterbaru pada kamera\nLakukan veriﬁkasi e-mail dan Nomor\nHandphone\nTambahkan orang yang memiliki\nhubungan istimewa. Lalu klik\nInput Kode OTP yang dikirim ke inbox\ne-mail dan Nomor Handphone anda\nJika data sudah lengkap dan benar, klik\ntombol\nJika data berhasil diveriﬁkasi, klik\nPilih “Perorangan” untuk\npendaftaran Wajib Pajak\nOrang Pribadi\n1\nProses pengisian data terbagi menjadi 7\nlangkah. Calon Wajib Pajak diharapkan\nmengisi data dengan lengkap dan benar\nsesuai keadaan sebenarnya\nApabila sudah memiliki\nNIK, pilih tombol “Ya, ....”\nPilih jenis pendaftaran yang\nsesuai untuk NIK anda\nJika data berhasil diveriﬁkasi, klik\n1\n2\n3\n4\n5\n6\nAwal\nPersiapan Registrasi\nPengisian Data",
+      "token_estimate": 265,
+      "topic": "Pendaftaran dan Perubahan Data",
+      "status_hukum": "BERLAKU",
+      "effective_date": "2026-01-05",
+      "publication_year": "2026",
+      "source_path": "corpus/pajak/LEAFLET_2026_PENDAFTARAN_WP_OP_CORETAX.pdf"
+    }
+  ]
+}
