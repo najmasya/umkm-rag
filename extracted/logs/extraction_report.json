@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-11-21 11:29:53",
+  "catalog_total_files": 497,
+  "clean_ready_documents": 372,
+  "redundant_documents_excluded": 30,
+  "documents_with_tables": 75,
+  "total_chars_extracted": 39076071,
+  "total_chunks_extracted": 23756,
+  "naming_convention": "IDENTICAL_TO_ORIGINAL_BASENAME",
+  "output_formats": [
+    "MARKDOWN",
+    "INDIVIDUAL_JSON",
+    "DOCUMENTS_JSONL",
+    "CHUNKS_JSONL"
+  ],
+  "output_paths": {
+    "markdown_dir": "C:\\Users\\yoeke\\Documents\\Sains Data 5\\NLP\\project\\extracted\\markdown",
+    "json_dir": "C:\\Users\\yoeke\\Documents\\Sains Data 5\\NLP\\project\\extracted\\json",
+    "documents_jsonl": "C:\\Users\\yoeke\\Documents\\Sains Data 5\\NLP\\project\\extracted\\jsonl\\corpus_documents.jsonl",
+    "chunks_jsonl": "C:\\Users\\yoeke\\Documents\\Sains Data 5\\NLP\\project\\extracted\\jsonl\\corpus_chunks.jsonl"
+  }
+}
