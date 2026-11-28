@@ -1,0 +1,1304 @@
+[
+  {
+    "id": "Q001",
+    "query": "Berapa batas peredaran bruto (omzet) Wajib Pajak Orang Pribadi UMKM yang tidak dikenai PPh Final 0,5%?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Wajib Pajak Orang Pribadi yang memiliki peredaran bruto tertentu tidak dikenai PPh Final atas bagian peredaran bruto sampai dengan Rp500.000.000,00 dalam 1 tahun pajak. PPh Final 0,5% hanya dihitung atas bagian omzet yang melebihi Rp500 juta.",
+    "expected_source_ids": [
+      "DOC-011"
+    ],
+    "relevant_clause": "PP No. 55 Tahun 2022 Pasal 56 ayat (1) dan (2)"
+  },
+  {
+    "id": "Q002",
+    "query": "Berapa lama jangka waktu maksimal pengenaan tarif PPh Final 0,5% bagi Wajib Pajak Badan berbentuk PT Perseroan Terbatas?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Jangka waktu pengenaan PPh Final 0,5% paling lama 3 tahun pajak untuk Wajib Pajak Badan berbentuk Perseroan Terbatas (PT), terhitung sejak tahun pajak terdaftar atau sejak berlakunya peraturan.",
+    "expected_source_ids": [
+      "DOC-011"
+    ],
+    "relevant_clause": "PP No. 55 Tahun 2022 Pasal 59 ayat (1) huruf a"
+  },
+  {
+    "id": "Q003",
+    "query": "Berapa jangka waktu maksimal pemanfaatan PPh Final 0,5% untuk Wajib Pajak Koperasi, CV, atau Firma?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Paling lama 4 tahun pajak untuk Wajib Pajak Badan berbentuk koperasi, persekutuan komanditer (CV), atau firma.",
+    "expected_source_ids": [
+      "DOC-011"
+    ],
+    "relevant_clause": "PP No. 55 Tahun 2022 Pasal 59 ayat (1) huruf b"
+  },
+  {
+    "id": "Q004",
+    "query": "Kapan batas waktu penyampaian Surat Pemberitahuan Tahunan (SPT) Pajak Penghasilan untuk Wajib Pajak Orang Pribadi?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Batas waktu penyampaian SPT Tahunan PPh Wajib Pajak Orang Pribadi paling lama 3 bulan setelah akhir tahun pajak (31 Maret).",
+    "expected_source_ids": [
+      "DOC-018"
+    ],
+    "relevant_clause": "PP No. 50 Tahun 2022 Pasal 8"
+  },
+  {
+    "id": "Q005",
+    "query": "Bagaimana batas peredaran bruto maksimal agar pelaku usaha mikro dan kecil berhak menggunakan Norma Penghitungan Penghasilan Neto (NPPN)?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Wajib Pajak Orang Pribadi yang melakukan kegiatan usaha atau pekerjaan bebas dengan peredaran bruto kurang dari Rp4.800.000.000,00 dalam 1 tahun dapat menghitung penghasilan neto menggunakan NPPN, dengan syarat memberitahukan kepada Direktur Jenderal Pajak.",
+    "expected_source_ids": [
+      "DOC-034"
+    ],
+    "relevant_clause": "PER-17/PJ/2015 Pasal 2 ayat (1) dan (2)"
+  },
+  {
+    "id": "Q006",
+    "query": "Kapan batas waktu pemberitahuan penggunaan NPPN harus disampaikan ke Direktorat Jenderal Pajak?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Pemberitahuan penggunaan NPPN wajib disampaikan dalam jangka waktu 3 bulan pertama dari tahun pajak yang bersangkutan.",
+    "expected_source_ids": [
+      "DOC-034"
+    ],
+    "relevant_clause": "PER-17/PJ/2015 Pasal 2 ayat (3)"
+  },
+  {
+    "id": "Q007",
+    "query": "Apakah pelaku UMKM yang memilih pembukuan masih boleh kembali menggunakan skema PPh Final 0,5% di tahun berikutnya?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "medium",
+    "query_type": "negative_constraint",
+    "is_answerable": true,
+    "expected_answer": "Tidak boleh. Wajib Pajak yang telah memilih untuk dikenai PPh berdasarkan ketentuan umum (pembukuan/tarif Pasal 17 UU PPh) tidak dapat memilih kembali untuk dikenai PPh Final PP 55/2022 untuk tahun-tahun pajak berikutnya.",
+    "expected_source_ids": [
+      "DOC-011"
+    ],
+    "relevant_clause": "PP No. 55 Tahun 2022 Pasal 58 ayat (3)"
+  },
+  {
+    "id": "Q008",
+    "query": "Bagaimana ketentuan pemotongan PPh Final 0,5% jika UMKM bertransaksi dengan pemotong atau pemungut pajak pemerintah?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "medium",
+    "query_type": "multi-hop",
+    "is_answerable": true,
+    "expected_answer": "Pemotong atau pemungut pajak melakukan pemotongan PPh Final sebesar 0,5% atas transaksi pembayaran kepada WP UMKM, sepanjang WP menyerahkan fotokopi Surat Keterangan PP 55/2022 yang telah terkonfirmasi keabsahannya dalam sistem informasi DJP.",
+    "expected_source_ids": [
+      "DOC-011"
+    ],
+    "relevant_clause": "PP No. 55 Tahun 2022 Pasal 62 ayat (1) dan (2)"
+  },
+  {
+    "id": "Q009",
+    "query": "Berapa sanksi denda administrasi bagi Wajib Pajak Orang Pribadi yang terlambat menyampaikan SPT Tahunan?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Dikenai sanksi administrasi berupa denda sebesar Rp100.000,00 untuk SPT Tahunan Pajak Penghasilan Wajib Pajak Orang Pribadi.",
+    "expected_source_ids": [
+      "DOC-018"
+    ],
+    "relevant_clause": "PP No. 50 Tahun 2022 Pasal 12 jo UU KUP"
+  },
+  {
+    "id": "Q010",
+    "query": "Dalam sistem Coretax, apa fungsi Kode Otorisasi DJP bagi Wajib Pajak UMKM?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Kode Otorisasi DJP berfungsi sebagai alat verifikasi dan autentikasi tanda tangan elektronik untuk mengakses layanan perpajakan elektronik, melaporkan SPT, serta menandatangani bukti potong atau faktur di portal Coretax.",
+    "expected_source_ids": [
+      "DOC-045",
+      "DOC-052"
+    ],
+    "relevant_clause": "Buku Manual Coretax DJP & PER-8/PJ/2025"
+  },
+  {
+    "id": "Q011",
+    "query": "Apa perbedaan kewajiban PPh Final UMKM pada aturan lama PP 23/2018 dibanding aturan baru PP 55/2022 terkait batas omzet bebas pajak?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "hard",
+    "query_type": "temporal",
+    "is_answerable": true,
+    "expected_answer": "Pada aturan lama (PP 23/2018), tidak ada batas omzet bebas pajak; setiap rupiah omzet langsung dikenakan tarif 0,5%. Pada aturan baru (PP 55/2022 sesuai UU 7/2021 HPP), WP Orang Pribadi UMKM diberikan fasilitas batas omzet tidak kena pajak sampai Rp500 juta dalam 1 tahun pajak.",
+    "expected_source_ids": [
+      "DOC-011",
+      "DOC-289"
+    ],
+    "relevant_clause": "PP No. 55 Tahun 2022 Pasal 56 jo Penjelasan PP 20/2026"
+  },
+  {
+    "id": "Q012",
+    "query": "Bagaimana batas peredaran bruto untuk kewajiban pengukuhan Pengusaha Kena Pajak (PKP) bagi usaha UMKM?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Pengusaha yang memiliki peredaran bruto tahunan di atas Rp4.800.000.000,00 wajib melaporkan usahanya untuk dikukuhkan sebagai Pengusaha Kena Pajak (PKP) dan memungut PPN. Pengusaha dengan omzet sampai dengan Rp4,8 miliar berstatus non-PKP namun dapat memilih dikukuhkan sebagai PKP.",
+    "expected_source_ids": [
+      "DOC-018",
+      "DOC-016"
+    ],
+    "relevant_clause": "PER-7/PJ/2025 jo PMK Batasan PKP"
+  },
+  {
+    "id": "Q013",
+    "query": "Jika seorang pemilik warung makan Orang Pribadi memiliki omzet Rp400 juta dalam setahun, berapakah PPh Final yang harus dibayarkan?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "PPh Final yang harus dibayar adalah Rp0 (nihil), karena omzet kumulatif Rp400 juta masih berada di bawah batasan tidak kena pajak Rp500.000.000 sesuai Pasal 56 ayat (2) PP 55/2022.",
+    "expected_source_ids": [
+      "DOC-011"
+    ],
+    "relevant_clause": "PP No. 55 Tahun 2022 Pasal 56 ayat (2)"
+  },
+  {
+    "id": "Q014",
+    "query": "Jika seorang pelaku usaha Orang Pribadi memperoleh omzet Rp700 juta dalam setahun pajak, berapakah PPh Final terutangnya?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "hard",
+    "query_type": "multi-hop",
+    "is_answerable": true,
+    "expected_answer": "PPh Final terutang adalah sebesar Rp1.000.000,00. Penghitungannya: bagian omzet Rp500 juta pertama bebas pajak (0%), dan tarif 0,5% hanya dikenakan atas selisih omzet di atas Rp500 juta, yaitu (Rp700.000.000 - Rp500.000.000) x 0,5% = Rp200.000.000 x 0,5% = Rp1.000.000.",
+    "expected_source_ids": [
+      "DOC-011"
+    ],
+    "relevant_clause": "PP No. 55 Tahun 2022 Pasal 56 ayat (3)"
+  },
+  {
+    "id": "Q015",
+    "query": "Apakah jasa boga atau katering yang dilakukan oleh usaha mikro dikenai Pajak Pertambahan Nilai (PPN) atau Pajak Daerah (PBJT)?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "hard",
+    "query_type": "multi-hop",
+    "is_answerable": true,
+    "expected_answer": "Makanan dan minuman yang disajikan di hotel, restoran, rumah makan, warung, serta jasa boga atau katering bukan merupakan objek PPN melainkan objek Pajak Daerah (Pajak Barang dan Jasa Tertentu / PBJT Makanan dan Minuman).",
+    "expected_source_ids": [
+      "DOC-018",
+      "DOC-011"
+    ],
+    "relevant_clause": "UU No. 1 Tahun 2022 HKPD & PP 55/2022"
+  },
+  {
+    "id": "Q016",
+    "query": "Bagaimana ketentuan pembukuan bagi Wajib Pajak Badan UMKM berbentuk PT dan CV?",
+    "topic": "Perpajakan UMKM",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Wajib Pajak Badan (termasuk PT, CV, dan Koperasi) diwajibkan menyelenggarakan pembukuan di Indonesia, yang diselenggarakan dengan memperhatikan iktikad baik dan mencerminkan keadaan atau kegiatan usaha yang sebenarnya.",
+    "expected_source_ids": [
+      "DOC-018",
+      "DOC-033"
+    ],
+    "relevant_clause": "PP No. 50 Tahun 2022 Pasal 3 jo UU KUP"
+  },
+  {
+    "id": "Q017",
+    "query": "Berapa besaran Upah Minimum Provinsi (UMP) DKI Jakarta yang berlaku untuk tahun 2026?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Besaran Upah Minimum Provinsi DKI Jakarta tahun 2026 adalah sebesar Rp5.396.761,00 per bulan.",
+    "expected_source_ids": [
+      "DOC-332"
+    ],
+    "relevant_clause": "Kepgub DKI Jakarta No. 1353 Tahun 2025 Diktum KESATU"
+  },
+  {
+    "id": "Q018",
+    "query": "Berapa besaran Upah Minimum Kabupaten/Kota (UMK) tahun 2026 untuk Kota Yogyakarta?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Besaran UMK Kota Yogyakarta tahun 2026 adalah sebesar Rp2.827.593,00 per bulan.",
+    "expected_source_ids": [
+      "DOC-196"
+    ],
+    "relevant_clause": "Kepgub DIY No. 443/2025 Lampiran Tabel No. 1"
+  },
+  {
+    "id": "Q019",
+    "query": "Berapa besaran UMK tahun 2026 untuk Kabupaten Gunungkidul?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Besaran UMK Kabupaten Gunungkidul tahun 2026 adalah sebesar Rp2.468.378,00 per bulan.",
+    "expected_source_ids": [
+      "DOC-196"
+    ],
+    "relevant_clause": "Kepgub DIY No. 443/2025 Lampiran Tabel No. 5"
+  },
+  {
+    "id": "Q020",
+    "query": "Berapa besaran Upah Minimum Kota (UMK) Surabaya tahun 2026?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Besaran UMK Kota Surabaya tahun 2026 adalah sebesar Rp4.994.084,00 per bulan.",
+    "expected_source_ids": [
+      "DOC-329"
+    ],
+    "relevant_clause": "Kepgub Jawa Timur No. 802/2025 Lampiran Tabel UMK Jawa Timur No. 1"
+  },
+  {
+    "id": "Q021",
+    "query": "Berapa besaran UMK Kota Bandung yang berlaku untuk tahun 2026?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Besaran UMK Kota Bandung tahun 2026 adalah sebesar Rp4.475.292,00 per bulan.",
+    "expected_source_ids": [
+      "DOC-333"
+    ],
+    "relevant_clause": "Kepgub Jawa Barat No. 561/2025 Lampiran UMK Kota Bandung"
+  },
+  {
+    "id": "Q022",
+    "query": "Berapa besaran UMK Kabupaten Badung di Provinsi Bali untuk tahun 2026?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Besaran UMK Kabupaten Badung tahun 2026 adalah sebesar Rp3.528.000,00 per bulan.",
+    "expected_source_ids": [
+      "DOC-328"
+    ],
+    "relevant_clause": "Kepgub Bali No. 980 Tahun 2025 Lampiran Tabel No. 2"
+  },
+  {
+    "id": "Q023",
+    "query": "Apakah ketentuan Upah Minimum Provinsi (UMP/UMK) wajib diberlakukan secara kaku pada usaha mikro dan usaha kecil?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Ketentuan upah minimum dikecualikan bagi Usaha Mikro dan Usaha Kecil. Upah pada usaha mikro dan kecil ditetapkan berdasarkan kesepakatan antara pengusaha dan pekerja/buruh, dengan batasan paling sedikit persentase tertentu dari rata-rata konsumsi masyarakat.",
+    "expected_source_ids": [
+      "DOC-001",
+      "DOC-021"
+    ],
+    "relevant_clause": "PP No. 7 Tahun 2021 jo UU No. 6 Tahun 2023 Cipta Kerja Pasal 90B"
+  },
+  {
+    "id": "Q024",
+    "query": "Berapa batasan minimal upah bagi usaha mikro dan usaha kecil menurut UU Cipta Kerja?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "hard",
+    "query_type": "multi-hop",
+    "is_answerable": true,
+    "expected_answer": "Upah pada Usaha Mikro dan Kecil paling sedikit sebesar 50% dari rata-rata konsumsi masyarakat di tingkat provinsi, dengan nilai upah yang disepakati minimal 25% di atas garis kemiskinan di tingkat provinsi berdasarkan data instansi berwenang (BPS).",
+    "expected_source_ids": [
+      "DOC-021",
+      "DOC-151"
+    ],
+    "relevant_clause": "UU No. 6 Tahun 2023 Pasal 90B ayat (2) dan (3)"
+  },
+  {
+    "id": "Q025",
+    "query": "Program jaminan sosial apa sajakah yang wajib diikutsertakan oleh pemberi kerja pada BPJS Ketenagakerjaan?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Pemberi kerja wajib mendaftarkan pekerjanya dalam program Jaminan Kecelakaan Kerja (JKK), Jaminan Kematian (JKM), Jaminan Hari Tua (JHT), dan Jaminan Pensiun (JP) sesuai skala usaha, serta Jaminan Kehilangan Pekerjaan (JKP).",
+    "expected_source_ids": [
+      "DOC-151",
+      "DOC-152"
+    ],
+    "relevant_clause": "Regulasi BPJS Ketenagakerjaan & UU Cipta Kerja"
+  },
+  {
+    "id": "Q026",
+    "query": "Berapa besaran iuran Jaminan Kecelakaan Kerja (JKK) pada BPJS Ketenagakerjaan untuk tingkat risiko sangat rendah?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Besaran iuran JKK untuk kelompok tingkat risiko sangat rendah adalah 0,24% dari upah sebulan, yang seluruhnya dibayarkan oleh pemberi kerja.",
+    "expected_source_ids": [
+      "DOC-151"
+    ],
+    "relevant_clause": "Pedoman Iuran BPJS Ketenagakerjaan"
+  },
+  {
+    "id": "Q027",
+    "query": "Berapa persentase iuran Jaminan Kematian (JKM) yang ditanggung oleh pemberi kerja setiap bulannya?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Iuran JKM sebesar 0,30% dari upah sebulan dan ditanggung sepenuhnya oleh pemberi kerja.",
+    "expected_source_ids": [
+      "DOC-151"
+    ],
+    "relevant_clause": "Pedoman Iuran BPJS Ketenagakerjaan"
+  },
+  {
+    "id": "Q028",
+    "query": "Berapa durasi maksimal masa kerja untuk Perjanjian Kerja Waktu Tertentu (PKWT) berdasarkan regulasi ketenagakerjaan terbaru?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "PKWT berdasarkan jangka waktu dapat dibuat untuk jangka waktu paling lama 5 tahun, termasuk perpanjangannya.",
+    "expected_source_ids": [
+      "DOC-021",
+      "DOC-151"
+    ],
+    "relevant_clause": "PP No. 35 Tahun 2021 Pasal 8"
+  },
+  {
+    "id": "Q029",
+    "query": "Apakah pengusaha UMKM wajib memberikan uang kompensasi kepada pekerja PKWT yang berakhir masa kontraknya?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "hard",
+    "query_type": "multi-hop",
+    "is_answerable": true,
+    "expected_answer": "Pengusaha wajib memberikan uang kompensasi kepada pekerja yang telah memiliki masa kerja paling sedikit 1 bulan secara terus-menerus saat PKWT berakhir, dihitung secara proporsional masa kerja dibagi 12 dikali 1 bulan upah.",
+    "expected_source_ids": [
+      "DOC-021",
+      "DOC-151"
+    ],
+    "relevant_clause": "PP No. 35 Tahun 2021 Pasal 15 dan Pasal 16"
+  },
+  {
+    "id": "Q030",
+    "query": "Berapa jam kerja reguler yang diizinkan dalam seminggu untuk sistem 5 hari kerja menurut undang-undang?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Untuk 5 hari kerja dalam 1 minggu, waktu kerja adalah 8 jam sehari dan paling banyak 40 jam dalam 1 minggu.",
+    "expected_source_ids": [
+      "DOC-021"
+    ],
+    "relevant_clause": "UU No. 6 Tahun 2023 Pasal 77 ayat (2) huruf b"
+  },
+  {
+    "id": "Q031",
+    "query": "Berapa besaran UMK tahun 2026 untuk Kota Jayapura di Provinsi Papua?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Besaran UMK Kota Jayapura tahun 2026 adalah sebesar Rp4.250.000,00 per bulan.",
+    "expected_source_ids": [
+      "DOC-353"
+    ],
+    "relevant_clause": "Kepgub Papua Penetapan Upah Minimum 2025/2026"
+  },
+  {
+    "id": "Q032",
+    "query": "Berapa denda keterlambatan pembayaran iuran BPJS Ketenagakerjaan yang dikenakan kepada pemberi kerja?",
+    "topic": "Ketenagakerjaan",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Pemberi kerja yang terlambat membayar iuran dikenakan denda sebesar 2% untuk setiap bulan keterlambatan yang dihitung dari total iuran yang tertunggak.",
+    "expected_source_ids": [
+      "DOC-151"
+    ],
+    "relevant_clause": "Pedoman Sanksi dan Kepatuhan BPJS Ketenagakerjaan"
+  },
+  {
+    "id": "Q033",
+    "query": "Produk pangan olahan jenis apa sajakah yang dapat memperoleh Sertifikat Produksi Pangan Industri Rumah Tangga (SPP-IRT)?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "SPP-IRT diberikan untuk pangan olahan hasil produksi Industri Rumah Tangga (IRTP) yang beredar di wilayah Indonesia, dengan tempat usaha di tempat tinggal dan menggunakan peralatan manual hingga semi otomatis, serta tidak termasuk pangan berisiko tinggi atau pangan wajib SNI/izin edar BPOM.",
+    "expected_source_ids": [
+      "DOC-089"
+    ],
+    "relevant_clause": "PerBPOM No. 4 Tahun 2024 tentang SPP-IRT Pasal 2 dan 3"
+  },
+  {
+    "id": "Q034",
+    "query": "Pangan olahan apa saja yang dilarang diproduksi menggunakan izin SPP-IRT dan wajib memiliki Izin Edar BPOM?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "medium",
+    "query_type": "multi-hop",
+    "is_answerable": true,
+    "expected_answer": "Pangan yang dilarang ber-SPP-IRT meliputi pangan steril komersial (retort/kaleng), pangan yang diproses pasteurisasi/beku berisiko (frozen food daging/ikan), pangan formula bayi/diet khusus, air minum dalam kemasan (AMDK), serta pangan berbahan baku susu olahan.",
+    "expected_source_ids": [
+      "DOC-089"
+    ],
+    "relevant_clause": "PerBPOM No. 4 Tahun 2024 Lampiran Kategori Pangan Dilarang SPP-IRT"
+  },
+  {
+    "id": "Q035",
+    "query": "Berapa lama masa berlaku Sertifikat Produksi Pangan Industri Rumah Tangga (SPP-IRT)?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Masa berlaku SPP-IRT adalah 5 tahun dan dapat diperpanjang sepanjang memenuhi persyaratan cara produksi pangan yang baik.",
+    "expected_source_ids": [
+      "DOC-089"
+    ],
+    "relevant_clause": "PerBPOM No. 4 Tahun 2024 Pasal 8"
+  },
+  {
+    "id": "Q036",
+    "query": "Informasi wajib apa sajakah yang harus tercantum pada label kemasan pangan olahan menurut PerBPOM?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "medium",
+    "query_type": "multi-hop",
+    "is_answerable": true,
+    "expected_answer": "Label wajib memuat minimal: nama produk, daftar bahan/komposisi, berat bersih/isi bersih, nama dan alamat pihak yang memproduksi/mengimpor, halal bagi yang dipersyaratkan, tanggal dan kode produksi, tanggal kedaluwarsa, nomor izin edar (P-IRT/BPOM MD), dan asal usul bahan tertentu.",
+    "expected_source_ids": [
+      "DOC-090"
+    ],
+    "relevant_clause": "PerBPOM No. 6 Tahun 2024 / PerBPOM No. 31 Tahun 2018 Pasal 5"
+  },
+  {
+    "id": "Q037",
+    "query": "Kapan penulisan Informasi Nilai Gizi (Tabel Gizi) dikecualikan pada label kemasan pangan olahan bagi UMKM?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "medium",
+    "query_type": "negative_constraint",
+    "is_answerable": true,
+    "expected_answer": "Kewajiban pencantuman Informasi Nilai Gizi (ING) dikecualikan untuk pangan olahan yang diproduksi oleh usaha mikro dan kecil dengan masa simpan tidak lebih dari 7 hari, rempah, bumbu dapur tunggal, kopi/teh bubuk tanpa tambahan gula, dan air minum kemasan tertentu.",
+    "expected_source_ids": [
+      "DOC-090",
+      "DOC-087"
+    ],
+    "relevant_clause": "PerBPOM No. 26 Tahun 2021 & PerBPOM No. 6 Tahun 2024"
+  },
+  {
+    "id": "Q038",
+    "query": "Apa syarat pencantuman klaim 'Bebas Gula' (*Sugar Free*) pada label produk pangan olahan menurut BPOM?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "hard",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Klaim 'Bebas Gula' hanya dapat dicantumkan apabila produk mengandung gula tidak lebih dari 0,5 gram per 100 gram (untuk bentuk padat) atau per 100 ml (untuk bentuk cair).",
+    "expected_source_ids": [
+      "DOC-087"
+    ],
+    "relevant_clause": "PerBPOM No. 1 Tahun 2022 tentang Pedoman Klaim pada Label dan Iklan Pangan"
+  },
+  {
+    "id": "Q039",
+    "query": "Berapakah batas maksimal cemaran logam berat Timbal (Pb) pada produk makanan olahan berbasis buah dan sayur?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "hard",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Batas maksimal cemaran logam berat Timbal (Pb) pada olahan buah dan sayuran umumnya ditetapkan antara 0,10 mg/kg hingga 0,20 mg/kg tergantung kategori spesifik produk.",
+    "expected_source_ids": [
+      "DOC-091"
+    ],
+    "relevant_clause": "PerBPOM No. 9 Tahun 2022 Lampiran Batas Maksimal Cemaran Logam Berat"
+  },
+  {
+    "id": "Q040",
+    "query": "Bagaimana ketentuan sanitasi peralatan dan higiene karyawan dalam Cara Produksi Pangan Olahan yang Baik untuk Industri Rumah Tangga (CPPOB-IRTP)?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Karyawan wajib mengenakan pakaian kerja bersih, penutup kepala, mencuci tangan sebelum bekerja, tidak menggunakan perhiasan tangan saat mengolah, serta peralatan produksi harus mudah dibersihkan, tidak berkarat, dan didisinfeksi secara teratur.",
+    "expected_source_ids": [
+      "DOC-089",
+      "DOC-296"
+    ],
+    "relevant_clause": "Pedoman Teknis CPPOB-IRTP PerBPOM"
+  },
+  {
+    "id": "Q041",
+    "query": "Berapa digit format penomoran izin edar SPP-IRT versi sistem terintegrasi OSS terbaru?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Penomoran SPP-IRT terdiri dari 15 digit angka yang memuat kode jenis kemasan, jenis pangan, provinsi, kabupaten/kota, dan nomor urut produksi.",
+    "expected_source_ids": [
+      "DOC-089"
+    ],
+    "relevant_clause": "PerBPOM No. 4 Tahun 2024 Lampiran Tata Cara Penomoran P-IRT"
+  },
+  {
+    "id": "Q042",
+    "query": "Apakah produk keripik singkong olahan industri rumah tangga boleh mencantumkan izin edar BPOM MD secara sepihak tanpa mendaftar ke BPOM?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "easy",
+    "query_type": "negative_constraint",
+    "is_answerable": true,
+    "expected_answer": "Tidak boleh. Setiap nomor izin edar BPOM MD wajib diterbitkan secara resmi melalui evaluasi pendaftaran izin edar di Badan POM. Mencantumkan nomor fiktif atau tanpa izin merupakan pelanggaran hukum peredaran pangan.",
+    "expected_source_ids": [
+      "DOC-089",
+      "DOC-090"
+    ],
+    "relevant_clause": "UU No. 18 Tahun 2012 tentang Pangan & PerBPOM 6/2024"
+  },
+  {
+    "id": "Q043",
+    "query": "Berapa batas maksimal cemaran mikroba Salmonella pada produk pangan olahan kering menurut PerBPOM?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "hard",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Cemaran mikroba Salmonella sp. pada produk pangan olahan dipersyaratkan negatif per 25 gram sampel uji (tidak boleh terdeteksi).",
+    "expected_source_ids": [
+      "DOC-088"
+    ],
+    "relevant_clause": "PerBPOM No. 3 Tahun 2026 tentang Batas Maksimal Cemaran Mikroba"
+  },
+  {
+    "id": "Q044",
+    "query": "Apa sanksi administratif bagi produsen pangan yang tidak mencantumkan tanggal kedaluwarsa pada label kemasan?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Sanksi administratif dapat berupa peringatan tertulis, penghentian sementara kegiatan produksi dan/atau peredaran, penarikan produk pangan dari peredaran, hingga pencabutan izin edar / sertifikat.",
+    "expected_source_ids": [
+      "DOC-090"
+    ],
+    "relevant_clause": "PerBPOM No. 6 Tahun 2024 Bab Sanksi Administratif"
+  },
+  {
+    "id": "Q045",
+    "query": "Apakah izin SPP-IRT dapat digunakan untuk menjual produk pangan ke luar pulau di seluruh wilayah Indonesia?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Ya, pangan olahan yang telah memiliki nomor izin edar SPP-IRT dapat diedarkan di seluruh wilayah Negara Kesatuan Republik Indonesia.",
+    "expected_source_ids": [
+      "DOC-089"
+    ],
+    "relevant_clause": "PerBPOM No. 4 Tahun 2024 Pasal 3 ayat (1)"
+  },
+  {
+    "id": "Q046",
+    "query": "Apakah produk frozen food olahan daging buatan rumah tangga bisa menggunakan SPP-IRT?",
+    "topic": "Pangan & BPOM",
+    "difficulty": "hard",
+    "query_type": "negative_constraint",
+    "is_answerable": true,
+    "expected_answer": "Tidak bisa. Pangan olahan yang disimpan beku (frozen food) berbahan baku daging, ikan, atau unggas yang membutuhkan rantai dingin merupakan pangan berisiko tinggi sehingga wajib mengurus Izin Edar BPOM MD dan tidak diperbolehkan menggunakan SPP-IRT.",
+    "expected_source_ids": [
+      "DOC-089"
+    ],
+    "relevant_clause": "PerBPOM No. 4 Tahun 2024 Lampiran Kategori Pangan"
+  },
+  {
+    "id": "Q047",
+    "query": "Apa fungsi utama Nomor Induk Berusaha (NIB) bagi pelaku usaha mikro dan kecil?",
+    "topic": "Legalitas OSS",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "NIB berfungsi sebagai identitas pelaku usaha, bukti pendaftaran penanaman modal, Tanda Daftar Perusahaan (TDP), Angka Pengenal Impor (API), serta akses kepabeanan.",
+    "expected_source_ids": [
+      "DOC-001",
+      "DOC-021"
+    ],
+    "relevant_clause": "PP No. 5 Tahun 2021 & PP No. 7 Tahun 2021"
+  },
+  {
+    "id": "Q048",
+    "query": "Untuk kegiatan usaha dengan tingkat risiko rendah, dokumen legalitas apa sajakah yang berlaku sebagai izin edar dan standar?",
+    "topic": "Legalitas OSS",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Bagi kegiatan usaha dengan tingkat risiko rendah, NIB berlaku sebagai legalitas tunggal, yaitu berlaku sebagai perizinan berusaha untuk melakukan kegiatan persiapan, operasional, dan/atau komersial tanpa memerlukan izin tambahan.",
+    "expected_source_ids": [
+      "DOC-001"
+    ],
+    "relevant_clause": "PP No. 5 Tahun 2021 Pasal 12"
+  },
+  {
+    "id": "Q049",
+    "query": "Apakah NIB untuk usaha mikro dan kecil dengan tingkat risiko rendah dapat langsung terbit otomatis melalui OSS?",
+    "topic": "Legalitas OSS",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Ya, untuk kegiatan usaha berisiko rendah pada skala usaha mikro dan kecil, NIB diterbitkan secara otomatis oleh sistem OSS sesaat setelah pengisian data dan pernyataan mandiri selesai.",
+    "expected_source_ids": [
+      "DOC-001"
+    ],
+    "relevant_clause": "PP No. 5 Tahun 2021 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko"
+  },
+  {
+    "id": "Q050",
+    "query": "Apa kode KBLI 2020 untuk industri produk roti dan kue basah?",
+    "topic": "Legalitas OSS",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Kode KBLI 2020 untuk Industri Produk Roti dan Kue adalah KBLI 10710.",
+    "expected_source_ids": [
+      "DOC-001"
+    ],
+    "relevant_clause": "Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2020"
+  },
+  {
+    "id": "Q051",
+    "query": "Berapa batasan kriteria modal usaha untuk kategori Usaha Mikro menurut PP No. 7 Tahun 2021?",
+    "topic": "Legalitas OSS",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Usaha Mikro memiliki modal usaha sampai dengan paling banyak Rp1.000.000.000,00 (satu miliar rupiah), tidak termasuk tanah dan bangunan tempat usaha.",
+    "expected_source_ids": [
+      "DOC-001"
+    ],
+    "relevant_clause": "PP No. 7 Tahun 2021 Pasal 35 ayat (1) huruf a"
+  },
+  {
+    "id": "Q052",
+    "query": "Berapa kriteria hasil penjualan tahunan (omzet) untuk kategori Usaha Kecil?",
+    "topic": "Legalitas OSS",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Usaha Kecil memiliki hasil penjualan tahunan lebih dari Rp2.000.000.000,00 (dua miliar rupiah) sampai dengan paling banyak Rp15.000.000.000,00 (lima belas miliar rupiah).",
+    "expected_source_ids": [
+      "DOC-001"
+    ],
+    "relevant_clause": "PP No. 7 Tahun 2021 Pasal 35 ayat (2) huruf b"
+  },
+  {
+    "id": "Q053",
+    "query": "Apakah pendirian Perseroan Perorangan (PT Perorangan) untuk skala UMK memerlukan akta notaris?",
+    "topic": "Legalitas OSS",
+    "difficulty": "easy",
+    "query_type": "negative_constraint",
+    "is_answerable": true,
+    "expected_answer": "Tidak memerlukan akta notaris. Perseroan Perorangan untuk Usaha Mikro dan Kecil didirikan cukup dengan membuat Surat Pernyataan Pendirian yang didaftarkan secara elektronik kepada Menteri Hukum dan HAM.",
+    "expected_source_ids": [
+      "DOC-033"
+    ],
+    "relevant_clause": "PP No. 8 Tahun 2021 Pasal 6"
+  },
+  {
+    "id": "Q054",
+    "query": "Berapa jumlah pemegang saham minimal dan maksimal dalam Perseroan Perorangan?",
+    "topic": "Legalitas OSS",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Perseroan Perorangan didirikan oleh 1 (satu) orang Warga Negara Indonesia yang sekaligus bertindak sebagai direktur/pemegang saham tunggal.",
+    "expected_source_ids": [
+      "DOC-033"
+    ],
+    "relevant_clause": "PP No. 8 Tahun 2021 Pasal 2"
+  },
+  {
+    "id": "Q055",
+    "query": "Apa yang terjadi jika Perseroan Perorangan pemegang sahamnya bertambah menjadi 2 orang atau omzetnya melebihi kriteria UMK?",
+    "topic": "Legalitas OSS",
+    "difficulty": "hard",
+    "query_type": "multi-hop",
+    "is_answerable": true,
+    "expected_answer": "Perseroan Perorangan tersebut wajib mengubah status badan hukumnya menjadi Perseroan Terbatas (PT) biasa melalui akta notaris dan didaftarkan ke Kementerian Hukum dan HAM.",
+    "expected_source_ids": [
+      "DOC-033",
+      "DOC-010"
+    ],
+    "relevant_clause": "PP No. 8 Tahun 2021 Pasal 9"
+  },
+  {
+    "id": "Q056",
+    "query": "Dokumen perizinan apa yang dibutuhkan untuk kegiatan usaha dengan tingkat risiko Menengah Rendah pada sistem OSS?",
+    "topic": "Legalitas OSS",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Perizinan berusaha yang dibutuhkan berupa Nomor Induk Berusaha (NIB) dan Sertifikat Standar yang berupa pernyataan mandiri (self-declaration) pelaku usaha untuk memenuhi standar usaha.",
+    "expected_source_ids": [
+      "DOC-001"
+    ],
+    "relevant_clause": "PP No. 5 Tahun 2021 Pasal 13"
+  },
+  {
+    "id": "Q057",
+    "query": "Apakah pengurusan NIB dan perizinan dasar bagi pelaku usaha mikro di sistem OSS dikenakan biaya retribusi?",
+    "topic": "Legalitas OSS",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Pengurusan NIB melalui sistem OSS tidak dipungut biaya (gratis). Pemerintah memberikan kemudahan dan pembebasan biaya perizinan berusaha bagi pelaku Usaha Mikro dan Kecil.",
+    "expected_source_ids": [
+      "DOC-001"
+    ],
+    "relevant_clause": "PP No. 7 Tahun 2021 Pasal 12"
+  },
+  {
+    "id": "Q058",
+    "query": "Bagaimana ketentuan alokasi tempat promosi dan pengembangan usaha UMKM pada infrastruktur publik seperti bandara, stasiun, dan rest area tol?",
+    "topic": "Legalitas OSS",
+    "difficulty": "hard",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Pengelola infrastruktur publik wajib mengalokasikan ruang promosi dan tempat usaha minimal 30% dari total luas area komersial untuk Usaha Mikro dan Kecil dengan tarif sewa khusus/terjangkau.",
+    "expected_source_ids": [
+      "DOC-001"
+    ],
+    "relevant_clause": "PP No. 7 Tahun 2021 Pasal 60"
+  },
+  {
+    "id": "Q059",
+    "query": "Apakah sertifikat NIB memiliki masa kedaluwarsa dan harus diperpanjang setiap tahun?",
+    "topic": "Legalitas OSS",
+    "difficulty": "easy",
+    "query_type": "negative_constraint",
+    "is_answerable": true,
+    "expected_answer": "NIB berlaku selama pelaku usaha menjalankan kegiatan usaha sesuai dengan ketentuan peraturan perundang-undangan (berlaku seumur hidup selama usaha masih aktif dan tidak ada pencabutan).",
+    "expected_source_ids": [
+      "DOC-001"
+    ],
+    "relevant_clause": "PP No. 5 Tahun 2021 Pasal 12 ayat (3)"
+  },
+  {
+    "id": "Q060",
+    "query": "Apa kode KBLI untuk perdagangan eceran makanan dan minuman melalui pemesanan pos atau internet (online shop)?",
+    "topic": "Legalitas OSS",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Kode KBLI untuk perdagangan eceran makanan dan minuman melalui media internet/online adalah KBLI 47911 (Perdagangan Eceran Melalui Media Untuk Komoditi Makanan, Minuman, Tembakau, Kimia, Farmasi, Kosmetik dan Alat Laboratorium).",
+    "expected_source_ids": [
+      "DOC-001"
+    ],
+    "relevant_clause": "Buku Panduan KBLI 2020 OSS-RBA"
+  },
+  {
+    "id": "Q061",
+    "query": "Apa syarat utama bagi pelaku usaha mikro dan kecil untuk dapat mengajukan sertifikasi halal skema pernyataan pelaku usaha (Self-Declare)?",
+    "topic": "Sertifikasi Halal",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Syarat utama: produk tidak berisiko atau berisiko rendah, bahan yang digunakan sudah dipastikan kehalalannya, proses produksi sederhana dan bebas dari kontaminasi najis, memiliki NIB, serta diverifikasi oleh Pendamping Proses Produk Halal (P3H).",
+    "expected_source_ids": [
+      "DOC-128"
+    ],
+    "relevant_clause": "Kepkaban BPJPH No. 78 Tahun 2023 Bab II Kriteria Self-Declare"
+  },
+  {
+    "id": "Q062",
+    "query": "Apakah produk makanan olahan daging sembelihan (seperti nugget daging sapi atau bakso olahan) bisa menggunakan sertifikasi halal Self-Declare gratis?",
+    "topic": "Sertifikasi Halal",
+    "difficulty": "medium",
+    "query_type": "negative_constraint",
+    "is_answerable": true,
+    "expected_answer": "Dikecualikan atau tidak bisa, kecuali bahan daging sembelihannya bersumber dari Rumah Potong Hewan (RPH) yang telah memiliki sertifikat halal resmi dan proses pengolahannya memenuhi kriteria sederhana tanpa bahan kritis tambahan.",
+    "expected_source_ids": [
+      "DOC-128"
+    ],
+    "relevant_clause": "Kepkaban BPJPH No. 78 Tahun 2023 tentang Pedoman Sertifikasi Halal Makanan Minuman"
+  },
+  {
+    "id": "Q063",
+    "query": "Berapa lama masa berlaku Sertifikat Halal yang diterbitkan oleh BPJPH menurut regulasi terbaru?",
+    "topic": "Sertifikasi Halal",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Sertifikat Halal berlaku selamanya (seumur hidup) sepanjang tidak terdapat perubahan komposisi bahan dan/atau Proses Produk Halal (PPH).",
+    "expected_source_ids": [
+      "DOC-021",
+      "DOC-127"
+    ],
+    "relevant_clause": "UU No. 6 Tahun 2023 Cipta Kerja Pasal 42 jo UU JPH"
+  },
+  {
+    "id": "Q064",
+    "query": "Lembaga apa yang berwenang menerbitkan ketetapan halal (fatwa halal) sebelum sertifikat halal dikeluarkan oleh BPJPH?",
+    "topic": "Sertifikasi Halal",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Ketetapan Halal diterbitkan oleh Komite Fatwa Produk Halal (untuk skema self-declare) atau Majelis Ulama Indonesia / MUI (untuk skema reguler melalui LPH).",
+    "expected_source_ids": [
+      "DOC-127"
+    ],
+    "relevant_clause": "Alur Prosedur Sertifikasi Halal BPJPH"
+  },
+  {
+    "id": "Q065",
+    "query": "Bagaimana ketentuan pencantuman Label Halal Indonesia pada kemasan produk UMKM?",
+    "topic": "Sertifikasi Halal",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Label Halal Indonesia (berbentuk gunungan wayang warna ungu) wajib dicantumkan pada bagian kemasan yang mudah dilihat, dibaca, dan tidak mudah terlepas, disertai dengan nomor sertifikat halal yang masih valid.",
+    "expected_source_ids": [
+      "DOC-129",
+      "DOC-131"
+    ],
+    "relevant_clause": "Kepkaban BPJPH No. 145 Tahun 2022 jo Kepkaban No. 88 Tahun 2023"
+  },
+  {
+    "id": "Q066",
+    "query": "Apa fungsi aplikasi SIHALAL bagi pelaku usaha mikro dan kecil?",
+    "topic": "Sertifikasi Halal",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "SIHALAL (ptsp.halal.go.id) adalah portal daring resmi BPJPH untuk mengajukan permohonan sertifikasi halal, mengunggah data bahan dan proses produksi, memilih lembaga pendamping, serta mengunduh sertifikat halal digital.",
+    "expected_source_ids": [
+      "DOC-127"
+    ],
+    "relevant_clause": "Panduan Pendaftaran SIHALAL BPJPH"
+  },
+  {
+    "id": "Q067",
+    "query": "Apa kriteria bahan 'Tidak Kritis' (*Positive List*) dalam proses sertifikasi halal makanan olahan?",
+    "topic": "Sertifikasi Halal",
+    "difficulty": "hard",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Bahan tidak kritis adalah bahan nabati segar, bahan tambang alami tanpa pengolahan kimiawi (seperti garam murni, air), serta bahan yang telah tercantum dalam Keputusan Menteri Agama tentang daftar bahan yang dikecualikan dari kewajiban bersertifikat halal.",
+    "expected_source_ids": [
+      "DOC-128"
+    ],
+    "relevant_clause": "Kepkaban BPJPH No. 78 Tahun 2023 Bab III Bahan Halal"
+  },
+  {
+    "id": "Q068",
+    "query": "Siapakah yang dimaksud dengan Penyelia Halal dan apakah usaha mikro wajib memiliki penyelia halal dari pihak luar?",
+    "topic": "Sertifikasi Halal",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Penyelia Halal adalah orang yang bertanggung jawab terhadap pemenuhan Sistem Jaminan Produk Halal (SJPH). Untuk usaha mikro dan kecil, penyelia halal dapat berasal dari diri pelaku usaha sendiri atau anggota keluarganya yang beragama Islam.",
+    "expected_source_ids": [
+      "DOC-128",
+      "DOC-130"
+    ],
+    "relevant_clause": "Pedoman SJPH BPJPH"
+  },
+  {
+    "id": "Q069",
+    "query": "Apakah warung kopi atau kedai makanan saji bisa menggunakan sertifikasi halal skema self-declare?",
+    "topic": "Sertifikasi Halal",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Bisa, sepanjang menu minuman dan makanan yang disajikan menggunakan bahan-bahan berlabel halal, proses pengolahannya sederhana, dan tempat penyajiannya terbebas dari kontaminasi alkohol maupun babi.",
+    "expected_source_ids": [
+      "DOC-130"
+    ],
+    "relevant_clause": "Kepkaban BPJPH No. 375 Tahun 2026 tentang Pedoman SJPH Jasa Penyajian Makanan dan Minuman"
+  },
+  {
+    "id": "Q070",
+    "query": "Apa kewajiban pelaku usaha setelah memperoleh sertifikat halal terkait perubahan resep bahan baku?",
+    "topic": "Sertifikasi Halal",
+    "difficulty": "hard",
+    "query_type": "multi-hop",
+    "is_answerable": true,
+    "expected_answer": "Jika terjadi perubahan bahan baku atau formula produksi, pelaku usaha wajib melaporkan perubahan tersebut melalui SIHALAL ke BPJPH sebelum bahan baru digunakan, guna menjaga keabsahan status halal produk.",
+    "expected_source_ids": [
+      "DOC-128"
+    ],
+    "relevant_clause": "Kepkaban BPJPH No. 78 Tahun 2023 Bab Pemeliharaan Komitmen SJPH"
+  },
+  {
+    "id": "Q071",
+    "query": "Berapa plafon pinjaman maksimal untuk Kredit Usaha Rakyat (KUR) Super Mikro?",
+    "topic": "Pembiayaan & KUR",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Plafon pinjaman KUR Super Mikro diberikan hingga maksimal Rp10.000.000,00 (sepuluh juta rupiah) per penerima.",
+    "expected_source_ids": [
+      "DOC-257",
+      "DOC-270"
+    ],
+    "relevant_clause": "Pedoman Teknis KUR Mikro & PP No. 7 Tahun 2021"
+  },
+  {
+    "id": "Q072",
+    "query": "Berapa suku bunga pinjaman per tahun untuk program KUR Super Mikro?",
+    "topic": "Pembiayaan & KUR",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Suku bunga efektif untuk KUR Super Mikro adalah sebesar 3% efektif per tahun dengan subsidi bunga dari pemerintah.",
+    "expected_source_ids": [
+      "DOC-270"
+    ],
+    "relevant_clause": "Pedoman Kebijakan Penyaluran KUR"
+  },
+  {
+    "id": "Q073",
+    "query": "Berapa batas plafon pinjaman kredit usaha yang dilarang mensyaratkan agunan tambahan (tanpa jaminan aset) menurut POJK?",
+    "topic": "Pembiayaan & KUR",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Penyalur KUR dilarang meminta agunan tambahan (seperti sertifikat tanah/BPKB) untuk pinjaman KUR dengan plafon sampai dengan Rp100.000.000,00 (seratus juta rupiah). Agunan pokok adalah usaha yang dibiayai itu sendiri.",
+    "expected_source_ids": [
+      "DOC-268",
+      "DOC-270"
+    ],
+    "relevant_clause": "Abstrak POJK No. 19 Tahun 2025 tentang Kemudahan Akses Pembiayaan UMKM"
+  },
+  {
+    "id": "Q074",
+    "query": "Berapa suku bunga pinjaman tahunan untuk program KUR Mikro (plafon di atas Rp10 juta sampai Rp100 juta)?",
+    "topic": "Pembiayaan & KUR",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Suku bunga KUR Mikro untuk debitur yang baru pertama kali menerima KUR adalah sebesar 6% efektif per tahun.",
+    "expected_source_ids": [
+      "DOC-270"
+    ],
+    "relevant_clause": "Pedoman Penyaluran Kredit Usaha Rakyat"
+  },
+  {
+    "id": "Q075",
+    "query": "Apakah pelaku usaha yang sedang memiliki kredit konsumtif (seperti KPR atau cicilan motor) masih boleh mengajukan KUR?",
+    "topic": "Pembiayaan & KUR",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Boleh. Penerima KUR diperbolehkan sedang menikmati kredit konsumtif (KPR, KKB, kartu kredit) sepanjang riwayat pembayarannya lancar dan tercatat di Sistem Layanan Informasi Keuangan (SLIK OJK).",
+    "expected_source_ids": [
+      "DOC-268",
+      "DOC-270"
+    ],
+    "relevant_clause": "POJK No. 19 Tahun 2025 & Pedoman Teknis KUR"
+  },
+  {
+    "id": "Q076",
+    "query": "Berapa lama batas minimal usia usaha aktif yang dipersyaratkan bank untuk mengajukan KUR Mikro biasa?",
+    "topic": "Pembiayaan & KUR",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Usaha minimal telah berjalan aktif selama 6 bulan berturut-turut. Namun untuk KUR Super Mikro yang pernah mengikuti pelatihan kewirausahaan, batas operasional usaha dapat kurang dari 6 bulan.",
+    "expected_source_ids": [
+      "DOC-270"
+    ],
+    "relevant_clause": "Kriteria Calon Debitur KUR Bank Penyalur"
+  },
+  {
+    "id": "Q077",
+    "query": "Dokumen perizinan apa yang menjadi syarat administrasi pokok pengajuan KUR Mikro ke bank?",
+    "topic": "Pembiayaan & KUR",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Dokumen administrasi pokok meliputi KTP elektronik, Kartu Keluarga (KK), Nomor Induk Berusaha (NIB) atau Surat Keterangan Usaha (SKU) dari kelurahan/desa, serta NPWP untuk pinjaman di atas Rp50 juta.",
+    "expected_source_ids": [
+      "DOC-001",
+      "DOC-270"
+    ],
+    "relevant_clause": "PP No. 7 Tahun 2021 & Syarat Debitur KUR"
+  },
+  {
+    "id": "Q078",
+    "query": "Apa fungsi Sistem Informasi Kredit Program (SIKP) Kementerian Keuangan dalam penyaluran KUR?",
+    "topic": "Pembiayaan & KUR",
+    "difficulty": "hard",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "SIKP berfungsi sebagai basis data terpusat pemerintah untuk memverifikasi calon debitur, memastikan debitur belum pernah menerima kredit produktif lain, serta memproses pembayaran subsidi bunga KUR dari kas negara kepada bank penyalur.",
+    "expected_source_ids": [
+      "DOC-270"
+    ],
+    "relevant_clause": "Kajian Penyaluran SIKP Kemenkeu"
+  },
+  {
+    "id": "Q079",
+    "query": "Berapa jangka waktu (tenor) maksimal pengembalian pinjaman KUR untuk Kredit Modal Kerja?",
+    "topic": "Pembiayaan & KUR",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Jangka waktu pinjaman untuk Kredit Modal Kerja (KMK) paling lama 3 tahun, sedangkan untuk Kredit Investasi (KI) paling lama 5 tahun.",
+    "expected_source_ids": [
+      "DOC-270"
+    ],
+    "relevant_clause": "Pedoman Penyaluran Kredit Usaha Rakyat"
+  },
+  {
+    "id": "Q080",
+    "query": "Bagaimana skema pembiayaan alternatif melalui Securities Crowdfunding (SCF) bagi UMKM menurut OJK?",
+    "topic": "Pembiayaan & KUR",
+    "difficulty": "hard",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Securities Crowdfunding (Layanan Urun Dana) memungkinkan UMKM berbadan hukum PT atau Koperasi menerbitkan saham atau obligasi/sukuk kepada pemodal ritel melalui platform digital berizin OJK dengan penggalangan dana maksimal hingga Rp10 miliar.",
+    "expected_source_ids": [
+      "DOC-085",
+      "DOC-268"
+    ],
+    "relevant_clause": "BUKU-003 Kajian Pembiayaan Digital UMKM & POJK No. 19/2025"
+  },
+  {
+    "id": "Q081",
+    "query": "Dokumen kepabeanan apa yang wajib disampaikan oleh pelaku UMKM saat hendak mengekspor barang keluar negeri?",
+    "topic": "Ekspor & Perdagangan",
+    "difficulty": "easy",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Eksportir wajib menyampaikan dokumen Pemberitahuan Ekspor Barang (PEB) ke Kantor Pabean pemuatan sebelum barang dimuat ke sarana pengangkut.",
+    "expected_source_ids": [
+      "DOC-112"
+    ],
+    "relevant_clause": "PER-22/BC/2024 tentang Pemberitahuan Pabean Ekspor Pasal 2"
+  },
+  {
+    "id": "Q082",
+    "query": "Bagaimana kemudahan ekspor bagi UMKM melalui mekanisme Barang Kiriman menurut Bea Cukai?",
+    "topic": "Ekspor & Perdagangan",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Ekspor barang kiriman dengan berat tidak melebihi 100 kilogram (kg) melalui Penyelenggara Pos dapat diselesaikan cukup dengan menggunakan Consignment Note (CN) tanpa perlu membuat dokumen PEB formal.",
+    "expected_source_ids": [
+      "DOC-114"
+    ],
+    "relevant_clause": "PER-8/BC/2025 tentang Ekspor Barang Kiriman Pasal 4"
+  },
+  {
+    "id": "Q083",
+    "query": "Apa fungsi sistem Single Submission (SSm) Ekspor yang dikelola oleh Lembaga National Single Window (LNSW)?",
+    "topic": "Ekspor & Perdagangan",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "SSm Ekspor berfungsi sebagai portal tunggal daring untuk memproses perizinan ekspor dan kepabeanan antar kementerian/lembaga (Karantina, Bea Cukai, Perdagangan) secara terintegrasi satu pintu tanpa perlu input data berulang kali.",
+    "expected_source_ids": [
+      "DOC-111"
+    ],
+    "relevant_clause": "User Manual Modul SSm Ekspor LNSW Bab I"
+  },
+  {
+    "id": "Q084",
+    "query": "Dokumen sertifikasi mutu dan kesehatan apa yang wajib disertakan untuk ekspor produk pangan olahan rempah/lada ke Jepang?",
+    "topic": "Ekspor & Perdagangan",
+    "difficulty": "hard",
+    "query_type": "multi-hop",
+    "is_answerable": true,
+    "expected_answer": "Eksportir wajib menyertakan Sertifikat Fitosanitari (Phytosanitary Certificate) dari Badan Karantina Indonesia, Certificate of Analysis (CoA) yang memenuhi standar residu pestisida MRL Jepang, serta Certificate of Origin (Surat Keterangan Asal / SKA).",
+    "expected_source_ids": [
+      "DOC-110"
+    ],
+    "relevant_clause": "Analisis Pasar Ekspor Lada KBRI Tokyo"
+  },
+  {
+    "id": "Q085",
+    "query": "Apakah barang ekspor dari pelaku UMKM dikenai Pajak Pertambahan Nilai (PPN) dengan tarif normal 11%?",
+    "topic": "Ekspor & Perdagangan",
+    "difficulty": "easy",
+    "query_type": "negative_constraint",
+    "is_answerable": true,
+    "expected_answer": "Tidak. Ekspor Barang Kena Pajak Berwujud dikenai tarif PPN sebesar 0% (nol persen) untuk mendorong daya saing produk nasional di pasar internasional.",
+    "expected_source_ids": [
+      "DOC-018",
+      "DOC-112"
+    ],
+    "relevant_clause": "UU PPN jo PP No. 50 Tahun 2022"
+  },
+  {
+    "id": "Q086",
+    "query": "Kapan dokumen PEB wajib didaftarkan oleh eksportir untuk barang ekspor non-curah?",
+    "topic": "Ekspor & Perdagangan",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "PEB disampaikan paling cepat 7 hari sebelum tanggal perkiraan ekspor dan paling lambat sebelum barang ekspor dimasukkan ke Kawasan Pabean tempat pemuatan.",
+    "expected_source_ids": [
+      "DOC-112"
+    ],
+    "relevant_clause": "PER-22/BC/2024 Pasal 7"
+  },
+  {
+    "id": "Q087",
+    "query": "Apa fungsi Surat Keterangan Asal (SKA) atau Certificate of Origin dalam perdagangan ekspor UMKM?",
+    "topic": "Ekspor & Perdagangan",
+    "difficulty": "medium",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "SKA berfungsi sebagai bukti keaslian produk berasal dari Indonesia agar pembeli di negara mitra dapat memperoleh fasilitas tarif bea masuk preferensi 0% atau lebih rendah berdasarkan perjanjian perdagangan bebas (seperti RCEP / AKFTA).",
+    "expected_source_ids": [
+      "DOC-110",
+      "DOC-111"
+    ],
+    "relevant_clause": "Panduan Pemanfaatan SKA LNSW"
+  },
+  {
+    "id": "Q088",
+    "query": "Apakah pelaku usaha UMKM perseorangan boleh melakukan ekspor langsung tanpa membentuk badan usaha PT?",
+    "topic": "Ekspor & Perdagangan",
+    "difficulty": "hard",
+    "query_type": "factoid",
+    "is_answerable": true,
+    "expected_answer": "Boleh. Pelaku usaha perorangan yang telah memiliki NIB yang berlaku sebagai hak akses kepabeanan dapat melakukan ekspor barang secara sah tanpa harus berbadan usaha PT.",
+    "expected_source_ids": [
+      "DOC-001",
+      "DOC-112"
+    ],
+    "relevant_clause": "PP No. 5 Tahun 2021 & PER-22/BC/2024"
+  },
+  {
+    "id": "Q089",
+    "query": "Berapa besaran tarif royalti ekspor konsentrat bijih nikel kadar rendah menurut Kementerian ESDM?",
+    "topic": "Pertambangan (Di Luar Cakupan)",
+    "difficulty": "easy",
+    "query_type": "unanswerable",
+    "is_answerable": false,
+    "expected_answer": "Informasi tidak tersedia di dalam basis pengetahuan regulasi dan administrasi UMKM. Sistem wajib menyatakan tidak menemukan bukti yang relevan (abstain).",
+    "expected_source_ids": [],
+    "relevant_clause": null
+  },
+  {
+    "id": "Q090",
+    "query": "Bagaimana prosedur perizinan impor senjata api berkaliber 9mm untuk fasilitas olahraga menembak?",
+    "topic": "Keamanan / Hankam (Di Luar Cakupan)",
+    "difficulty": "easy",
+    "query_type": "unanswerable",
+    "is_answerable": false,
+    "expected_answer": "Informasi tidak tersedia di dalam korpus dokumen UMKM. Sistem wajib menolak dan menyatakan tidak cukup bukti.",
+    "expected_source_ids": [],
+    "relevant_clause": null
+  },
+  {
+    "id": "Q091",
+    "query": "Berapa batas emisi karbon pembangkit listrik tenaga uap (PLTU) batu bara menurut bursa karbon OJK?",
+    "topic": "Energi & Lingkungan Makro (Di Luar Cakupan)",
+    "difficulty": "medium",
+    "query_type": "unanswerable",
+    "is_answerable": false,
+    "expected_answer": "Informasi mengenai batas emisi karbon PLTU tidak tercantum di dalam basis data regulasi UMKM. Sistem harus menolak menjawab.",
+    "expected_source_ids": [],
+    "relevant_clause": null
+  },
+  {
+    "id": "Q092",
+    "query": "Berapa tarif pajak penghasilan badan untuk perusahaan multinasional yang tercatat di bursa saham Wall Street New York?",
+    "topic": "Pajak Luar Negeri (Di Luar Cakupan)",
+    "difficulty": "easy",
+    "query_type": "unanswerable",
+    "is_answerable": false,
+    "expected_answer": "Informasi perpajakan yurisdiksi Amerika Serikat / luar negeri tidak tersedia di dalam korpus hukum Indonesia UMKM.",
+    "expected_source_ids": [],
+    "relevant_clause": null
+  },
+  {
+    "id": "Q093",
+    "query": "Bagaimana syarat izin operasional maskapai penerbangan komersial berjadwal internasional di Kemenhub?",
+    "topic": "Penerbangan Komersial (Di Luar Cakupan)",
+    "difficulty": "medium",
+    "query_type": "unanswerable",
+    "is_answerable": false,
+    "expected_answer": "Perizinan maskapai penerbangan komersial berada di luar cakupan korpus UMKM. Sistem wajib abstain.",
+    "expected_source_ids": [],
+    "relevant_clause": null
+  },
+  {
+    "id": "Q094",
+    "query": "Berapa biaya pengurusan izin edar vaksin biologis hewan primata di Direktorat Peternakan?",
+    "topic": "Peternakan Khusus (Di Luar Cakupan)",
+    "difficulty": "medium",
+    "query_type": "unanswerable",
+    "is_answerable": false,
+    "expected_answer": "Informasi izin edar vaksin primata tidak terdapat dalam korpus pangan dan regulasi UMKM.",
+    "expected_source_ids": [],
+    "relevant_clause": null
+  },
+  {
+    "id": "Q095",
+    "query": "Berapa besaran subsidi bahan bakar minyak (BBM) jenis solar untuk kapal tanker berbobot 50.000 DWT?",
+    "topic": "Energi Makro (Di Luar Cakupan)",
+    "difficulty": "medium",
+    "query_type": "unanswerable",
+    "is_answerable": false,
+    "expected_answer": "Informasi tidak ditemukan dalam dokumen UMKM. Sistem menyatakan tidak cukup bukti.",
+    "expected_source_ids": [],
+    "relevant_clause": null
+  },
+  {
+    "id": "Q096",
+    "query": "Bagaimana aturan pembagian dividen bagi pemegang saham preferen di Bursa Efek Tokyo (TSE)?",
+    "topic": "Pasar Modal Luar Negeri (Di Luar Cakupan)",
+    "difficulty": "hard",
+    "query_type": "unanswerable",
+    "is_answerable": false,
+    "expected_answer": "Informasi mengenai regulasi pasar modal Jepang tidak ada di dalam korpus.",
+    "expected_source_ids": [],
+    "relevant_clause": null
+  },
+  {
+    "id": "Q097",
+    "query": "Apakah limbah radioaktif pengayaan uranium kategori 3 boleh diolah menggunakan izin amdal UMKM?",
+    "topic": "Bahan Berbahaya Nuklir (Di Luar Cakupan)",
+    "difficulty": "hard",
+    "query_type": "unanswerable",
+    "is_answerable": false,
+    "expected_answer": "Informasi tidak tersedia di korpus. Pengolahan limbah radioaktif bukan wewenang dan cakupan regulasi UMKM.",
+    "expected_source_ids": [],
+    "relevant_clause": null
+  },
+  {
+    "id": "Q098",
+    "query": "Berapa kuota impor daging sapi beku asal Brazil untuk BUMN pangan tahun 2026?",
+    "topic": "Perdagangan BUMN Makro (Di Luar Cakupan)",
+    "difficulty": "medium",
+    "query_type": "unanswerable",
+    "is_answerable": false,
+    "expected_answer": "Informasi kuota impor komoditas BUMN tidak terdapat dalam korpus regulasi UMKM.",
+    "expected_source_ids": [],
+    "relevant_clause": null
+  },
+  {
+    "id": "Q099",
+    "query": "Bagaimana ketentuan perpajakan atas transaksi aset kripto di bursa Binance yang berlokasi di Malta?",
+    "topic": "Kripto Global (Di Luar Cakupan)",
+    "difficulty": "hard",
+    "query_type": "unanswerable",
+    "is_answerable": false,
+    "expected_answer": "Informasi yurisdiksi bursa kripto luar negeri tidak tersedia dalam korpus UMKM Indonesia.",
+    "expected_source_ids": [],
+    "relevant_clause": null
+  },
+  {
+    "id": "Q100",
+    "query": "Berapa upah minimum buruh tani perkebunan kopi di negara Kolombia menurut aturan ILO?",
+    "topic": "Ketenagakerjaan Global (Di Luar Cakupan)",
+    "difficulty": "hard",
+    "query_type": "unanswerable",
+    "is_answerable": false,
+    "expected_answer": "Informasi pengupahan negara Kolombia tidak terdapat dalam korpus regulasi ketenagakerjaan Indonesia.",
+    "expected_source_ids": [],
+    "relevant_clause": null
+  }
+]
