@@ -4,6 +4,8 @@ from types import SimpleNamespace
 import streamlit as st
 
 from src import rag
+from src.retrieval import metadata
+from src.retrieval.types import RETRIEVAL_MODES
 
 
 @st.cache_resource(show_spinner=False)
@@ -23,15 +25,17 @@ def render_message(message):
         if sources := message.get('sources'):
             with st.expander(f'Dokumen rujukan ({len(sources)})'):
                 for source in sources:
-                    title = source['document_title'] or source['doc_id']
+                    title = source.get('document_title') or source['doc_id']
                     st.text(f"{source['label']} {title}")
-                    details = (source['chunk_id'], source['status_hukum'], source['publication_year'])
-                    st.text(' | '.join(str(detail) for detail in details if detail is not None))
-                    if source['heading_path']:
+                    domain = metadata.DOMAIN_LABELS.get(source['domain'], source['domain']) if source.get('domain') else None
+                    details = (source.get('chunk_id'), domain, source.get('issuing_institution'),
+                               source.get('status_hukum'), source.get('publication_year'))
+                    st.text(' | '.join(str(detail) for detail in details if detail))
+                    if source.get('heading_path'):
                         st.text(str(source['heading_path']))
-                    if source['source_path']:
+                    if source.get('source_path'):
                         st.text(str(source['source_path']))
-                    st.text(source['excerpt'])
+                    st.text(source.get('excerpt', ''))
 
 
 def main():
@@ -43,9 +47,17 @@ def main():
     messages = st.session_state.setdefault('messages', [])
     with st.sidebar:
         st.header('Filter pencarian')
+        mode = st.selectbox('Mode pencarian', RETRIEVAL_MODES, index=RETRIEVAL_MODES.index('hybrid'),
+                            format_func=str.title)
+        domain_options = ['Semua domain', *metadata.DOMAIN_LABELS.values()]
+        domain_choice = st.selectbox('Domain', domain_options)
+        domain = '' if domain_choice == 'Semua domain' else metadata.resolve_domain(domain_choice)
         topic = st.text_input('Topik', placeholder='Contoh: Ketenagakerjaan')
-        status = st.text_input('Status hukum', placeholder='Contoh: BERLAKU')
-        st.caption('Kosongkan untuk mencari semua dokumen. Isian harus sama persis dengan metadata dokumen.')
+        instansi = st.text_input('Instansi', placeholder='Contoh: Kementerian Ketenagakerjaan')
+        tahun = st.text_input('Tahun terbit', placeholder='Contoh: 2025')
+        status = st.selectbox('Status hukum', ['', 'BERLAKU', 'BERLAKU_DIUBAH', 'TERHIMPUN'],
+                              format_func=lambda value: value or 'Semua status')
+        st.caption('Kosongkan filter untuk mencari semua dokumen. Topik dan status harus sama persis dengan metadata.')
         k = st.slider('Maksimum potongan dokumen', min_value=1, max_value=10, value=5)
         st.divider()
         st.button('Hapus riwayat chat', on_click=messages.clear, disabled=not messages)
@@ -67,14 +79,19 @@ def main():
 
     try:
         with st.spinner('Mencari dokumen dan menyusun jawaban...'):
-            args = SimpleNamespace(k=k, min_score=None, topic=topic, status_hukum=status)
+            args = SimpleNamespace(k=k, min_score=None, mode=mode, topic=topic, status_hukum=status,
+                                   domain=domain, instansi=instansi, tahun=tahun)
             settings = rag.config(args)
             rag.check_index(settings)
-            model = load_embedder(settings['embedding'], settings['cpu_threads'])
+            model = load_embedder(settings['embedding'], settings['cpu_threads']) if mode != 'keyword' else None
             hits, _ = rag.retrieve(settings, model, question, args)
             result = rag.generate(settings, question, hits)
             excerpts = {hit['payload']['chunk_id']: hit['payload']['content'] for hit in hits}
-            sources = [{**source, 'excerpt': excerpts[source['chunk_id']]} for source in result['sources']]
+            cited = set() if result.get('abstained') else set(
+                result.get('citation', {}).get('valid') or rag.citations.extract_labels(result['response'])
+            )
+            sources = [{**source, 'excerpt': excerpts[source['chunk_id']]}
+                       for source in result.get('sources', []) if source['label'] in cited]
             reply = {'role': 'assistant', 'content': result['response'], 'sources': sources}
     except (OSError, ValueError, ImportError, RuntimeError) as exc:
         reply = {'role': 'assistant', 'content': f'Gagal memproses pertanyaan: {exc}', 'error': True}
