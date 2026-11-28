@@ -57,11 +57,32 @@ Hasil yang diharapkan: `23756`. Jika jumlahnya berbeda, periksa respons upload d
 
 ## 3. Uji retrieval tanpa Ollama
 
+Mode default adalah `hybrid` (dense + BM25). Uji ketiga mode dan filter:
+
 ```powershell
-uv run python -m src.rag ask "Berapa upah minimum Provinsi Sumatera Barat tahun 2025?" --k 5
+uv run python -m src.rag ask "Berapa upah minimum Provinsi Sumatera Barat tahun 2025?" --mode dense --k 5
+uv run python -m src.rag ask "SPP-IRT NIB KBLI" --mode keyword --k 3
+uv run python -m src.rag ask "Berapa upah minimum Provinsi Sumatera Barat tahun 2025?" --mode hybrid --k 5
+uv run python -m src.rag ask "UMP Sumatera Barat" --mode keyword --domain ketenagakerjaan --tahun 2025 --k 3
 ```
 
-Perintah ini menampilkan hingga lima potongan dokumen, ID, dan skor; hasilnya juga ditulis ke `outputs/last_query.json`. Program tetap memakai `intfloat/multilingual-e5-small` untuk mengubah pertanyaan menjadi vektor, tetapi tidak menghitung ulang vektor dokumen. Pemakaian pertama bisa memerlukan internet untuk mengunduh model embedding. Jika muncul pesan manifest tidak ditemukan atau korpus berubah, periksa kembali jalur dan versi kedua file di langkah 1.
+Perintah ini menampilkan hingga `k` potongan dokumen, ID, dan skor; hasilnya juga ditulis ke `outputs/last_query.json`. Mode `dense` dan `hybrid` memakai `intfloat/multilingual-e5-small` untuk mengubah pertanyaan menjadi vektor, tetapi tidak menghitung ulang vektor dokumen. Mode `keyword` hanya memakai BM25 dan tidak memuat model embedding. Pemakaian pertama bisa memerlukan internet untuk mengunduh model embedding. Jika muncul pesan manifest tidak ditemukan atau korpus berubah, periksa kembali jalur dan versi kedua file di langkah 1.
+
+Filter `--domain` menerima `pajak`, `legalitas`, `ketenagakerjaan`, `pembiayaan`, `bpom`, `ekspor`, `halal`, `administrasi`, atau `pangan`. `--instansi` mencocokkan bagian nama instansi penerbit, sedangkan `--tahun` harus berformat `YYYY`. Filter `--topic` dan `--status-hukum` harus sama persis dengan metadata (status tidak membedakan huruf besar/kecil).
+
+Untuk memeriksa jawaban dan sitasi, tambahkan `--generate`; langkah ini membutuhkan Ollama dan model generator:
+
+```powershell
+uv run python -m src.rag ask "Berapa upah minimum Provinsi Sumatera Barat tahun 2025?" --mode hybrid --k 5 --generate
+```
+
+Jawaban hanya diterima jika memuat sitasi `[S1]` yang valid. Jika konteks tidak cukup, sitasi tidak ada, atau sitasi tidak dikenal, hasilnya adalah `Informasi tidak ditemukan dalam dokumen yang dirujuk.`
+
+Jalankan tes unit:
+
+```powershell
+uv run python -m unittest discover -s tests -v
+```
 
 ## 4. Jalankan Streamlit (opsional)
 

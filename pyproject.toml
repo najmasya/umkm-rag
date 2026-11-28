@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "rank-bm25>=0.2.2",
     "sentence-transformers>=3.4,<6",
     "streamlit>=1.40,<2",
     "transformers>=4.48,<5",
