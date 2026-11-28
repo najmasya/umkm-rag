@@ -45,8 +45,10 @@ class RagTests(unittest.TestCase):
         self.assertEqual(save.call_args.args[1]['long_chunks'], 1)
 
     def test_retrieve_filters_and_scores_by_chunk_id(self):
-        args = SimpleNamespace(k=3, min_score=0.7, topic='Ketenagakerjaan', status_hukum='BERLAKU')
-        hits = [{'payload': {'chunk_id': name}} for name in ('different', 'DOC-383_C0001')]
+        args = SimpleNamespace(k=3, min_score=0.7, mode='dense',
+                               topic='Ketenagakerjaan', status_hukum='BERLAKU')
+        hits = [{'payload': {'chunk_id': name}, 'score': 0.9}
+                for name in ('different', 'DOC-383_C0001')]
         with patch.object(rag, 'http', return_value={'result': {'points': hits}}) as request:
             found, _ = rag.retrieve(self.settings, self.model, 'UMP Sumbar 2025?', args)
         body = request.call_args.args[1]

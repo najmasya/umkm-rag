@@ -1,2 +1,11 @@
 # Model snapshots
 *.snapshot
+
+# Embedding and generated outputs
+outputs/
+
+# Local progress report
+LAPORAN_PROGRES.md
+
+# Python cache
+__pycache__/
