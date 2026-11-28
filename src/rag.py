@@ -99,8 +99,7 @@ def embedder(settings):
     from sentence_transformers import SentenceTransformer
 
     torch.set_num_threads(settings['cpu_threads'])
-    return SentenceTransformer(settings['embedding'])
-
+    return SentenceTransformer(settings['embedding'], device='')
 
 def embedding_inputs(model, content):
     prefix = 'passage: '
