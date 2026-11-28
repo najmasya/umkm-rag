@@ -11,7 +11,7 @@ import uuid
 from functools import lru_cache
 from pathlib import Path
 
-from src import citations, prompting
+from src import citations, prompting, verdict
 from src.retrieval import dense, filters, hybrid, keyword, metadata
 from src.retrieval.types import RETRIEVAL_MODES
 
@@ -104,7 +104,7 @@ def embedder(settings):
     from sentence_transformers import SentenceTransformer
 
     torch.set_num_threads(settings['cpu_threads'])
-    return SentenceTransformer(settings['embedding'], device='')
+    return SentenceTransformer(settings['embedding'], device='cpu')
 
 @lru_cache(maxsize=1)
 def bm25_index():
@@ -312,12 +312,81 @@ def generate(settings, question, hits):
             'done_reason': result.get('done_reason'), 'generation_seconds': time.perf_counter() - started}
 
 
+def verify(settings, claim, hits, as_of=None, profile=None, prompt_version='v1', require_evidence=True):
+    """Jalankan verifikasi klaim terstruktur (Use Case C) atas hasil retrieval."""
+    normalized_date = verdict.normalize_as_of(as_of)
+    if require_evidence and not hits:
+        contract = verdict.default_contract(
+            claim, normalized_date,
+            abstain_reason='Tidak ada dokumen pendukung yang ditemukan dari retrieval.',
+        )
+        return {'contract': contract, 'sources': [], 'verification_meta': {
+            'valid_json': True, 'grounded': True, 'dropped_evidence': 0, 'abstained': True,
+        }}
+
+    from transformers import AutoTokenizer
+
+    tokenizer = AutoTokenizer.from_pretrained(settings['generator_tokenizer'])
+    prompt = prompting.load_system_prompt('verifier', prompt_version)
+    system = prompt['text']
+    contexts = []
+    sources = []
+
+    user_header = f'AS_OF: {normalized_date}\n'
+    if profile:
+        user_header += f'PROFIL_USAHA: {json.dumps(profile, ensure_ascii=False)}\n'
+
+    def build_verify_messages(parts):
+        context_text = '\n\n'.join(parts) if parts else '(Tidak ada konteks dokumen; B0/B1 mode)'
+        return [
+            {'role': 'system', 'content': system},
+            {'role': 'user', 'content': f'{user_header}KONTEKS:\n{context_text}\n\nKLAIM:\n{claim}'},
+        ]
+
+    budget = settings['num_ctx'] - settings['num_predict'] - 128
+    for hit in hits:
+        payload = hit['payload']
+        source = source_info(payload)
+        label = f'[S{len(sources) + 1}]'
+        context = prompting.context_block(label, source, payload['content'])
+        size = len(tokenizer.apply_chat_template(
+            build_verify_messages(contexts + [context]), tokenize=True,
+            add_generation_prompt=True, return_dict=False,
+        ))
+        if size <= budget:
+            contexts.append(context)
+            sources.append({'label': label, **source})
+
+    if require_evidence and not sources:
+        raise ValueError('Tidak ada chunk yang muat dalam konteks Ollama. Periksa num_ctx atau panjang klaim.')
+
+    started = time.perf_counter()
+    result = http(settings['ollama_url'].rstrip('/') + '/api/chat', {
+        'model': settings['generator'], 'messages': build_verify_messages(contexts),
+        'stream': False,
+        'options': {'temperature': 0, 'seed': 42, 'num_ctx': settings['num_ctx'],
+                    'num_predict': settings['num_predict'], 'num_thread': settings['cpu_threads']},
+    }, 'POST', timeout=1200)
+    raw = result['message']['content']
+    contract, meta = verdict.finalize_verification(
+        raw, claim, normalized_date, sources, require_evidence=require_evidence,
+    )
+    return {'contract': contract, 'sources': sources, 'verification_meta': meta,
+            'prompt': {key: prompt[key] for key in ('id', 'version', 'path', 'sha256')},
+            'generator': settings['generator'],
+            'done_reason': result.get('done_reason'), 'generation_seconds': time.perf_counter() - started}
+
+
 def ask(args):
     settings = config(args)
     mode, _ = retrieval_settings(settings, args)
-    check_index(settings)
-    model = embedder(settings) if mode != 'keyword' else None
-    hits, timing = retrieve(settings, model, args.question, args)
+    no_retrieval = getattr(args, 'no_retrieval', False)
+    if no_retrieval:
+        hits, timing = [], {'retrieval_ms': 0.0}
+    else:
+        check_index(settings)
+        model = embedder(settings) if mode != 'keyword' else None
+        hits, timing = retrieve(settings, model, args.question, args)
     for rank, hit in enumerate(hits, 1):
         payload = hit['payload']
         score_details = ' '.join(
@@ -328,14 +397,22 @@ def ask(args):
         print(payload.get('heading_path') or payload.get('document_title') or payload['doc_id'])
         if payload.get('source_path'):
             print(payload['source_path'])
-        if not args.generate:
+        if not args.generate and not getattr(args, 'verify', False):
             print(payload['content'])
-    if not hits:
+    if not hits and not no_retrieval:
         print('Tidak ada chunk yang cocok dengan filter atau ambang skor.')
 
     result = {'question': args.question, 'collection': collection_name(settings), 'mode': mode,
               'filter': get_filter(args), 'hits': hits, **timing}
-    if args.generate:
+    if getattr(args, 'verify', False):
+        verified = verify(
+            settings, args.question, hits,
+            as_of=getattr(args, 'as_of', None),
+            require_evidence=not no_retrieval,
+        )
+        result.update(verified)
+        print('\nVERDICT:\n' + json.dumps(verified['contract'], ensure_ascii=False, indent=2))
+    elif args.generate:
         result.update(generate(settings, args.question, hits))
         print('\nJAWABAN:\n' + result['response'])
         if result.get('abstained'):
@@ -433,6 +510,10 @@ def main():
             cmd.add_argument('--tahun', default='', help='Tahun terbit dokumen, format YYYY')
             cmd.add_argument('--min-score', type=float, help='Ambang skor cosine, opsional')
             cmd.add_argument('--generate', action='store_true')
+        if command == 'ask':
+            cmd.add_argument('--verify', action='store_true', help='Keluarkan kontrak JSON Use Case C')
+            cmd.add_argument('--as-of', default=None, help='Tanggal acuan verifikasi (YYYY-MM-DD)')
+            cmd.add_argument('--no-retrieval', action='store_true', help='Mode B0 tanpa retrieval')
     args = parser.parse_args()
     if hasattr(args, 'k') and args.k < 1:
         parser.error('--k minimal 1')
