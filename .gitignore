@@ -2,7 +2,6 @@
 *.snapshot
 
 # Embedding and generated outputs
-outputs/
 
 # Local progress report
 LAPORAN_PROGRES.md
