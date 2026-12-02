@@ -9,3 +9,7 @@ LAPORAN_PROGRES.md
 
 # Python cache
 __pycache__/
+
+# Security test outputs
+tests/security/results/*.json
+!tests/security/results/.gitkeep
