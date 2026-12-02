@@ -467,7 +467,7 @@ A. IDENTITAS WAJIB PAJAK
 
 1. Bentuk Badan
 :
-diisi dengan tanda  silang (X) pada kotak
+diisi dengan tanda  silang (X) pada kotak
 yang sesuai dengan bentuk Badan Wajib
 Pajak.
 
@@ -544,10 +544,10 @@ Pendirian
 atau
 Dokumen Pendirian.
 
-10. Jenis  Perseroan/
+10. Jenis  Perseroan/
 Permodalan
 :
-diisi dengan tanda  silang (X) pada kotak
+diisi dengan tanda  silang (X) pada kotak
 yang
 sesuai
 dengan
@@ -982,7 +982,7 @@ Surel (email)
 : diisi dengan alamat surat elektronik (email)
 Instansi Pemerintah.
 6.
-Identitas kepala Instansi Pemerintah,  Penanggung Jawab, atau Kuasa
+Identitas kepala Instansi Pemerintah,  Penanggung Jawab, atau Kuasa
 Pengguna Anggaran
 a. Nama Pegawai
 : diisi
@@ -1440,7 +1440,7 @@ CONTOH FORMULIR PERMINTAAN KODE OTORISASI
 <!-- Page 26 -->
 -115PETUNJUK PENGISIAN
 FORMULIR PERMINTAAN KODE OTORISASI
-A.  IDENTITAS WAJIB PAJAK
+A.  IDENTITAS WAJIB PAJAK
 1.
 NIK/Nomor Pokok
 Wajib Pajak
@@ -1539,7 +1539,7 @@ diisi dengan alamat surel (email) Wajib Pajak.
 B. JENIS SERTIFIKAT ELEKTRONIK PSrE
 1.
 Privy ID/ TekenAja/
-Peruri/ Vida/BSSN/
+Peruri/ Vida/BSSN/
 BRIN/ Vinotek
 :
 diisi dengan tanda silang (X) pada kotak yang
@@ -5750,10 +5750,10 @@ Ketentuan Perpajakan dalam Rangka Pelaksanaan Sistem Inti Administrasi
 Perpajakan, dengan ini dinyatakan bahwa permohonan pendaftaran Wajib
 Pajak:
 1.
-Nomor permohonan :  ....................................................(4)
+Nomor permohonan :  ....................................................(4)
 2.
 Nama
-:  ....................................................(5)
+:  ....................................................(5)
 ditolak dengan alasan …………………. (6)
 ..............., ................. (7)
 
@@ -6433,8 +6433,8 @@ Nomor (3)
 Diisi dengan nomor surat.
 Nomor (4)
 :
-Diisi dengan Nomor Pokok Wajib Pajak atau Nomor Induk
-Kependudukan Wajib
+Diisi dengan Nomor Pokok Wajib Pajak atau Nomor Induk
+Kependudukan Wajib
 Pajak
 yang
 dilakukan
@@ -6628,7 +6628,7 @@ yang
 dilakukan
 penolakan
 penghapusan Nomor Pokok Wajib Pajak.
-Nomor (6) :   Diisi dengan alasan penolakan penghapusan Nomor Pokok Wajib
+Nomor (6) :   Diisi dengan alasan penolakan penghapusan Nomor Pokok Wajib
 Pajak.
 Nomor (7)
 : Diisi dengan kota tempat, tanggal, bulan, dan tahun surat
@@ -6872,17 +6872,17 @@ QR Code Segel
 -226PETUNJUK PENGISIAN
 SURAT PENCABUTAN PENGUKUHAN PENGUSAHA KENA PAJAK
 
-Nomor (1)  :  Diisi dengan nama kantor wilayah yang menjadi unit vertikal
+Nomor (1)  :  Diisi dengan nama kantor wilayah yang menjadi unit vertikal
 dari Kantor Pelayanan Pajak.
-Nomor (2)  :  Diisi dengan nama Kantor Pelayanan Pajak yang menerbitkan
+Nomor (2)  :  Diisi dengan nama Kantor Pelayanan Pajak yang menerbitkan
 surat.
-Nomor (3)  :  Diisi dengan nomor surat pencabutan Pengukuhan Pengusaha
+Nomor (3)  :  Diisi dengan nomor surat pencabutan Pengukuhan Pengusaha
 Kena Pajak.
-Nomor (4)  :  Diisi dengan nomor surat pengukuhan P engusaha Kena Pajak.
-Nomor (5)  :  Diisi dengan nama Pengusaha Kena Pajak yang dilakukan
+Nomor (4)  :  Diisi dengan nomor surat pengukuhan P engusaha Kena Pajak.
+Nomor (5)  :  Diisi dengan nama Pengusaha Kena Pajak yang dilakukan
 pencabutan pengukuhan Pengusaha Kena Pajak.
 Nomor (6)
-:  Diisi dengan Nomor Pokok Wajib Pajak atau Nomor Induk
+:  Diisi dengan Nomor Pokok Wajib Pajak atau Nomor Induk
 Kependudukan
 Pengusaha
 Kena
@@ -6891,7 +6891,7 @@ yang
 dilakukan
 pencabutan pengukuhan Pengusaha Kena Pajak.
 Nomor (7)
-:  Diisi
+:  Diisi
 dengan
 tanggal
 Surat
@@ -6899,7 +6899,7 @@ Pencabutan
 Pengukuhan
 Pengusaha Kena Pajak berlaku.
 Nomor (8)
-:  Diisi dengan kota, tanggal, bulan dan tahun Surat Pencabutan
+:  Diisi dengan kota, tanggal, bulan dan tahun Surat Pencabutan
 Pengukuhan Pengusaha Kena Pajak diterbitkan.
 
 <!-- Page 138 -->
@@ -6921,11 +6921,11 @@ permohonan
 pencabutan
 pengukuhan Pengusaha Kena Pajak:
 1.
-NPWP/NIK :  ………………………………………………
+NPWP/NIK :  ………………………………………………
 (4)
 2.
 Nama
-:  ………………………………………………
+:  ………………………………………………
 (5)
 ditolak
 dengan
@@ -6945,10 +6945,10 @@ QR Code Segel
 SURAT PENOLAKAN PENCABUTAN PENGUKUHAN PENGUSAHA KENA PAJAK
 
 Nomor (1)
-:  Diisi dengan nama kantor wilayah yang menjadi unit
+:  Diisi dengan nama kantor wilayah yang menjadi unit
 vertikal dari Kantor Pelayanan Pajak.
 Nomor (2)
-:  Diisi
+:  Diisi
 dengan
 nama
 Kantor
@@ -6957,7 +6957,7 @@ Pajak
 yang
 menerbitkan surat.
 Nomor (3)
-:  Diisi
+:  Diisi
 dengan
 nomor
 surat
@@ -6965,12 +6965,12 @@ penolakan
 pencabutan
 pengukuhan Pengusaha Kena Pajak.
 Nomor (4)
-:  Diisi dengan Nomor Pokok Wajib Pajak atau Nomor Induk
+:  Diisi dengan Nomor Pokok Wajib Pajak atau Nomor Induk
 Kependudukan Pengusaha Kena Pajak yang mengajukan
 permohonan pencabutan pengukuhan Pengusaha Kena
 Pajak.
 Nomor (5)
-:  Diisi
+:  Diisi
 dengan
 Nama
 Pengusaha
@@ -6983,7 +6983,7 @@ pencabutan
 pengukuhan
 Pengusaha Kena Pajak.
 Nomor (6)
-:  Diisi
+:  Diisi
 dengan
 kota,
 tanggal,
@@ -7011,8 +7011,8 @@ Sesuai dengan Peraturan Menteri Keuangan yang mengatur mengenai tata
 cara pengajuan dan penyelesaian permintaan kembali Pajak Pertambahan
 Nilai barang bawaan orang pribadi pemegang paspor luar negeri, dengan ini
 diterangkan bahwa:
-1.     NPWP/NIK : …………………………………. (4)
-2.     Nama
+1.     NPWP/NIK : …………………………………. (4)
+2.     Nama
 : …………………………………. (5)
 telah ditetapkan sebagai Pengusaha Kena Pajak Toko Retail (VAT Refund)
 sejak ……………….. (6) dengan hak dan kewajiban perpajakan sesuai dengan
@@ -7097,8 +7097,8 @@ mengenai
 pedoman penghitungan pengkreditan pajak masukan bagi Pengusaha Kena
 Pajak yang mempunyai peredaran usaha tidak melebihi jumlah tertentu,
 dengan ini diterangkan bahwa:
-1.     NPWP/NIK : …………………………………. (4)
-2.     Nama
+1.     NPWP/NIK : …………………………………. (4)
+2.     Nama
 : …………………………………. (5)
 telah ditetapkan sebagai Pengusaha Kena Pajak yang menggunakan pedoman
 penghitungan
@@ -7176,8 +7176,8 @@ Sesuai dengan ketentuan Pasal 10 ayat (1) Undang-Undang Nomor 10 Tahun
 2020 tentang Bea Meterai dan Peraturan Menteri Keuangan Nomor 78 Tahun
 2024 tentang Ketentuan Pelaksanaan Bea Meterai, dengan ini diterangkan
 bahwa:
-1.     NPWP/NIK : …………………………………. (4)
-2.     Nama
+1.     NPWP/NIK : …………………………………. (4)
+2.     Nama
 : …………………………………. (5)
 telah ditetapkan sebagai Pemungut Bea Meterai sejak ……………….(6) dengan
 hak
@@ -7254,8 +7254,8 @@ Nomor: ……………….. (3)
 
 Sesuai dengan Peraturan Menteri Keuangan yang mengatur mengenai kuasa
 Wajib Pajak, dengan ini diterangkan bahwa:
-1.     NPWP/NIK : …………………………………. (4)
-2.     Nama
+1.     NPWP/NIK : …………………………………. (4)
+2.     Nama
 : …………………………………. (5)
 dapat
 menjadi
@@ -7319,8 +7319,8 @@ Sesuai dengan Peraturan Menteri Keuangan yang mengatur mengenai tata
 cara pengajuan dan penyelesaian permintaan kembali Pajak Pertambahan
 Nilai barang bawaan orang pribadi pemegang paspor luar negeri, dengan ini
 diterangkan bahwa:
-1.     NPWP/NIK : …………………………………. (4)
-2.     Nama : …………………………………. (5),
+1.     NPWP/NIK : …………………………………. (4)
+2.     Nama : …………………………………. (5),
 ditolak dengan alasan Pengusaha Kena Pajak tidak memenuhi ketentuan
 sebagai Pengusaha Kena Pajak Toko Retail (VAT Refund).
 …………, ……………… (6)
@@ -7387,8 +7387,8 @@ mengenai
 pedoman penghitungan pengkreditan pajak masukan bagi Pengusaha Kena
 Pajak yang mempunyai peredaran usaha tidak melebihi jumlah tertentu,
 dengan ini diterangkan bahwa:
-1.     NPWP/NIK : …………………………………. (4)
-2.     Nama : …………………………………. (5)
+1.     NPWP/NIK : …………………………………. (4)
+2.     Nama : …………………………………. (5)
 ditolak
 dengan
 alasan
@@ -7544,8 +7544,8 @@ cara pengajuan dan penyelesaian permintaan kembali Pajak Pertambahan
 Nilai barang bawaan orang pribadi pemegang paspor luar negeri, dengan
 ini dinyatakan bahwa Surat Penetapan Pengusaha Kena Pajak Toko Retail
 (VAT Refund) Nomor: ……………….. (4) atas:
-1.     NPWP/NIK : …………………………………. (5)
-2.     Nama : …………………………………. (6)
+1.     NPWP/NIK : …………………………………. (5)
+2.     Nama : …………………………………. (6)
 dicabut dari administrasi Direktorat Jenderal Pajak. Pencabutan ini
 berlaku sejak tanggal surat pencabutan penetapan ini diterbitkan.
 
@@ -7618,8 +7618,8 @@ Pajak yang mempunyai peredaran usaha tidak melebihi jumlah tertentu,
 dengan ini dinyatakan bahwa surat penetapan Pengusaha Kena Pajak yang
 menggunakan pedoman penghitungan pengkreditan pajak masukan (Deemed
 VAT) Nomor: ……………….. (4) atas:
-1.     NPWP/NIK : …………………………………. (5)
-2.     Nama : …………………………………. (6)
+1.     NPWP/NIK : …………………………………. (5)
+2.     Nama : …………………………………. (6)
 dicabut dari administrasi Direktorat Jenderal Pajak. Pencabutan ini berlaku
 sejak tanggal surat pencabutan penetapan ini diterbitkan.
 
@@ -7676,8 +7676,8 @@ Nomor: ……………….. (3)
 Sesuai dengan Peraturan Menteri Keuangan Nomor 78 Tahun 2024 tentang
 Ketentuan Pelaksanaan Bea Meterai, dengan ini dinyatakan bahwa Surat
 Penetapan Pemungut Bea Meterai Nomor: ……………….. (4) atas:
-1.     NPWP/NIK : …………………………………. (5)
-2.     Nama
+1.     NPWP/NIK : …………………………………. (5)
+2.     Nama
 : …………………………………. (6)
 dicabut dari administrasi Direktorat Jenderal Pajak. Pencabutan ini berlaku
 sejak tanggal surat pencabutan penetapan ini diterbitkan.
@@ -7741,8 +7741,8 @@ Nomor: ……………….. (3)
 Sesuai dengan Peraturan Menteri Keuangan terkait Kuasa Wajib Pajak, dengan
 ini dinyatakan bahwa surat keterangan dapat ditunjuk sebagai kuasa Wajib
 Pajak Nomor: ……………….. (4) atas:
-1.     NPWP/NIK : …………………………………. (5)
-2.     Nama
+1.     NPWP/NIK : …………………………………. (5)
+2.     Nama
 : …………………………………. (6)
 dicabut dari administrasi Direktorat Jenderal Pajak. Pencabutan ini berlaku
 sejak tanggal surat pencabutan penetapan ini diterbitkan.
@@ -7802,8 +7802,8 @@ pengajuan dan penyelesaian permintaan kembali Pajak Pertambahan Nilai
 barang bawaan orang pribadi pemegang paspor luar negeri, dengan ini
 dinyatakan bahwa permohonan pencabutan status Pengusaha Kena Pajak Toko
 Retail atas Wajib Pajak:
-1.     NPWP/NIK : ………………………(4)
-2.     Nama : ………………………(5)
+1.     NPWP/NIK : ………………………(4)
+2.     Nama : ………………………(5)
 ditolak dengan alasan Pengusaha Kena Pajak masih memenuhi ketentuan
 sebagai Pengusaha Kena Pajak Toko Retail.
 
@@ -7855,8 +7855,8 @@ penghitungan pengkreditan pajak masukan bagi Pengusaha Kena Pajak yang
 mempunyai peredaran usaha tidak melebihi jumlah tertentu, dengan ini
 dinyatakan bahwa permohonan pencabutan Status Pengusaha Kena Pajak
 Deemed VAT atas Wajib Pajak:
-1.     NPWP/NIK : ………………………(4)
-2.     Nama : ………………………(5)
+1.     NPWP/NIK : ………………………(4)
+2.     Nama : ………………………(5)
 ditolak
 dengan
 alasan
@@ -7910,8 +7910,8 @@ Nomor: ……………….. (3)
 Sesuai dengan Peraturan Menteri Keuangan Nomor 78 Tahun 2024 tentang
 Ketentuan Pelaksanaan Bea Meterai, dengan ini dinyatakan bahwa permohonan
 pencabutan Pemungut Bea Meterai:
-1.     NPWP/NIK : …………………………………. (4)
-2.     Nama
+1.     NPWP/NIK : …………………………………. (4)
+2.     Nama
 : …………………………………. (5)
 ditolak
 dengan
@@ -7963,7 +7963,7 @@ Diisi dengan kota tempat, tanggal, bulan, dan tahun surat
 diterbitkan.
 
 <!-- Page 170 -->
--259KK. CONTOH SURAT KETERANGAN TERDAFTAR OBJEK PAJAK PAJAK BUMI
+-259KK. CONTOH SURAT KETERANGAN TERDAFTAR OBJEK PAJAK PAJAK BUMI
 DAN BANGUNAN (SKT PBB)
 SURAT KETERANGAN TERDAFTAR OBJEK PAJAK
 PAJAK BUMI DAN BANGUNAN (SKT PBB)
@@ -8228,7 +8228,7 @@ data.
 Nomor (6)
 :
 Diisi dengan memilih dasar perubahan data yang sesuai,
-yaitu berdasarkan permohonan atau secara jabatan.  Dalam
+yaitu berdasarkan permohonan atau secara jabatan.  Dalam
 hal perubahan data berdasarkan permohonan Wajib Pajak,
 diisi
 dengan
@@ -8263,10 +8263,10 @@ Sesuai dengan Peraturan Menteri Keuangan Nomor 81 Tahun 2024 tentang
 Ketentuan Perpajakan dalam Rangka Pelaksanaan Sistem Inti Administrasi
 Perpajakan, dengan ini dinyatakan bahwa permohonan perubahan data:
 1.
-NPWP/NIK :  ……………………… (4)
+NPWP/NIK :  ……………………… (4)
 2.
 Nama
-:  ……………………… (5)
+:  ……………………… (5)
 ditolak dengan alasan Wajib Pajak tidak memenuhi ketentuan perubahan
 data.
 
@@ -8275,7 +8275,7 @@ QR Code Segel
 
 <!-- Page 177 -->
 -266PETUNJUK PENGISIAN
-SURAT PENOLAKAN PERUBAHAN DATA OBJEK PAJAK
+SURAT PENOLAKAN PERUBAHAN DATA OBJEK PAJAK
 PAJAK BUMI DAN BANGUNAN
 
 Nomor (1)
@@ -12672,7 +12672,7 @@ dan Bea Meterai Dalam Rangka
 Pelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan
+Administrasi Perpajakan
 54
 Pelaporan
 Surat
@@ -12738,7 +12738,7 @@ dan Bea Meterai Dalam Rangka
 Pelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan
+Administrasi Perpajakan
 55
 Pelaporan
 Surat
@@ -12799,7 +12799,7 @@ dan Bea Meterai Dalam Rangka
 Pelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan
+Administrasi Perpajakan
 56
 Pelaporan
 Surat
@@ -12859,7 +12859,7 @@ dan Bea Meterai Dalam Rangka
 Pelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan
+Administrasi Perpajakan
 57
 Pelaporan
 Surat
@@ -12965,7 +12965,7 @@ Saluran Penyampaian
 Dokumen yang Dipersyaratkan
 Secara Elektronik
 Selain Secara Elektronik
-Administrasi Perpajakan
+Administrasi Perpajakan
 59
 Pelaporan
 Surat
@@ -13014,7 +13014,7 @@ dan Bea Meterai Dalam Rangka
 Pelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan
+Administrasi Perpajakan
 60
 Pelaporan
 Surat
@@ -13080,7 +13080,7 @@ Dalam
 RangkaPelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan;
+Administrasi Perpajakan;
 61
 Pelaporan
 Laporan
@@ -13131,7 +13131,7 @@ dan Bea Meterai Dalam Rangka
 Pelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan
+Administrasi Perpajakan
 62
 Pelaporan
 Surat
@@ -13231,7 +13231,7 @@ dan Bea Meterai Dalam Rangka
 Pelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan
+Administrasi Perpajakan
 63
 Pelaporan
 Surat
@@ -13292,7 +13292,7 @@ Dalam
 RangkaPelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan
+Administrasi Perpajakan
 64
 Pelaporan Bukti Potong Pajak
 Penghasilan
@@ -13341,7 +13341,7 @@ dan Bea Meterai Dalam Rangka
 Pelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan
+Administrasi Perpajakan
 65
 Pelaporan
 Surat
@@ -13399,7 +13399,7 @@ dan Bea Meterai Dalam Rangka
 Pelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan
+Administrasi Perpajakan
 66
 Pelaporan Bukti Pemotongan
 dan/atau
@@ -13449,7 +13449,7 @@ dan Bea Meterai Dalam Rangka
 Pelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan
+Administrasi Perpajakan
 67
 Laporan
 Realisasi
@@ -13558,7 +13558,7 @@ dan Bea Meterai Dalam Rangka
 Pelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan
+Administrasi Perpajakan
 69
 Pemberitahuan
 Beralih
@@ -16451,7 +16451,7 @@ dan Bea Meterai Dalam Rangka
 Pelaksanaan
 Sistem
 Inti
-Administrasi Perpajakan.
+Administrasi Perpajakan.
 124
 Pemberitahuan
 Tidak
@@ -16986,7 +16986,7 @@ Hak
 atas
 Tanah
 dan/
-atau Bangunan)
+atau Bangunan)
 Portal Wajib Pajak
 1. Secara langsung ke Kantor
 Pelayanan
@@ -18730,7 +18730,7 @@ Wilayah
 Ibu
 Kota
 Nusantara
-dan Daerah Mitra
+dan Daerah Mitra
 Portal Wajib Pajak
 -
 Jenis
@@ -18841,7 +18841,7 @@ Wilayah
 Ibu
 Kota
 Nusantara
-dan Daerah Mitra
+dan Daerah Mitra
 Portal Wajib Pajak
 -
 Jenis
@@ -19699,7 +19699,7 @@ Penegakan
 Hukum
 yang
 melaksanakan
-Penyidikan terkait
+Penyidikan terkait
 Jenis
 dokumen
 mengikuti

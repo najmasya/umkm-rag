@@ -32,7 +32,7 @@ Selasa, 25 Maret 2025
 ## Kemnaker-KemenUMKM Sinergi UMKM Sejahterakan Tenaga Kerja
 Jakarta-Menteri Ketenagakerjaan Yassierli dan Menteri Usaha Mikro, Kecil dan Menengah (UMKM) Maman Abdurrahman menandatangani naskah kerja sama tentang Sinergi Program Pengembangan UMKM di kantor Kemnaker, Jakarta, Selasa (25/3/2025).
 Yassierli menegaskan sinergi dengan KemenUMKM ini bukan hanya sebatas penandatanganan nota kesepahaman, tetapi harus diwujudkan dalam aksi nyata yang membawa manfaat bagi tenaga kerja, wirausaha, dan masyarakat luas.
-"Kolaborasi menjadi solusi strategi saat ini karena beberapa kementerian memiliki sumber daya dan program yang bisa kita disinergikan, "  ujarnya.
+"Kolaborasi menjadi solusi strategi saat ini karena beberapa kementerian memiliki sumber daya dan program yang bisa kita disinergikan, "  ujarnya.
 Setelah penandatanganan nota kesepahaman ini, Yassierli mengatakan akan ditindaklanjuti kerja sama lebih konkrit. Tahap awal, akan diadakan kerja sama kewirausahaan massif secara serentak di beberapa titik di Indonesia bulai Mei 2025 nanti.
 "Kemnaker menyiapkan modalitas karena memiliki balai-balai latihan kerja dan vokasi. Terkait instruktur dan modul akan didiskusikan karena sebagian besar itu domain Kemen UMKM yang selama ini sudah sukses membangun eksosistem UKM di Indonesia, " kata Yassierli.
 Yassierli berharap kerja sama ini menjadi tonggak penting dalam menciptakan ekosistem ketenagakerjaan dan UMKM yang inklusif, berdaya saing, dan berkelanjutan. "Kami mengajak untuk bersama-sama mengawal kerja sama ini, agar UMKM di Indonesia semakin maju dan tenaga kerja semakin sejahtera, " katanya.

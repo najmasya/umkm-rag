@@ -3462,13 +3462,13 @@ ASKOLANI
 
 <!-- Page 44 -->
 - 44 -
-Halaman 1
+Halaman 1
 BC 3.2
 PEMBERITAHUAN PEMBAWAAN UANG TUNAI DAN/ATAU INSTRUMEN PEMBAYARAN LAIN KE LUAR DAERAH PABEAN
 BANK NOTES AND/OR BEARER NEGOTIABLE INSTRUMENTS DECLARATION
 Dinas (Official)
-Liburan (Vacation)
-Pendidikan (Study)
+Liburan (Vacation)
+Pendidikan (Study)
 LAMPIRAN II
 PERATURAN DIREKTUR JENDERAL BEA DAN CUKAI
 NOMOR PER-22/BC/2024
@@ -3479,11 +3479,11 @@ PEMBERITAHUAN PEMBAWAAN UANG TUNAI DAN/ATAU INSTRUMEN
 PEMBAYARAN LAIN KE LUAR DAERAH PABEAN
 A. Bentuk Format dan Isi Pemberitahuan Pembawaan Uang Tunai dan/atau
 Instrumen Pembayaran Lain Ke Luar Daerah Pabean (BC 3.2)
-Kolom  Khusus  Bea  dan  Cukai
+Kolom  Khusus  Bea  dan  Cukai
 For Official Use
-Kantor  Pabean  Pendaftaran
+Kantor  Pabean  Pendaftaran
 Customs Office
-Nomor & Tgl  Pendaftaran
+Nomor & Tgl  Pendaftaran
 Number & Date of Registration
 Wajib diisi dan disampaikan kepada Pejabat Bea dan Cukai oleh setiap orang pada saat keberangkatan yang membawa uang
 tunai d a n / a t a u i n s t r u m e n p e m b a y a r a n l a i n dalam mata uang Rupiah sebesar Rp100.000.000,- (seratus juta Rupiah) atau
@@ -3492,97 +3492,97 @@ S h a l l be completed a n d p r e s e n t e d to Customs officials by anyone d 
 I n s t r u m e n t s equivalent with IDR 100.000.000,- (one hundred million Rupiah) or more
 DATA PERJALANAN
 TRAVEL DETAILS
-1. Nama & Nomor  Penerbangan/Pelayaran/Kendaraan: .....(1).....
+1. Nama & Nomor  Penerbangan/Pelayaran/Kendaraan: .....(1).....
 Flight/Voyage/Vehicle N a m e a n d N u m b e r
-4. Tempat Tujuan: …...(4)……
+4. Tempat Tujuan: …...(4)……
 Destination
-2. Tanggal  Keberangkatan: ......(2)......
+2. Tanggal  Keberangkatan: ......(2)......
 Date of Departure
-5. Maksud Perjalanan: …...(5)……
+5. Maksud Perjalanan: …...(5)……
 Purpose of Visit
-Bisnis (Business)
-Kunjungan (Personal Visit)
-Bekerja (Employment)
-Lainnya (Other) ……………………………………………………………
-3. Terminal  Keberangkatan: ......(3)......
+Bisnis (Business)
+Kunjungan (Personal Visit)
+Bekerja (Employment)
+Lainnya (Other) ……………………………………………………………
+3. Terminal  Keberangkatan: ......(3)......
 Terminal of Departure
 DATA PENUMPANG/AWAK SARANA PENGANGKUT/PELINTAS BATAS SEBAGAI PEMBAWA
 DETAILS OF THE PASSENGER/CREW/BORDER CROSSER AS CARRIER
-6. Nama Lengkap: .....(6).....
+6. Nama Lengkap: .....(6).....
 Full N ame
-9. Tanggal Lahir:  .....(9).....
+9. Tanggal Lahir:  .....(9).....
 Date of Birth
-7. Kebangsaan:  .....(7).....
+7. Kebangsaan:  .....(7).....
 Nationality
-10. Alamat Tempat Tinggal: …..(10)…..
+10. Alamat Tempat Tinggal: …..(10)…..
 Address
-8. No.  Paspor/ K a r t u   I n d e n t i t a s   L i n t a s   B a t a s : .....(8).....
+8. No.  Paspor/ K a r t u   I n d e n t i t a s   L i n t a s   B a t a s : .....(8).....
 Passport/ Cross-border Identity Card Number
-11. Pekerjaan:  .....(11).....
+11. Pekerjaan:  .....(11).....
 Occupation
 DATA PEMILIK UANG TUNAI DAN/ATAU INSTRUMEN PEMBAYARAN LAIN
 DETAILS OF THE OWNER
-Diisi hanya jika pihak pemilik berbeda dengan pihak yang membawa uang tunai dan/atau instrumen pembayaran lain.
-Dalam hal pemilik perseorangan, maka mengisi kolom 12 s.d. 17. Dalam hal perusahaan, maka mengisi kolom 18 s.d. 21.
+Diisi hanya jika pihak pemilik berbeda dengan pihak yang membawa uang tunai dan/atau instrumen pembayaran lain.
+Dalam hal pemilik perseorangan, maka mengisi kolom 12 s.d. 17. Dalam hal perusahaan, maka mengisi kolom 18 s.d. 21.
 Complete this section only if the owner is not the same as the carrier.
 If the owner is an individual, complete section 12 to 17. If the owner is a company, complete section 18 to 21.
 Perseorangan
 Individual
 l
-12. Nama Lengkap: …...(12)……
+12. Nama Lengkap: …...(12)……
 Full Name
-15. Tanggal Lahir: ......(15)......
+15. Tanggal Lahir: ......(15)......
 Date of Birth
-13. Kebangsaan: ......(13)......
+13. Kebangsaan: ......(13)......
 Nationality
-16. Alamat Tempat Tinggal: …...(16)……
+16. Alamat Tempat Tinggal: …...(16)……
 Address
-14. No. Paspor/No. Induk Kependudukan/NPWP: …...(14)……
+14. No. Paspor/No. Induk Kependudukan/NPWP: …...(14)……
 Passport/National Identity/Taxpayer Identification Number
-17. Pekerjaan: …...(17)…...
+17. Pekerjaan: …...(17)…...
 Occupation
 Paraf / Initials
 
 <!-- Page 45 -->
 - 45 -
-Halaman 2
+Halaman 2
 BC 3.2
 PEMBERITAHUAN PEMBAWAAN UANG TUNAI DAN/ATAU INSTRUMEN PEMBAYARAN LAIN KE LUAR DAERAH PABEAN
 BANK NOTES AND/OR BEARER NEGOTIABLE INSTRUMENTS DECLARATION
 Perusahaan
 Company
-18. Nama Perusahaan: ……(18)……
+18. Nama Perusahaan: ……(18)……
 Company Name
-21. Jenis Usaha: ……(21)……
+21. Jenis Usaha: ……(21)……
 Type of Business
-Bank (Banks)
-Money Changer (Usaha Penukaran Valas)
-Lainnya (Others) …………………………………………………...
+Bank (Banks)
+Money Changer (Usaha Penukaran Valas)
+Lainnya (Others) …………………………………………………...
 ……………………………………………………………….............
 ………………………………………………………………………..
 ………………………………………………………………………..
-19. NPWP: ……(19)…….
+19. NPWP: ……(19)…….
 Taxpayer Identification Number
-20. Alamat Perusahaan: ……(20)…...
+20. Alamat Perusahaan: ……(20)…...
 Company Address
 DATA BARANG
 DETAILS OF THE GOODS
-Harap  tuliskan  jumlah  uang  tunai  d a n / a t a u   i n s t r u m e n   p e m b a y a r a n   l a i n   dalam  mata  uang  Rupiah  a t a u   d a l a m   m a t a   u a n g   a s i n g   yang  Anda  bawa.
+Harap  tuliskan  jumlah  uang  tunai  d a n / a t a u   i n s t r u m e n   p e m b a y a r a n   l a i n   dalam  mata  uang  Rupiah  a t a u   d a l a m   m a t a   u a n g   a s i n g   yang  Anda  bawa.
 Please specify the amount of Rupiah o r t h e f o r e i g n c u r r e n c y o f Bank Notes a n d / o r B e a r e r N e g o t i a b l e I n s t r u m e n t s .
-A. Uang Tunai (Cash)
-22. No.
-23. Jumlah
+A. Uang Tunai (Cash)
+22. No.
+23. Jumlah
 Amount
-24. Jenis Mata Uang
+24. Jenis Mata Uang
 Currency
-B. Instrumen Pembayaran Lain (Bearer Negotiable Instruments)
-25. No.
+B. Instrumen Pembayaran Lain (Bearer Negotiable Instruments)
+25. No.
 26. Jumlah
 Amount
-27. Jenis In s t r u m e n   P e m b a y a r a n   L a i n
-( bilyet giro, atau warkat atas bawa
-berupa cek, cek perjalanan, surat
-sanggup bayar, dan sertifikat
+27. Jenis In s t r u m e n   P e m b a y a r a n   L a i n
+( bilyet giro, atau warkat atas bawa
+berupa cek, cek perjalanan, surat
+sanggup bayar, dan sertifikat
 deposito)
 T y p e o f B e a r e r N e g o t i a b l e
 I n s t r u m e n t s
@@ -3590,28 +3590,28 @@ I n s t r u m e n t s
 Number
 29. Tanggal
 Date
-30. Bank Penerbit
+30. Bank Penerbit
 Issuing Bank
-31. Maksud Penggunaan Uang Tunai dan/atau Instrumen Pembayaran Lain
+31. Maksud Penggunaan Uang Tunai dan/atau Instrumen Pembayaran Lain
 Intended Use of Bank Notes and/or Bearer Negotiable Instruments
-Pengeluaran Pribadi Pendidikan Bisnis                                       Lain-Lain
+Pengeluaran Pribadi Pendidikan Bisnis                                       Lain-Lain
 (………………………………………………...)
 Personal Expenses Study Business Others
 DOKUMEN PELENGKAP PABEAN
 COMPLEMENTARY CUSTOMS DOCUMENTS
-32. Izin  Bank  Indonesia
+32. Izin  Bank  Indonesia
 Approval Letter issued by Bank Indonesia.
 Nomor/Number : Tgl/Date :
-Saya y a n g  menyatakan dengan sebenar-benarnya bahwa yang saya beritahukan di atas adalah benar dan lengkap. Pemberitahuan ini dibuat sesuai Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006 dan Undang-Undang Nomor 8
+Saya y a n g  menyatakan dengan sebenar-benarnya bahwa yang saya beritahukan di atas adalah benar dan lengkap. Pemberitahuan ini dibuat sesuai Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006 dan Undang-Undang Nomor 8
 Tahun 2010 tentang Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang dan Undang-Undang Nomor 9 Tahun 2013 tentang Pencegahan dan
-Pemberantasan Tindak Pidana Pendanaan Terorisme.
+Pemberantasan Tindak Pidana Pendanaan Terorisme.
 I h e r e b y declare that the information and details provided above are true and complete. This Declaration is made pursuant to the provisions of The Customs Act 1995
 and The Anti-Money Laundering Act 2010 and Anti-Terrorism Financing Act 2013.
-Nama Pemilik Uang Tunai atau Pimpinan/Kuasa Perusahaan:……(33)……
+Nama Pemilik Uang Tunai atau Pimpinan/Kuasa Perusahaan:……(33)……
 Name of the Owner atau Company Executive/Its Representative
-Tanggal                    …...(34)......
+Tanggal                    …...(34)......
 Date
-T a n d a  tangan            …...(35)......
+T a n d a  tangan            …...(35)......
 Signature
 
 <!-- Page 46 -->
@@ -4292,7 +4292,7 @@ ASKOLANI
 <!-- Page 56 -->
 - 56 -
 Non - Perseorangan
-Non - Individual
+Non - Individual
 Perseorangan
 Individual
 LAMPIRAN III
@@ -4308,59 +4308,59 @@ BC 3.4
 PEMBERITAHUAN PEMBAWAAN BARANG UNTUK DIBAWA KEMBALI
 DECLARATION OF RETURNABLE GOODS
 Kolom Khusus Bea dan Cukai
-For Official Use
+For Official Use
 Kantor Pabean Keberangkatan
-Customs Office
+Customs Office
 Nomor dan Tanggal Pendaftaran
-Number and Date of Registration
+Number and Date of Registration
 DATA PERJALANAN
-TRAVEL DETAILS
+TRAVEL DETAILS
 1. Nama & No. Penerbangan/Pelayaran/Kendaraan ......(1)......
-Flight/ Voyage/ Vehicle Name and Number
+Flight/ Voyage/ Vehicle Name and Number
 3. Terminal Keberangkatan ......(3)......
-Terminal of Departure
+Terminal of Departure
 2. Tanggal Keberangkatan ......(2)......
-Date of Departure
+Date of Departure
 4. Negara Tujuan ......(4)......
-Country of Destination
+Country of Destination
 DATA PENUMPANG/AWAK SARANA PENGANGKUT/PELINTAS BATAS SEBAGAI PEMBAWA
-DETAILS OF THE PASSENGER/CREW/BORDER CROSSER AS CARRIER
+DETAILS OF THE PASSENGER/CREW/BORDER CROSSER AS CARRIER
 5. Nama Lengkap ......(5)......
-Full Name
+Full Name
 7. No. Paspor/K a r t u I d e n t i t a s L i n t a s B a t a s …...(7)......
-Passport/Cross-border Identity Card Number
+Passport/Cross-border Identity Card Number
 6. Kebangsaan ......(6)......
 Nationality
 DATA PEMILIK BARANG
-DETAILS OF THE OWNER
+DETAILS OF THE OWNER
 Diisi hanya jika pemilik barang berbeda dengan penumpang/awak sarana pengangkut/pelintas batas yang membawa barang.
-Dalam hal pemilik barang perseorangan, maka mengisi kolom 8 s.d. 9. Dalam hal Lembaga/Badan Usaha, maka mengisi kolom 10 s.d. 11.
-Complete this section only if the owner is not the same as the carrier.
-If the owner is an individual, complete section 8 to 9. If the owner is an institution/company, complete section 10 to 11.
+Dalam hal pemilik barang perseorangan, maka mengisi kolom 8 s.d. 9. Dalam hal Lembaga/Badan Usaha, maka mengisi kolom 10 s.d. 11.
+Complete this section only if the owner is not the same as the carrier.
+If the owner is an individual, complete section 8 to 9. If the owner is an institution/company, complete section 10 to 11.
 8. Nama Lengkap …...(8)......
-Full Name
+Full Name
 10. Nama Lembaga/Badan Usaha ......(10)......
-Institution/Company Name
+Institution/Company Name
 9. No. Paspor/No. Induk Kependudukan/NPWP ......(9)......
-Passport/National Identity/ Taxpayer Identification Number
+Passport/National Identity/ Taxpayer Identification Number
 11. NPWP ......(11)......
-Taxpayer Identification Number
+Taxpayer Identification Number
 DATA BARANG
-DETAILS OF THE GOODS
+DETAILS OF THE GOODS
 12. No
 13. Uraian Jenis Barang, Merek, Tipe, Ukuran, Spesifikasi lain
-Description of Goods, Brand, Type, Size, Other Specification
+Description of Goods, Brand, Type, Size, Other Specification
 14. Banyak Barang
-Amount of Goods
+Amount of Goods
 15. Berat Bruto
-Gross Weight
+Gross Weight
 16. Keterangan
 Annotation
 
 <!-- Page 57 -->
 - 57 -
 17. Maksud Pembawaan Barang
-Purpose of Carrying Goods
+Purpose of Carrying Goods
 Pameran
 Exhibition
 Bisnis/Dinas
@@ -4370,23 +4370,23 @@ Employment
 Studi
 Study
 Kunjungan/Liburan
-Personal Visit/Vacation
+Personal Visit/Vacation
 Lain-lain (……………………………………………….)
 Others
 DOKUMEN PELENGKAP PABEAN
-COMPLEMENTARY CUSTOMS DOCUMENTS
+COMPLEMENTARY CUSTOMS DOCUMENTS
 18.No.
 19. Jenis Dokumen
-Document type
+Document type
 20. Nomor
 Number
 21. Tanggal
 Date
 Dengan ini saya menyatakan bertanggung jawab atas kebenaran hal-hal yang diberitahukan dalam pemberitahuan ini.
-I hereby declare that the information given is true a n d  correct
+I hereby declare that the information given is true a n d  correct
 Tanggal …...(22)......
 Date
-T a n d a  tangan ......(23)......
+T a n d a  tangan ......(23)......
 Signature
 
 <!-- Page 58 -->
@@ -4394,28 +4394,28 @@ Signature
 LEMBAR LANJUTAN DATA BARANG/ADDITIONAL SHEET FOR DETAILS OF THE GOODS
 PEMBERITAHUAN PEMBAWAAN BARANG YANG AKAN DIBAWA KEMBALI
 DECLARATION OF RETURNABLE GOODS
-Halaman  ……  dari  ……
+Halaman  ……  dari  ……
 Kolom Khusus Bea dan Cukai
-For Official Use
+For Official Use
 Kantor Pabean Keberangkatan
-Customs Office
+Customs Office
 Nomor dan Tanggal Pendaftaran
-Number and Date of Registration
+Number and Date of Registration
 DATA BARANG/DETAILS OF THE GOODS
 12. No.
 13. Uraian Jenis Barang, Merek, Tipe, Ukuran,
 Spesifikasi lain
-Description of Products, Brand, Type, Size,
-Other Specification
+Description of Products, Brand, Type, Size,
+Other Specification
 14. Banyak Barang
-Amount of Goods
+Amount of Goods
 15. Berat Bruto
-Gross Weight
+Gross Weight
 16. Keterangan
 Annotation
 Tanggal ...(22).....
 Date
-T a n d a  tangan ...(23).....
+T a n d a  tangan ...(23).....
 Signature
 
 <!-- Page 59 -->
@@ -4423,24 +4423,24 @@ Signature
 LEMBAR LANJUTAN DOKUMEN PELENGKAP PABEAN/ADDITIONAL SHEET FOR COMPLEMENTARY CUSTOMS DOCUMENTS
 PEMBERITAHUAN PEMBAWAAN BARANG YANG AKAN DIBAWA KEMBALI
 DECLARATION OF RETURNABLE GOODS
-Halaman  ……  dari  ……
+Halaman  ……  dari  ……
 Kolom Khusus Bea dan Cukai
-For Official Use
+For Official Use
 Kantor Pabean Keberangkatan
-Customs Office
+Customs Office
 Nomor dan Tanggal Pendaftaran
-Number and Date of Registration
+Number and Date of Registration
 DOKUMEN PELENGKAP PABEAN/COMPLEMENTARY CUSTOMS DOCUMENTS
 18. No.
 19. Jenis Dokumen
-Document type
+Document type
 20. Nomor
 Number
 21. Tanggal
 Date
 Tanggal ...(22).....
 Date
-T a n d a  tangan ...(23).....
+T a n d a  tangan ...(23).....
 Signature
 
 <!-- Page 60 -->

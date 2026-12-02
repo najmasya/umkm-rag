@@ -13913,7 +13913,7 @@ Masa dan Tahun Pajak
 :
 ….…………………………………..…... (8)
 
-1. Pokok Masalah Yang Be1um Disepakati
+1. Pokok Masalah Yang Belum Disepakati
 ………………………………………………………………………………………
 ………………………………………………………………………………….. (9)
 a. Pendapat Wajib Pajak pada saat Pembahasan dengan Tim
@@ -13936,7 +13936,7 @@ Quality Assurance Pemeriksaan
 …………………………………………………………………………………
 …………………………………………………………………………… (14)
 
-2. Pokok Masalah Yang Be1um Disepakati
+2. Pokok Masalah Yang Belum Disepakati
 ………………………………………………………………………………………
 ………………………………………………………………………………….. (9)
 a. Pendapat Wajib Pajak pada saat Pembahasan dengan Tim

@@ -21,7 +21,7 @@ extracted_at: "2026-11-21 11:26:35"
 
 <!-- Page 1 -->
 PRESIDEN
-REP1IBUK INDONESIA
+REPUBLIK INDONESIA
 PERATURAN PEMERINTAH REPUBLIK INDONESIA
 NOMOR 55 TAHUN 2022
 TENTANG
@@ -328,7 +328,7 @@ angka 6 merupakan orang pribadi yang memiliki dan
 menjalankan usaha produktif yang memenuhi
 kriteria:
 1. memiliki kekayaan bersih paling banyak
-Rp5OO.OOO.OOO,OO (lima ratus juta rupiah) tidak
+Rp500.OOO.OOO,OO (lima ratus juta rupiah) tidak
 termasuk tanah dan bangunan tempat usaha;
 atau
 2. memiliki peredaran usaha setahun sampai
@@ -1137,7 +1137,7 @@ PENYUSUTAN HARTA BERWUJUD DAN/ATAU
 AMORTISASI HARTA TAK BERWUJUD
 
 ##### Pasal 21
-(1) Pen5rusutan atas pengeluaran untuk pembelian,
+(1) Penyusutan atas pengeluaran untuk pembelian,
 pendirian, penambahan, perbaikan, atau perubahan harta
 berwujud, kecuali tanah yang berstatus hak milik, hak
 guna bangunan, hak guna usaha, dan hak pakai, yang
@@ -1198,7 +1198,7 @@ Permanen
 Tidak Permanen
 10 tahun
 lOo/o
-(4) Pen5rusutan atas harta berwujud sebagaimana dimaksud
+(4) Penyusutan atas harta berwujud sebagaimana dimaksud
 pada ayat (U dan ayat (21 dimulai pada bulan
 dilakukannya pengeluaran, kecuali:
 a. untuk harta berwujud yang masih dalam proses
@@ -1228,7 +1228,7 @@ a. 2O (dua puluh) tahun; atau
 b. sesuai dengan masa manfaat yang sebenarnya
 berdasarkan pembukuan Wajib Pajak,
 dengan syarat dilakukan secara taat asas.
-(6) Wajib Pajak yang telah melakukan pen5rusutan atas
+(6) Wajib Pajak yang telah melakukan penyusutan atas
 bangunan perrnanen sebagaimana dimaksud pada ayat
 (s):
 a. yang dimiliki dan digunakan sebelum Tahun Pajak
@@ -1268,7 +1268,7 @@ berwujud, yang mempunyai masa manfaat lebih dari 1
 a. kelompok harta berwujud, masa manfaat, dan
 penghitungan penyusutan sebagaimana dimaksud
 pada ayat (3);
-b. saat dimulainya pen5rusutan sebagairnana dimaksud
+b. saat dimulainya penyusutan sebagairnana dimaksud
 pada ayat (4);
 c. penyusutan bangunan permanen sebagaimana
 dimaksud pada ayat (5);
@@ -1905,7 +1905,7 @@ antara utang dan modal;
 b. metode penetapan persentase tertentu dari biaya
 pinjaman dibandingkan dengan pendapatan usaha
 sebelum dikurangi biaya pinjaman, Pajak
-Penghasilan, pen5rusutan, dan amortisasi; atau
+Penghasilan, penyusutan, dan amortisasi; atau
 c. metode lainnya.
 (21 Ketentuan mengenai penentuan dan tata cara penerapan
 penggunaan metode untuk pembatasan jumlah biaya
@@ -2413,7 +2413,7 @@ untuk menghitung Pajak Penghasilan yang bersifat final.
 (21 Wajib Pajak orang pribadi yang memiliki peredaran bruto
 tertentu sebagaimana dimaksud dalam Pasal 57 ayat (1)
 huruf a, atas bagian peredaran bruto dari usaha sampai
-dengan Rp5OO.O00.OOO,O0 (lima ratus juta rupiah) dalam
+dengan Rp500.O00.OOO,O0 (lima ratus juta rupiah) dalam
 1 (satu) Tahun Pajak tidak dikenai Pajak Penghasilan.
 (3) Bagian peredaran bruto dari usaha tidak dikenai Pajak
 Penghasilan sebagaimana dimaksud pada ayat (21
@@ -2985,7 +2985,7 @@ a. kriteria keahlian tertentu serta pengenaan Pajak Penghasilan bagi
 warga negara asing;
 b. pengaturan lebih lanjut mengenai penghasilan yang dikecualikan dari
 objek pajak, biaya yang dapat dikurangkan dari penghasilan bruto,
-pen5rusutan dan/atau amortisasi, penggantian atau imbalan berupa
+penyusutan dan/atau amortisasi, penggantian atau imbalan berupa
 natura dan/atau kenikmatan, instrumen pencegahan penghindaran
 pajak, dan penerapan perjanjian internasional di bidang perpajakan;
 c. penyesuaian pengaturan bantuan atau sumbangan termasuk zakat,
@@ -2996,7 +2996,7 @@ usaha yang diterima atau diperoleh Wajib Pqiak yang memiliki
 peredaran bruto tertentu; dan
 e. penyesuaian pengaturan penurunan tarif Pajak Penghasilan bagi Wajib
 Pajak badan dalam negeri yang berbentuk Perseroan Terbuka.
-Dengan pen5rusunan Peraturan Pemerintah ini diharapkan dapat
+Dengan penyusunan Peraturan Pemerintah ini diharapkan dapat
 menciptakan sistem perpajakan yang mengedepankan prinsip keadilan dan
 kepastian hukum sehingga dapat meningkatkan kinerja penerimaan pajak
 dan basis perpajakan serta mewujudkan tujuan dari Undang-Undang
@@ -3373,7 +3373,7 @@ Ayat (5)
 Berdasarkan pembukuan Wajib Pajak, terdapat bangunan
 perrn€rnen yang memiliki masa manfaat melebihi 20 (dua puluh)
 tahun. Wajib Pajak diberikan pilihan da'lam menghitung biaya
-pen5rusutan fiskal bangunan permanen tersebut dilakukan dalam
+penyusutan fiskal bangunan permanen tersebut dilakukan dalam
 bagian-bagian yang sama besar dengan masa manfaat 20 (dua
 puluh) tahun atau sesuai dengan masa manfaat yang sebenarnya
 berdasarkan pembukuan Wajib Pajak.
@@ -3393,18 +3393,18 @@ dengan menyampaikan pemberitahuan kepada Direktur Jenderal
 Pajak paling lambat akhir Tahun Pajak 2022.
 Contoh:
 Pada Januari 2OL7, Wajib Pajak membeli sebuah gedung pabrik
-senilai Rpl.OOO.OOO.OOO,O0 (satu miliar rupiah). Pen5rusutan atas
+senilai Rpl.OOO.OOO.OOO,O0 (satu miliar rupiah). Penyusutan atas
 pengeluaran untuk perolehan gedung pabrik tersebut dimulai
 pada bulan Januari Tahun Pajak 2017. Masa manfaat gedung
 pabrik berdasarkan pembukuan Wajib Pajak adalah 3O (tiga
 puluh) tahun. Namun, Wajib Pajak melakukan penyusutan
-dengan masa manfaat 2O (dua puluh) tahun dan tarif pen5msutan
+dengan masa manfaat 2O (dua puluh) tahun dan tarif penyusutan
 sebesar 5% (lima persen) per tahun.
 Untuk melakukan penyusutan terhadap gedung pabrik tersebut
 yang memiliki masa manfaat lebih dari 20 (dua puluh) tahun,
 Wajib Pajak dapat memilih untuk menghitung biaya penyusutan
 sesuai dengan sisa masa manfaat yang sebenarnya berdasarkan
-pembukuan Wajib Pajak dengan tarif pen5rusutan yang dihitung
+pembukuan Wajib Pajak dengan tarif penyusutan yang dihitung
 berdasarkan nilai sisa buku fiskal, dengan menyampaikan
 pemberitahuan kepada Direktur Jenderal Pajak paling lambat
 akhir Tahun Pajak 2022.
@@ -3417,7 +3417,7 @@ dengan sisa masa manfaat pada awal Tahun Pajak 2022 (1
 Januari 2022) adalah 25 (dua puluh lima) tahun. Untuk
 menghitung penyusutan mulai Tahun Pajak 2022 ditentukan:
 a. tarif
-pen5rusutan
+penyusutan
 L
 zs t"t un x Looo/o
 4%o per tahun
@@ -4335,7 +4335,7 @@ REPUBLIK INDONESIA
 -3+-
 T\ran R dikenai Pajak Penghasilan final berdasarkan
 ketentuan Peraturan Pemerintah ini atas bagian peredaran
-usaha yang melebihi Rp5OO.OOO.O0O,OO (lima ratus juta
+usaha yang melebihi Rp500.OOO.O0O,OO (lima ratus juta
 rupiah) dalam 1 (satu) Tahun Pajak.
 
 ##### Pasal 61
@@ -4387,7 +4387,7 @@ a. Pajak Penghasilan yang bersifat final yang dipotong oleh Dinas
 Perhubungan DKI Jakarta:
 O,5o/o x Rp6O.OO0.OOO,0O = Rp3O0.OOO,OO; dan
 b. Pajak Penghasilan yang bersifat final yang disetor sendiri:
-O,5o/o x Rp2O.0O0.OOO,OO = Rp1OO.00O,OO.
+O,5o/o x Rp2O.0O0.OOO,OO = Rp100.00O,OO.
 
 ##### Pasal 63
 Cukup jelas.
@@ -4424,7 +4424,7 @@ REPUBLIK INDONESIA
 -36Contoh 1.A:
 PT WS Tbk. mempunyai modal dasar Rp9OO.OO0.0OO.O00,OO
 (sembilan ratus miliar rupiah), dengan modal ditempatkan dan
-disetor penuh sebesar Rp6OO.00O.OO0.O0O,00 (enam ratus miliar
+disetor penuh sebesar Rp600.00O.OO0.O0O,00 (enam ratus miliar
 rupiah) dengan nilai nominal per lembar saham Rp1.000,0O
 (seribu rupiah) sehingga total saham ditempatkan dan disetor
 penuh adalah 600.000.000 (enam ratus juta) lembar saham.
@@ -4808,9 +4808,9 @@ Contoh:
 T\ran Z memiliki usaha kedai kopi dan telah terdaftar sebagai
 Wajib Pajak sejak tanggal 2O Oktober 2018.
 Peredaran bruto yang diperoleh T\ran Z dan usahanya:
-a. Tahun 2018: Rp1OO.0OO.O00,0O (seratus juta rupiah);
+a. Tahun 2018: Rp100.0OO.O00,0O (seratus juta rupiah);
 b. Tahun 2OL9: Rp5O0.0OO.O0O,OO (lima ratus juta rlpiah);
-c. Tahun 2020: Rp8OO.0OO.00O,O0 (delapan ratus juta rupiah);
+c. Tahun 2020: Rp800.0OO.00O,O0 (delapan ratus juta rupiah);
 d. Tahun 2O2t: Rp1.OOO.000.OOO,O0 (satu miliar rupiah);
 e. Tahun 2022: Rpl.2OO.OOO.O0O,OO (satu miliar dua ratus juta
 rupiah);
@@ -4858,7 +4858,7 @@ Contoh 2:
 PT A memiliki usaha bengkel mobil dan terdaftar sebagai Wajib
 Pajak pada tanggal 24 Jarruari2Ol9.
 Peredaran bruto yang diperoleh PT A:
-a. Tahun 2Ol9: Rp1OO.0OO.0O0,O0 (seratus jutarupiah);
+a. Tahun 2Ol9: Rp100.0OO.0O0,O0 (seratus jutarupiah);
 b. Tahun 2a2O: Rp20O.0OO.O0O,OO (dua ratus juta rupiah);
 SK No 156838 A
 c. Tahun 2O2t . . .
