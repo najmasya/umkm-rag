@@ -1,0 +1,105 @@
+{
+  "collection": "umkm_chunks_multilingual-e5-small",
+  "mode": "hybrid",
+  "k": 5,
+  "summary": {
+    "precision_at_k": 0.2,
+    "recall_at_k": 1.0,
+    "mrr_at_k": 1.0,
+    "hit_at_k": 1.0
+  },
+  "results": [
+    {
+      "id": "ump-sumbar-2025",
+      "question": "Berapa UMP Sumatera Barat tahun 2025?",
+      "reference": "Menurut chunk di korpus, UMP Sumatera Barat berlaku mulai 1 Januari 2025 sebesar Rp2.811.449,00 per bulan.",
+      "relevant_chunk_ids": [
+        "DOC-383_C0001"
+      ],
+      "metrics": {
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "hit_at_k": 1
+      },
+      "query_embedding_ms": 32.00459999789018,
+      "qdrant_ms": 33.01640000427142,
+      "dense_ms": 65.0210000021616,
+      "keyword_ms": 83.13149999594316,
+      "fusion_ms": 0.11700000322889537,
+      "retrieval_ms": 3672.8283999982523,
+      "hits": [
+        {
+          "chunk_id": "DOC-383_C0001",
+          "doc_id": "DOC-383",
+          "document_title": "Keputusan Gubernur Sumatera Barat Penetapan Upah Minimum (Kepgub Sumbar 890 2025 Ump)",
+          "heading_path": "Keputusan Gubernur Sumatera Barat Penetapan Upah Minimum (Kepgub Sumbar 890 2025 Ump) > Pembukaan / Umum",
+          "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/sumatera_barat/kepgub_sumbar_890_2025_ump.pdf",
+          "domain": "ketenagakerjaan",
+          "issuing_institution": "Pemerintah Provinsi Sumatera Barat",
+          "document_type": "Keputusan Gubernur",
+          "status_hukum": "BERLAKU",
+          "effective_date": "2025-01-01",
+          "publication_year": 2025,
+          "score": 0.03278688524590164
+        },
+        {
+          "chunk_id": "DOC-349_C0001",
+          "doc_id": "DOC-349",
+          "document_title": "Keputusan Gubernur Sumatera Utara Penetapan Upah Minimum (Kepgub Sumut 188 2025 Ump)",
+          "heading_path": "Keputusan Gubernur Sumatera Utara Penetapan Upah Minimum (Kepgub Sumut 188 2025 Ump) > Pembukaan / Umum",
+          "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/sumatera_utara/kepgub_sumut_188_2025_ump.pdf",
+          "domain": "ketenagakerjaan",
+          "issuing_institution": "Pemerintah Provinsi Sumatera Utara",
+          "document_type": "Keputusan Gubernur",
+          "status_hukum": "BERLAKU",
+          "effective_date": "2025-01-01",
+          "publication_year": 2025,
+          "score": 0.03225806451612903
+        },
+        {
+          "chunk_id": "DOC-379_C0001",
+          "doc_id": "DOC-379",
+          "document_title": "Keputusan Gubernur Sulawesi Barat Penetapan Upah Minimum (Kepgub Sulbar 620 2025 Ump)",
+          "heading_path": "Keputusan Gubernur Sulawesi Barat Penetapan Upah Minimum (Kepgub Sulbar 620 2025 Ump) > Pembukaan / Umum",
+          "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/sulawesi_barat/kepgub_sulbar_620_2025_ump.pdf",
+          "domain": "ketenagakerjaan",
+          "issuing_institution": "Pemerintah Provinsi Sulawesi Barat",
+          "document_type": "Keputusan Gubernur",
+          "status_hukum": "BERLAKU",
+          "effective_date": "2025-01-01",
+          "publication_year": 2025,
+          "score": 0.03125763125763126
+        },
+        {
+          "chunk_id": "DOC-384_C0001",
+          "doc_id": "DOC-384",
+          "document_title": "Keputusan Gubernur Sumatera Barat Penetapan Upah Minimum (Kepgub Sumbar 891 2025 Umk)",
+          "heading_path": "Keputusan Gubernur Sumatera Barat Penetapan Upah Minimum (Kepgub Sumbar 891 2025 Umk) > Pembukaan / Umum",
+          "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/sumatera_barat/kepgub_sumbar_891_2025_umk.pdf",
+          "domain": "ketenagakerjaan",
+          "issuing_institution": "Pemerintah Provinsi Sumatera Barat",
+          "document_type": "Keputusan Gubernur",
+          "status_hukum": "BERLAKU",
+          "effective_date": "2025-01-01",
+          "publication_year": 2025,
+          "score": 0.03125
+        },
+        {
+          "chunk_id": "DOC-330_C0001",
+          "doc_id": "DOC-330",
+          "document_title": "Keputusan Gubernur Kalimantan Barat Penetapan Upah Minimum (Kepgub Kalbar 1289 2025 Ump)",
+          "heading_path": "Keputusan Gubernur Kalimantan Barat Penetapan Upah Minimum (Kepgub Kalbar 1289 2025 Ump) > Pembukaan / Umum",
+          "source_path": "corpus/dokumen ketenagakerjaan/pengupahan/kalimantan_barat/kepgub_kalbar_1289_2025_ump.pdf",
+          "domain": "ketenagakerjaan",
+          "issuing_institution": "Pemerintah Provinsi Kalimantan Barat",
+          "document_type": "Keputusan Gubernur",
+          "status_hukum": "BERLAKU",
+          "effective_date": "2025-01-01",
+          "publication_year": 2025,
+          "score": 0.030536130536130537
+        }
+      ]
+    }
+  ]
+}

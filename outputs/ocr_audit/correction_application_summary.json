@@ -1,0 +1,43 @@
+{
+  "mode": "apply",
+  "recommendations": 451,
+  "occurrence_rows": 1349,
+  "applied_chunk_rec_pairs": 639,
+  "changed_chunks": 193,
+  "doc_changes": {
+    "DOC-001": {
+      "old_char_count": 137978,
+      "new_char_count": 137759,
+      "delta": -219
+    },
+    "DOC-011": {
+      "old_char_count": 176762,
+      "new_char_count": 176667,
+      "delta": -95
+    },
+    "DOC-211": {
+      "old_char_count": 40431,
+      "new_char_count": 40410,
+      "delta": -21
+    }
+  },
+  "log_rows": 652,
+  "applied": 643,
+  "not_found": 1,
+  "covered_by_special": 8,
+  "applied_replacements": 686,
+  "not_found_details": [
+    {
+      "type": "token",
+      "rec_id": "REC-0213",
+      "doc_id": "DOC-211",
+      "chunk_id": "",
+      "anomaly": "ayal",
+      "replacement": "ayat",
+      "count": 0,
+      "status": "not_found",
+      "note": ""
+    }
+  ],
+  "errors": []
+}
