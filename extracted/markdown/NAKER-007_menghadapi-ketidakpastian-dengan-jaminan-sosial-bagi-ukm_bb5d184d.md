@@ -19,7 +19,7 @@ extracted_at: "2026-11-21 11:28:33"
 
 # NAKER-007 menghadapi-ketidakpastian-dengan-jaminan-sosial-bagi-ukm bb5d184d
 
-​Menghadapi Ketidakpastian dengan Jaminan Sosial bagi UKM - UKMINDONESIA.ID
+Menghadapi Ketidakpastian dengan Jaminan Sosial bagi UKM - UKMINDONESIA.ID
 Informasi, pengetahuan, dan kesempatan
 untuk UMKM yang ingin naik kelas!
 Registrasi UMKM
@@ -54,7 +54,7 @@ UKMJAGOWAN.id
 tumbu.co.id
 Wawasan Bisnis
 Tips Bisnis
-# ​Menghadapi Ketidakpastian dengan Jaminan Sosial bagi UKM
+# Menghadapi Ketidakpastian dengan Jaminan Sosial bagi UKM
 Nikita Puspita Ing Endit
 •
 Penulis

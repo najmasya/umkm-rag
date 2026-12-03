@@ -38,7 +38,7 @@ c.
 d.
 bahwa negara perlu mewujudkan perekonomian nasional
 yang tangguh melalui optimalisasi pengembangan dan
-penguatan sektor keuangan sebagai ikhtiar dalam me4iaga
+penguatan sektor keuangan sebagai ikhtiar dalam menjaga
 keseimbangan kemajuan dan kesatuan ekonomi nasional
 untuk mewujudkan masyarakat Indonesia yang adil,
 makmur, dan sejahtera sebagaimana amanat Pancasila dan
@@ -1024,7 +1024,7 @@ SK No294823A
 <!-- Page 23 -->
 PRESIDEN
 REFUBLIK INOONESI,A
--23a. Bank selain Bank Sistemik sebagai Bank Da1am
+-23a. Bank selain Bank Sistemik sebagai Bank Dalam
 Resolusi; dan
 b. Perusahaan Asuransi dan Perusahaan Asuransi
 Syariah Dalam Resolusi,
@@ -2955,7 +2955,7 @@ SK No296522A
 
 <!-- Page 67 -->
 PRESIDEN
-REPUBL|K INDONESI,A
+REPUBLIK INDONESI,A
 -67 -
 14. Rahasia Bank adalah informasi yang berhubungan
 dengan keterangan mengenai nasabah penyimpan
@@ -2964,7 +2964,7 @@ nasabah investor dan investasi dari nasabah investor.
 15. Pihak Terafiliasi adalah:
 a. komisaris atau yang setara, Dewan Pengawas
 Syariah, direksi atau yang setara atau kuasanya,
-pejabat, atau kar5rawan Bank Syariah atau Bank
+pejabat, atau karyawan Bank Syariah atau Bank
 Umum Konvensional yang memiliki UUS;
 b. pihak yang memberikan jasa kepada Bank
 Syariah atau UUS, di antaranya akuntan publik,
@@ -3139,7 +3139,7 @@ REPUBLIK INDOilESIA
 -7tPasal 17B
 (1) Dalam rangka penguatan struktur, daya saing,
 dan ketahanan Perbankan nasional, Otoritas
-Jasa Keuangan men5rusun peta jalan konsolidasi
+Jasa Keuangan menyusun peta jalan konsolidasi
 Bank Umum Syariah.
 12) Ketentuan lebih lanjut mengenai peta jalan
 sebagaimana dimaksud pada ayat (1) diatur
@@ -3428,7 +3428,7 @@ Transfer Margin dalam Transaksi di Pasar Keuangan
 70. Di antara Pasal 39 dan Pasal 4O disisipkan I (satu) pasal,
 yakni Pasal 39A sehingga berbunyi sebagai berikut:
 Pasal 39A
-(1) Da1am memastikan penyelesaian transaksi di pasar
+(1) Dalam memastikan penyelesaian transaksi di pasar
 keuangan, pelaku transaksi di pasar keuangan
 melakukan:
 a. penyerahan margin awal sebagai jaminan;
@@ -6120,7 +6120,7 @@ a. penguatan status l,embaga Penjamin Simpanan sebagai badan hukum
 dan lembaga negara yang independen; penyempurnaan pengaturan
 mengenai susunan, persyaratan, proses seleksi, pemberhentian dan
 penggantian anggota Dewan Komisioner; serta penguatan mekanisme
-pen5rusuncrn anggErran lembaga Penjamin Simpanan;
+penyusuncrn anggErran lembaga Penjamin Simpanan;
 b. penambahan tugas Otoritas Jasa Keuangan untuk melakukan
 pengawasan dan pengaturan terhadap bursa mineral dan komoditas
 strategis, termasuk kegiatan pengelolaan dana publik lainnya;
@@ -6142,7 +6142,7 @@ f. perluasan cakupan kegiatan usaha Bank Umum dan Bank Umum
 Syariah dan penyesuaian pengaturan penanganan piutang macet
 kepada Usaha Mikro, Kecil dan Menengah untuk memperluas akses
 pembiayaan; serta penguatan pengaturan konsolidasi perbankan
-melalui pen5rusunan peta jalan konsolidasi Bank Umum dan Bank
+melalui penyusunan peta jalan konsolidasi Bank Umum dan Bank
 Umum Syariah;
 g. penguatan pasar modal Indonesia melalui demutualisasi Bursa Efek
 Indonesia untuk memperkuat tata kelola, meningkatkan kepercayaan
@@ -6545,7 +6545,7 @@ Cukup jelas.
 Angka 9
 Angl<a l7a
 Pasal22A
-Cukup je1as.
+Cukup jelas.
 Angka 17b
 Cukup jelas.
 Angka 1O
@@ -6676,7 +6676,7 @@ Cukup jelas.
 Ayat (7)
 Cukup jelas.
 Ayat (8)
-Cukup je1as.
+Cukup jelas.
 Angka2l
 
 ##### Pasal 67
@@ -8577,7 +8577,7 @@ Cukup jelas.
 Pasal 1O1B
 Cukup jelas.
 Pasal lOlC
-Cukup je1as.
+Cukup jelas.
 Angka 89
 
 ##### Pasal 103
@@ -9171,7 +9171,7 @@ Cukup jelas.
 Ayat (4)
 Cukup jelas.
 Ayat (5)
-Cukup je1as.
+Cukup jelas.
 Ayat (6)
 Cukup jelas.
 Ayat (7)

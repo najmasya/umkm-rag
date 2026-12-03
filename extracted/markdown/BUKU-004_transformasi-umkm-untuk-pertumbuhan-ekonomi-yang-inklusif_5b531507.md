@@ -102,7 +102,7 @@ dan digitalisasi proses bisnis
 sehingga mendorong perbaikan
 daya saing UMKM. Peningkatan
 kapasitas itu dilaksanakan
-secara terintegrasi yang mencakup
+secara terintegrasi yang mencakup
 penguatan manajemen usaha,
 kualitas produk, akses pasar,
 kapasitas keuangan, dan kapasitas

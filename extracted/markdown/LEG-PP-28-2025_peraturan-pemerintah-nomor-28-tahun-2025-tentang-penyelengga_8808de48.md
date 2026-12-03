@@ -2342,7 +2342,7 @@ persetujuan teknis kepada instansi yang berwenang.
 sebagaimana dimaksud pada ayat (3), Pelaku Usaha
 menyampaikan permohonan PL melalui Sistem OSS.
 (6) Permohonan persetujuan teknis sebagaimana dimaksud
-pada ayat (41diajukan dalam bentuk pen5rusunan:
+pada ayat (41diajukan dalam bentuk penyusunan:
 a. standar teknis yang ditetapkan oleh Pemerintah Pusat;
 atau
 b. kajian teknis.
@@ -2513,7 +2513,7 @@ c. penyusunan .
 <!-- Page 55 -->
 PRESIDEN
 REPUBLIK INDONESIA
--55c. pen5rusunan dokumen Andal dan dokumen RKL-RPL
+-55c. penyusunan dokumen Andal dan dokumen RKL-RPL
 oleh Pelaku Usaha; dan
 d. penilaian dokumen Andal dan dokumen RKL-RPL.
 (2) Dalam hal Pelaku Usaha wajib Amdal yang telah memiliki
@@ -2525,7 +2525,7 @@ pemeriksaan formulir kerangka acuan sebagaimana
 dimaksud pada ayat (1) huruf b dilakukan sesuai dengan
 ketentuan peraturan perundang-undangan di bidang
 perlindungan dan pengelolaan lingkungan hidup.
-(4) Pen5rusunan dokumen Andal dan dokumen RKL-RPL oleh
+(4) Penyusunan dokumen Andal dan dokumen RKL-RPL oleh
 Pelaku Usaha sebagaimana dimaksud pada ayat (1) huruf
 c dan penilaian dokumen Andal dan dokumen RKL-RPL
 sebagaimana dimaksud pada ayat (1) huruf d dilakukan
@@ -2582,7 +2582,7 @@ lembaga penyedia jasa penyusunan Amdal;
 e. keabsahan tanda bukti sertifikasi kompetensi
 penyusun Amdal; dan
 f. kesesuaian sistematika Andal dan dokumen RKL-RPL
-dengan pedoman pen5rusunan dokumen Andal dan
+dengan pedoman penyusunan dokumen Andal dan
 dokumen RKL-RPL.
 (2) Penilaian kebenaran dokumen sebagaimana dimaksud
 pada ayat (1) dilakukan dalam jangka waktu paling lama
@@ -3084,7 +3084,7 @@ Persetujuan Lingkungan Kawasan
 ##### Pasal 102
 (1) Pelaku Usaha yang berada dalam kawasan industri, KEK,
 atau KPBPB yang telah dilengkapi dengan Amdal kawasan
-dan PL kawasan, wajib men5rusun RKL-RPL rinci
+dan PL kawasan, wajib menyusun RKL-RPL rinci
 berdasarkan dokumen lingkungan hidup kawasan.
 (2) RKL-RPL rinci yang telah disusun sebagaimana dimaksud
 pada ayat (1) disampaikan kepada pengelola kawasan
@@ -3761,7 +3761,7 @@ NORMA, STANDAR, PROSEDUR, DAN KRITERIA
 Umum
 
 ##### Pasal 137
-(1) Pemerintah Pusat men5rusun dan menetapkan norma,
+(1) Pemerintah Pusat menyusun dan menetapkan norma,
 standar, prosedur, dan kriteria pada setiap sektor
 sebagaimana dimaksud dalam Pasal5 ayat (1) dan ayat(21.
 (21 Norma, standar, prosedur, dan kriteria sebagaimana
@@ -3781,7 +3781,7 @@ SK No 251812 A
 PRESIDEN
 REPUBLIK INDONESIA
 -83-
-(41 Kepala daerah dalam men5rusun peraturan pelaksanaan
+(41 Kepala daerah dalam menyusun peraturan pelaksanaan
 internal sebagaimana dimaksud pada ayat (3) mengacu
 pada norma, standar, prosedur, dan kriteria sebagaimana
 dimaksud pada ayat (1) serta tidak memperluas ketentuan
@@ -4246,7 +4246,7 @@ PB.
 PB sebagaimana dimaksud pada ayat (1), perusahaan
 kawasan industri harus telah menguasai dan selesai
 menyiapkan lahan kawasan industri sampai dapat
-digunakan, men5rusun perubahan Andal, perencanaan,
+digunakan, menyusun perubahan Andal, perencanaan,
 dan pembangunan infrastruktur kawasan industri, serta
 kesiapan lain dalam rangka perluasan kawasan.
 (3) Perluasan kawasan industri sebagaimana dimaksud pada
@@ -6147,7 +6147,7 @@ dimaksud dalam Pasal 24O ayat (2), Pemerintah Pusat,
 Pemerintah Daerah, Administrator KEK, dan/atau Badan
 Pengusahaan KPBPB sesuai dengan kewenangan masingmasing mempunyai tugas:
 a. melakukan reviu; dan
-b. men5rusun laporan hasil reviu.
+b. menyusun laporan hasil reviu.
 (21 Hasil reviu sebagaimana dimaksud pada ayat (1),
 dilakukan penginputan oleh Pemerintah Pusat,
 Pemerintah Daerah, Administrator KEK, dan/atau Badan
@@ -6339,7 +6339,7 @@ REPUBLIK INDONESIA
 Pelaksanaan Inspeksi Lapangan Rutin
 
 ##### Pasal 246
-(1) Kementerian/lembaga men5rusun dan menetapkan norma,
+(1) Kementerian/lembaga menyusun dan menetapkan norma,
 standar, prosedur, dan kriteria sebagai pedoman
 pelaksanaan inspeksi lapangan rutin yang memuat bobot
 kualitatif dan penilaian kepatuhan Pelaku Usaha.
@@ -6673,7 +6673,7 @@ b. tidak langsung yang disampaikan secara:
 Daerah; atau
 2. elektronik melalui Sistem OSS atau saluran
 pengaduan yang disediakan.
-(41 Lembaga OSS men5rusun prosedur pengelolaan
+(41 Lembaga OSS menyusun prosedur pengelolaan
 pengaduan masyarakat secara elektronik melalui Sistem
 OSS sebagaimana dimaksud pada ayat (3) huruf b
 angka 2.
@@ -8167,7 +8167,7 @@ pemerintahan di bidang perekonomian menetapkan
 rencana aksi PBBR.
 (3) Rencana aksi sebagaimana dimaksud pada ayat (2) paling
 sedikit memuat:
-a. pen5rusunan kebijakan PBBR;
+a. penyusunan kebijakan PBBR;
 b. implementasi penyelenggaraan PBBR;
 c. penerapan reformasi PBBR ke dalam Sistem OSS;
 d. peningkatan pemahaman dan kapasitas mengenai
@@ -8756,7 +8756,7 @@ SK No 2531264
 <!-- Page 194 -->
 PRESIDEN
 REPUBLIK INDONESIA
--r941. Rp1OO.O0O.OOO,OO (seratus juta rupiah) untuk
+-r941. Rp100.O0O.OOO,OO (seratus juta rupiah) untuk
 kapal penangkap ikan berukuran lebih dari 10
 (sepuluh) gross tonnage sampai dengan 30 (tiga
 puluh) gross tonnage;
@@ -10751,7 +10751,7 @@ peraturan menteri yang menyelenggarakan urusan
 pemerintahan di bidang perdagangan.
 
 #### Paragraf 8
-Sektor Pekerjaan Umum dan Perumahan Ra1ryat
+Sektor Pekerjaan Umum dan Perumahan Rakyat
 
 ##### Pasal 435
 (1) Setiap Pelaku Usaha di subsektor jasa konstruksi dikenai

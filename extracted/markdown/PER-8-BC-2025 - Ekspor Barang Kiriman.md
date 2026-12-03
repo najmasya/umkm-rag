@@ -1411,7 +1411,7 @@ Persetujuan
 sebagaimana
 dimaksud
 pada
-ayat (2),
+ayat (2),
 diberikan setelah dilakukan penelitian dokumen dan/atau
 pemeriksaan fisik barang.
 (4)
@@ -1722,7 +1722,7 @@ rekonsiliasi
 sebagaimana dimaksud pada ayat (6).
 
 ## BAB IX
-PERUBAHAN ATAS KESALAHAN DATA DAN PEMBATALAN
+PERUBAHAN ATAS KESALAHAN DATA DAN PEMBATALAN
 
 ### Bagian Kesatu
 Perubahan atas Kesalahan Data CN

@@ -244,11 +244,11 @@ Gambar 2. HALAMAN MUKA CTAS PORTAL WAJIB PAJAK
 8
 9
 Gambar 3. BAGIAN PENGHAPUSAN PENDAFTARAN
-• Jenis Pembatalan [8] yang terdiri atas dua pilihan yaitu:
+• Jenis Pembatalan [8] yang terdiri atas dua pilihan yaitu:
 • Penghapusan NPWP;
 • Pencabutan Pengukuhan PKP/SKT PBB;
 pilih Pencabutan Pengukuhan PKP/SKT PBB.
-• Jenis Pajak untuk Pembatalan [9] yang terdiri atas dua pilihan:
+• Jenis Pajak untuk Pembatalan [9] yang terdiri atas dua pilihan:
 • Taxable Person for VAT Purposes Revocation (Pencabutan
 Pengukuhan PKP)
 • Land & Building Tax Deregistration (Pencabutan Pajak Bumi dan

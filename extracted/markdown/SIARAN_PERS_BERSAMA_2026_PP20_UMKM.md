@@ -43,12 +43,12 @@ penyempurnaan agar dukungan pemerintah semakin adil dan tepat sasaran," ujar Bim
 Wijayanto.
 Untuk memberikan pemahaman yang komprehensif bagi publik dan pelaku usaha, DJP
 menjabarkan lima poin krusial dalam kebijakan baru ini:
-●​ Fasilitas Tarif 0,5% dan Batas Omset Tetap Berlaku Fasilitas PPh Final UMKM
+● Fasilitas Tarif 0,5% dan Batas Omset Tetap Berlaku Fasilitas PPh Final UMKM
 sebesar 0,5% tidak dihapus. Batas omset yang dapat memanfaatkan fasilitas ini
 tetap sebesar Rp4,8 miliar setahun. Selain itu, ketentuan omset sampai dengan
 Rp500 juta per tahun bagi Wajib Pajak Orang Pribadi tetap bebas pajak
 penghasilan.
-●​ Kemudahan Administrasi Tanpa Batas Waktu untuk WP Tertentu Bagi Wajib Pajak
+● Kemudahan Administrasi Tanpa Batas Waktu untuk WP Tertentu Bagi Wajib Pajak
 Orang Pribadi dan PT Perorangan yang memenuhi ketentuan, fasilitas tarif final
 0,5% dapat dimanfaatkan tanpa batas waktu. Sementara itu, bagi Koperasi, fasilitas
 1
@@ -56,18 +56,18 @@ Orang Pribadi dan PT Perorangan yang memenuhi ketentuan, fasilitas tarif final
 <!-- Page 2 -->
 ini dapat digunakan selama 4 tahun sejak terdaftar. Hal ini bertujuan agar pelaku
 usaha fokus mengembangkan bisnis tanpa beban administrasi.
-●​ Target Tepat Sasaran dan Mencegah Penyalahgunaan Kebijakan ini memastikan
+● Target Tepat Sasaran dan Mencegah Penyalahgunaan Kebijakan ini memastikan
 insentif pajak benar-benar diterima oleh usaha yang sedang bertumbuh untuk naik
 kelas. Pemerintah juga mengantisipasi celah penyalahgunaan fasilitas, seperti
 tindakan memecah usaha atau membentuk beberapa entitas baru demi
 menghindari tarif pajak normal.
-●​ Mekanisme Umum Pajak Dihitung dari Laba, Bukan Omset Bagi badan usaha
+● Mekanisme Umum Pajak Dihitung dari Laba, Bukan Omset Bagi badan usaha
 (seperti PT dan CV) yang kini beralih dari tarif final ke mekanisme perpajakan
 umum, perlu dipahami bahwa pajak tidak dihitung dari total omset kotor. Pajak
 dihitung berdasarkan laba bersih (penghasilan neto) setelah dikurangi biaya-biaya
 operasional yang diperkenankan. Beralih ke mekanisme umum tidak otomatis
 membuat beban pajak menjadi lebih besar.
-●​ Keseimbangan Sistem dan Masa Transisi PP Nomor 20 Tahun 2026 menjaga
+● Keseimbangan Sistem dan Masa Transisi PP Nomor 20 Tahun 2026 menjaga
 keseimbangan antara dukungan UMKM dan terciptanya sistem perpajakan yang
 sehat serta adil. Implementasi kebijakan ini akan dikawal ketat oleh DJP melalui
 masa transisi, edukasi, serta pendampingan intensif agar pelaku UMKM dapat

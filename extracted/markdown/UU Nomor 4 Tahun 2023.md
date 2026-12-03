@@ -454,7 +454,7 @@ penrndang-undangan di sektor keuangan.
 4L. Pengawasan Perilaku Pasar (Market Conductl adalah
 pengawasan terhadap perilaku PUSK dalam mendesain,
 menyediakan dan menyampaikan informasi, menawarkan,
-men5rusun perjanjian, memberikan pelayanan atas
+menyusun perjanjian, memberikan pelayanan atas
 penggunaan produk dan/atau layanan, serta penanganan
 pengaduan dan penyelesaian sengketa dalam upaya
 mewujudkan Pelindungan Konsumen.
@@ -523,7 +523,7 @@ e. akuntabilitas;
 
 <!-- Page 12 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -t2e. akuntabilitas;
 f.
 keadilan;
@@ -797,7 +797,7 @@ SK No 164007 A
 
 <!-- Page 18 -->
 FTIESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 - 18d. Ketua Dewan Komisioner Lembaga Penjamin
 Simpanan sebagai anggota dengan hak suara.
 (4) Setiap anggota Komite Stabilitas Sistem Keuangan
@@ -1070,7 +1070,7 @@ SK No 164001 A
 <!-- Page 24 -->
 2
 FRESTDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -2411. Cadangan T\rjuan adalah dana yang berasal dari
 sebagian surplus Lembaga Penjamin Simpanan yang
 digunakan di antaranya untuk penggantian atau
@@ -1113,7 +1113,7 @@ SK No 164051A
 <!-- Page 25 -->
 3
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 25Di antara Pasal 3 dan Pasal 4 disisipkan 1 (satu) pasal,
 yakni Pasal 3A sehingga berbunyi sebagai berikut:
 Pasal 3A
@@ -1706,7 +1706,7 @@ SK No 164038 A
 
 <!-- Page 38 -->
 PRESTDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -3825. Ketentuan Pasal 33 diubah sehingga berbunyi sebagai
 berikut:
 
@@ -1804,7 +1804,7 @@ SK No 164036 A
 
 <!-- Page 40 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -40-
 (21 Biaya penanga.nan Bank Dalam Resolusi yang
 dikeluarkan oleh Lembaga Penjamin Simpanan
@@ -1991,7 +1991,7 @@ SK No 164032A
 
 <!-- Page 44 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -44-
 (21 Permohonan kasasi sebagaimana dimaksud pada
 ayat (1) diajukan paling lama 14 (empat belas) hari
@@ -2793,11 +2793,11 @@ sebelumnya; dan
 b. renc€rna kebijakan dan penetapan sasaran
 Lembaga Penjamin Simpanan untuk tahun yang
 akan datang.
-Lembaga Penjamin Simpanan men5rusun dan
+Lembaga Penjamin Simpanan menyusun dan
 menyampaikan laporan keuangan tahunan kepada
 Presiden dan DPR.
 Lembaga Penjamin Simpanan:
-a. menyelesaikan pen5rusunan laporan keuangan
+a. menyelesaikan penyusunan laporan keuangan
 tahunan sebagaimana dimaksud pada ayat (8)
 paling lambat 30 (tiga puluh) hari setelah
 berakhirnya tahun anggaran; dan
@@ -3060,7 +3060,7 @@ SK No 164066 A
 
 <!-- Page 67 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -67 -
 62. Ketentuan Pasal 91 diubah sehingga berbunyi sebagai
 berikut:
@@ -3248,7 +3248,7 @@ SK No 164062A
 
 <!-- Page 71 -->
 PRESIDEN
-REPUBL|K TNDONESIA
+REPUBLIK TNDONESIA
 7tb. pengelolaan investasi;
 c. emiten dan perusahaan publik yang berkaitan
 dengan efek yang diterbitkannya; dan
@@ -3348,7 +3348,7 @@ Jasa Keuangan terhadap kode etik.
 22. Dewan Audit adalah organ pendukung Dewan
 Komisioner yang bertugas melakukan evaluasi atas
 pelaksanaan tugas Otoritas Jasa Keuangan serta
-men5rusun standar audit dan manajemen risiko
+menyusun standar audit dan manajemen risiko
 Otoritas Jasa Keuangan.
 23. Panitia Seleksi adalah panitia yang dibentuk oleh
 Presiden yang bertugas untuk memilih dan
@@ -3387,7 +3387,7 @@ SK No 164059 A
 <!-- Page 74 -->
 4
 PRESTDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 c
 -74memberikan pelindungan terhadap Konsumen dan
 masyarakat.
@@ -3572,7 +3572,7 @@ h. tidak.
 <!-- Page 78 -->
 9
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 78h. tidak pernah ddatuhi pidana penjara berdasarkan
 putusan pengadilan yang telah memperoleh kekuatan
 hukum tetap karena melakukan tindak pidana yang
@@ -3693,7 +3693,7 @@ diatur dalam Peraturan Dewan Komisioner.
 berikut:
 
 ##### Pasal 34
-(1) Dewan Komisioner men5rusun rencana kerja dan
+(1) Dewan Komisioner menyusun rencana kerja dan
 anggaran Otoritas Jasa Keuangan.
 (21 Anggaran Otoritas Jasa Keuangan merupakan bagian
 dari Bagian Anggaran Bendahara Umum Negara pada
@@ -3836,7 +3836,7 @@ sebelumnya; dan
 b. rencana kebijakan dan penetapan sasaran
 Otoritas Jasa Keuangan untuk tahun yang akan
 datang.
-(8) Otoritas Jasa Keuangan men5rusun dan
+(8) Otoritas Jasa Keuangan menyusun dan
 menyampaikan laporan keuangan tahunan kepada
 Presiden dan DPR.
 (9) Otoritas Jasa Keuangan:
@@ -3900,7 +3900,7 @@ b. melakukan pemantauan untuk meningkatkan
 akuntabilitas, independensi, transparansi, dan
 kredibilitas kelembagaan Otoritas Jasa
 Keuangan; dan
-c. men5rusun laporan kinerja.
+c. menyusun laporan kinerja.
 (4) Untuk melaksanakan tugas sebagaimana dimaksud
 pada ayat (3), Badan Supervisi Otoritas Jasa
 Keuangan berwenang:
@@ -4352,7 +4352,7 @@ tahun dan paling lama 12 (dua belas) tahun dan pidana
 denda paling sedikit Rp10.0O0.OOO.OOO,OO (sepuluh miliar
 rupiah) dan paling banyak Rp3OO.000.O00.OOO,OO (tiga
 ratus miliar rupiah) untuk perseorangan atau pidana
-denda paling sedikit Rp5OO.OOO.0O0.OOO,0O (lima ratus
+denda paling sedikit Rp500.OOO.0O0.OOO,0O (lima ratus
 miliar rupiah) dan paling banyak Rp1.OO0.OOO.OOO.OO0,OO
 (satu triliun rupiah) untuk korporasi atau badan usaha
 baik yang berbentuk badan hukum maupun yang tidak
@@ -4377,7 +4377,7 @@ tahun dan paling lama 12 (dua belas) tahun dan pidana
 denda paling sedikit Rp1O.OOO.0OO.OOO,OO (sepuluh miliar
 rupiah) dan paling banyak Rp3OO.OOO.OOO.OOO,OO (tiga
 ratus miliar rupiah) untuk perseorangan atau pidana
-denda paling sedikit Rp5OO.OOO.OO0.0OO,OO (tima ratus
+denda paling sedikit Rp500.OOO.OO0.0OO,OO (tima ratus
 miliar rupiah) dan paling banyak Rp1.00O.OOO.OOO.OOO,OO
 (satu triliun rupiah) untuk korporasi atau badan usaha
 baik yang berbentuk badan hukum maupun yang tidak
@@ -4537,7 +4537,7 @@ SK No 164100 A
 <!-- Page 98 -->
 (8)
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -98Cara pengendalian moneter sebagaimana dimaksud
 pada ayat (71 dapat juga dilaksanakan berdasarkan
 Prinsip Syariah.
@@ -4921,7 +4921,7 @@ b.
 rencana kebijakan dan penetapan sasaran
 Bank Indonesia untuk tahun yang akan
 datang.
-(8) Bank Indonesia men5rusun dan menyampaikan
+(8) Bank Indonesia menyusun dan menyampaikan
 laporan keuangan tahunan kepada Presiden dan
 DPR.
 (9) Bank lndonesia:
@@ -4931,7 +4931,7 @@ SK No 164091 A
 <!-- Page 107 -->
 PRESIDEN
 REPTTBUK INDONESIA
--LO7a. menyelesaikan pen5rusunan laporan keuangan
+-LO7a. menyelesaikan penyusunan laporan keuangan
 tahunan sebagaimana dimaksud pada ayat (8)
 paling lambat 30 (tiga puluh) hari setelah
 berakhirnya tahun anggaran; dan
@@ -4977,7 +4977,7 @@ SK No 164090 A
 
 <!-- Page 108 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -108c. menJrusun laporan kinerja.
 (41 Untuk melaksanakan tugas sebagaimana dimaksud
 pada ayat (3), Badan Supervisi Bank Indonesia
@@ -5200,7 +5200,7 @@ SK No 164085 A
 
 <!-- Page 113 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 - 113 -
 35. Di antara Pasal 64 dan Pasal 65 disisipkan 1 (satu) pasal,
 yakni Pasal 64A sehingga berbunyi sebagai berikut:
@@ -5555,7 +5555,7 @@ SK No 164146 A
 
 <!-- Page 121 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -t2t16. Nasabah adalah pihak yang menggunakan jasa Bank.
 17. Nasabah Penyimpan adalah Nasabah yang
 menempatkan dananya di Bank dalam bentuk
@@ -5644,7 +5644,7 @@ SK No 164144 A
 <!-- Page 123 -->
 2
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 t23 -
 Ketentuan Pasal 6 diubah sehingga berbunyi sebagai
 berikut:
@@ -5748,7 +5748,7 @@ SK No 164142 A
 (1)
 (2t
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -L25Pelaksanaan pembukaan akses data dan informasi
 Nasabah sebagaimana dimaksud pada ayat (21
 dilakukan sesuai dengan ketentuan peraturan
@@ -6034,13 +6034,13 @@ Pasal 2OA
 (U Bank wajib menerapkan prinsip kehati-hatian
 termasuk manajemen risiko dalam melakukan
 kegiatan usaha.
-(21 Bank wajib men5rusun prosedur internal mengenai
+(21 Bank wajib menyusun prosedur internal mengenai
 pelaksanaan prinsip kehati-hatian sebagaimana
 dimaksud pada ayat (1).
 Pasal 20B
 (1) Bank wajib menerapkan prinsip tata kelola yang baik
 dalam melakukan kegiatan usaha.
-(21 Bank wajib men5rusun prosedur internal mengenai
+(21 Bank wajib menyusun prosedur internal mengenai
 pelaksanaan prinsip tata kelola yang baik
 sebagaimana dimaksud pada ayat (1).
 (3) Ketentuan lebih lanjut mengenai prinsip tata kelola
@@ -6234,7 +6234,7 @@ SK No 164131A
 
 <!-- Page 136 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 - 13632. Ketentuan Pasal 36 diubah sehingga berbunyi sebagai
 berikut:
 
@@ -6618,7 +6618,7 @@ SK No 164123 A
 
 <!-- Page 144 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 L44 -
 Pasal 40C
 Setiap Orang yang mendapatkan informasi mengenai
@@ -6892,7 +6892,7 @@ SK No 164117 A
 
 <!-- Page 150 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 - 150 -
 l2l Anggota dewan komisaris atau yang setara, anggota
 direksi atau yang setara, pegawai Bank atau Pihak
@@ -6993,7 +6993,7 @@ dipidana dengan pidana penjara paling singkat
 3 (tiga) tahun dan paling lama 8 (delapan) tahun dan
 pidana denda paling sedikit Rp5.0OO.OOO.OOO,0O
 (lima miliar mpiah) dan paling banyak
-Rp1OO.000.000.000,O0 (seratus miliar rupiah).
+Rp100.000.000.000,O0 (seratus miliar rupiah).
 t3) Setiap Orang yang dengan sengaja:
 a. membuat atau menyebabkan adanya pencatatan
 palsu dalam pembukuan atau dalam laporan,
@@ -7155,7 +7155,7 @@ SK No 164172A
 
 <!-- Page 156 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -156a. dilakukan atau diperintahkan oleh anggota
 direksi atau yang dipersamakan, anggota dewan
 komisaris atau yang dipersamakan, PSP atau
@@ -7192,7 +7192,7 @@ sedikit sebesar Rp5O.O0O.OOO.0OO,O0 (lima puluh
 miliar
 rupiah) dan
 Paling banYak
-Rp6OO.OOO.0O0.O00,OO (enam ratus miliar
+Rp600.OOO.0O0.O00,OO (enam ratus miliar
 rupiah).
 (2) Selain. . .
 SK No 16417l A
@@ -7524,7 +7524,7 @@ SK No 164164 A
 <!-- Page 164 -->
 2
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 t64 -
 36. Lembaga Penjamin Simpanan adalah Lembaga
 Penjamin Simpanan sebagaimana dimaksud dalam
@@ -7861,7 +7861,7 @@ SK No 164157 A
 
 <!-- Page 171 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -t7to. melakukan kegiatan lain di bidang Perbankan
 Syariah dan/atau di bidang sosial dengan
 persetujuan Otoritas Jasa Keuangan sepanjang
@@ -8238,7 +8238,7 @@ berikut:
 (1) Bank Syariah dan UUS wajib menerapkan prinsip
 tata kelola yang baik dalam melakukan kegiatan
 usaha.
-(2) Bank Syariah dan UUS wajib men5rusun prosedur
+(2) Bank Syariah dan UUS wajib menyusun prosedur
 internal mengenai pelaksanaan prinsip tata kelola
 yang baik sebagaimana dimaksud pada ayat (1).
 (3) Ketentuan lebih lanjut mengenai prinsip tata kelola
@@ -8495,7 +8495,7 @@ SK No 164207 A
 
 <!-- Page 185 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 a.
 -185untuk perkara perdata antara Bank Syariah atau
 UUS dan Nasabah, direksi atau yang setara Bank
@@ -9199,7 +9199,7 @@ perbuatan sebagaimana dimaksud dalam huruf a,
 dipidana dengan pidana penjara paling singkat 3 (tiea)
 tahun dan paling lama 8 (delapan) tahun dan pidana
 denda paling sedikit Rp5.OO0.0OO.OOO,O0 (lima miliar
-rupiah) dan paling banyak Rp1OO.0OO.O0O.O0O,OO
+rupiah) dan paling banyak Rp100.0OO.O0O.O0O,OO
 (seratus miliar rupiah).
 51. Ketentuan Pasal 64 diubah sehingga berbunyi
 sebagai berikut:
@@ -9213,7 +9213,7 @@ lainnya sebagaimana dimaksud dalam Pasal 54B ayat (4)
 dipidana dengan pidana penjara paling singkat 3 (tiga)
 tahun dan paling lama 8 (delapan) tahun dan pidana
 denda paling sedikit Rp5.OOO.00O.OO0,O0 (lima miliar
-rrpiah) dan paling banyak Rp1OO.00O.O0O.O0O,0O (seratus
+rrpiah) dan paling banyak Rp100.00O.O0O.O0O,0O (seratus
 miliar rupiah).
 52. Ketentuan Pasal 65 diubah sehingga berbunyi sebagai
 berikut:
@@ -9385,7 +9385,7 @@ berbentuk badan hukum, atau badan lain selain
 yang dimaksud dalam huruf a dan huruf b
 paling sedikit sebesar RpSO.000.000.000,OO
 (lima puluh miliar rupiah) dan paling banyak
-Rp6OO.O0O.O0O.00O,O0 (enam ratus miliar
+Rp600.O0O.O0O.00O,O0 (enam ratus miliar
 rupiah).
 (21 Selain pidana denda sebagaimana dimaksud pada
 ayat (1), terhadap korporasi atau badan usaha baik
@@ -9737,7 +9737,7 @@ SK No 163852 A
 <!-- Page 212 -->
 1
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -2t2Ketenhran Pasal 1 diubah sehingga berbunyi sebagai
 berikut:
 
@@ -9765,7 +9765,7 @@ dengan:
 1. orang tua dan anak;
 2. kakek dan nenek serta cucu; atau
 3. saudara dari orangyang bersangkutan.
-c. hubungan antara pihak dengan kar5rawan,
+c. hubungan antara pihak dengan karyawan,
 direktur, atau komisaris dari pihak tersebut;
 d. hubungan antara 2 (dua) atau lebih perusahaan
 dimana terdapat satu atau lebih anggota direksi,
@@ -10439,7 +10439,7 @@ SK No 163887 A
 
 <!-- Page 227 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -227 -
 (3) Pengelolaan produk investasi kolektif sebagaimana
 dimaksud pada ayat (21 dapat bersifat terbuka atau
@@ -11022,7 +11022,7 @@ SK No 163880 A
 
 <!-- Page 240 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -240-
 (3) Ketentuan lebih lanjut mengenai jangka waktu
 penyampaian laporan kepada Otoritas Jasa
@@ -11376,7 +11376,7 @@ SK No 164214 A
 
 <!-- Page 248 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -24839. Di antara BAB XII dan BAB XIII disisipkan 1 (satu) bab,
 yakni BAB XIIA sehingga berbunyi sebagai berikut:
 BAB XIIA
@@ -11610,7 +11610,7 @@ Pasal 3O ayat (1), Pasal 43 ayat (1) dipidana dengan
 pidana per{ara paling singkat 3 (tiga) tahun dan
 paling lama 10 (sepuluh) tahun dan pidana denda
 paling sedikit Rp3.OOO.0OO.0OO,OO (tiga miliar rupiah)
-dan paling banyak Rp1OO.OOO.OO0.OO0,OO (seratus
+dan paling banyak Rp100.OOO.OO0.OO0,OO (seratus
 miliar rupiah).
 (3) Setiap Pihak yang melakukan kegiatan di Pasar Modal
 tanpa memperoleh irin, persetujuan, atau surat
@@ -11668,7 +11668,7 @@ Manajer Investasi dan/atau Pihak terafiliasinya yang
 melanggar ketentuan sebagaimana dimaksud dalam
 Pasal 42 dipidana dengan pidana penjara paling singkat
 1 (satu) tahun dan paling lama 2 (dua) tahun dan pidana
-denda paling sedikit Rp6OO.000.0OO,OO (enam ratus juta
+denda paling sedikit Rp600.000.0OO,OO (enam ratus juta
 rupiah) dan paling banyak Rp20.00O.O0O.O0O,O0 (dua
 puluh miliar rupiah).
 46. Ketentuan Pasal 106 diubah sehingga berbunyi sebagai
@@ -11738,7 +11738,7 @@ SK No 164273 A
 
 <!-- Page 256 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -256Pasal 1O6C
 Setiap Pihak yang dengan sengaja mencegah, merintangi,
 atau menggagalkan secara langsung atau tidak langsung
@@ -11853,7 +11853,7 @@ penyelenggara dana perlindungan pemodal, dan
 Emiten dipidana dengan pidana denda paling
 sedikit sebesar RpSO.OOO.OO0.OOO,00 (lima
 puluh miliar rupiah) dan paling banyak
-Rp6OO.OO0.0OO.0O0,0O (enam ratus miliar
+Rp600.OO0.0OO.0O0,0O (enam ratus miliar
 rupiah);
 b. Biro Administrasi Efek, Penasihat Investasi, Wali
 Amanat, Perusahaan Publik, dan penyelenggara
@@ -11873,7 +11873,7 @@ rupiah)
 dan
 Paling
 banYak
-Rp6OO.OOO.OO0.OOO,0O (enam ratus miliar
+Rp600.OOO.OO0.OOO,0O (enam ratus miliar
 rupiah).
 (4) Selain...
 SK No 164270 A
@@ -12022,7 +12022,7 @@ SK No 164267 A
 
 <!-- Page 262 -->
 PRESIDEN
-REPUBL|K INDOHESIA
+REPUBLIK INDOHESIA
 -262Pasal 3 1
 Dalam penyelenggaraan kegiatan di Pasar Uang dan Pasar
 valuta Asing, pembentukan harga acuan wajib dilakukan
@@ -12113,7 +12113,7 @@ SK No 164265 A
 
 <!-- Page 264 -->
 PRESIDEN
-REPUBL|K TNDONESIA
+REPUBLIK TNDONESIA
 -264-
 (6) Karakteristik tertentu badan yang melaksanakan kegiatan
 usaha sebagai pengelola dana perwalian (trustee)
@@ -12861,7 +12861,7 @@ SK No 164249 A
 
 <!-- Page 280 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 280 -
 23. Tertanggung adalah Pihak yang menghadapi risiko
 sebagaimana diatur dalam perjanjian Asuransi atau
@@ -13044,7 +13044,7 @@ SK No 164305 A
 <!-- Page 284 -->
 4
 PRESTDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -284Di antara Pasal 5 dan Pasal 6 disisipkan 1 (satu) pasal,
 yakni Pasal 5A sehingga berbunyi sebagai berikut:
 5. Ketentuan Pasal 11 diubah sehingga berbunyi sebagai
@@ -13180,7 +13180,7 @@ SK No 1643024
 
 <!-- Page 287 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -287 -
 Pasal 21B
 Setiap Orang dilarang menggelapkan kekayaan yang
@@ -13471,7 +13471,7 @@ SK No 164296 A
 
 <!-- Page 293 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 293 -
 (4) Perusahaan Asuransi, Pemsahaan Asuransi Syariah,
 perusahaan reasuransi, dan perusahaan reasuransi
@@ -14111,7 +14111,7 @@ sebagaimana dimaksud pada ayat (1), Usaha Bersama
 wajib menerapkan prinsip kehati-hatian, transparansi,
 akuntabilitas, pertanggungjawaban, profesionalitas, dan
 kewajaran.
-Usaha Bersama wajib men5rusun sistem pengendalian
+Usaha Bersama wajib menyusun sistem pengendalian
 internal dan prosedur internal mengenai pelaksanaan tata
 kelola perusahaan yang baik sebagaimana dimaksud pada
 ayat (1).
@@ -14503,7 +14503,7 @@ SK No 164332 A
 (s)
 (4)
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -315-
 (5) Ketentuan lebih lanjut mengenai persyaratan peserta RUA
 sebagaimana dimaksud pada ayat (3) dan ayat (4) diatur
@@ -14814,7 +14814,7 @@ SK No 164325 A
 
 <!-- Page 322 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -322kepada Usaha Bersama, peserta RUA, dan Otoritas Jasa
 Keuangan.
 {21 Pengungkapan kepemilikan oleh anggota Direksi Usaha
@@ -15158,7 +15158,7 @@ SK No 164318 A
 
 <!-- Page 330 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -330-
 (21 Untuk menjadi peserta program penjaminan polis pada
 saat pertama kali, Perusahaan Asuransi dan Perusahaan
@@ -15254,7 +15254,7 @@ SK No 163914 A
 
 <!-- Page 332 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -332-
 (3) Iuran berkala penjaminan untuk masing-masing periode
 sebagaimana dimaksud pada ayat (21 dibayarkan paling
@@ -15389,7 +15389,7 @@ SK No 163913 A
 
 <!-- Page 335 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -33s-
 (3) Pemsahaan Asuransi dan Perusahaan Asuransi Syariah
 bertanggung jawab atas kebenaran dan kelengkapan data
@@ -15431,7 +15431,7 @@ SK No 164312 A
 
 <!-- Page 336 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -336-
 (21 Dalam hal Otoritas Jasa Keuangan menetapkan status
 pengawasan Perusahaan Asuransi dan Perusahaan
@@ -15776,7 +15776,7 @@ SK No 164368 A
 
 <!-- Page 343 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -343-
 
 ## BAB X
@@ -15913,7 +15913,7 @@ SK No 164365 A
 
 <!-- Page 346 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -346a. Negara Kesatuan Republik Indonesia;
 b. Pemerintah Daerah;
 c. warga negara Indonesia;
@@ -16100,7 +16100,7 @@ Penyelenggaraan Usaha
 dalam perjanjian tertulis.
 (21 Perjanjian Usaha Jasa Pembiayaan sebagaimana
 dimaksud pada ayat ( 1) wajib memenuhi ketentuan
-pen5rusunan perjanjian sesuai dengan ketentuan
+penyusunan perjanjian sesuai dengan ketentuan
 peraturan pemndang-undangan.
 (3) Ketentuan lebih lanjut mengenai perjanjian Usaha Jasa
 Pembiayaan sebagaimana dimaksud pada ayat (1) dan
@@ -16354,7 +16354,7 @@ SK No 164355 A
 
 <!-- Page 356 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -356-
 
 ### Bagian Kesembilan
@@ -16749,7 +16749,7 @@ SK No 164346 A
 
 <!-- Page 365 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -365-
 (61 Pengurus wajib mengumumkan pembentukan Dana
 Pensiun dengan menempatkan pengesahan Otoritas Jasa
@@ -17174,7 +17174,7 @@ SK No 164392 A
 (3)
 (4)
 PRESTDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -374-
 
 ##### Pasal 156
@@ -17470,7 +17470,7 @@ SK No 164386 A
 
 <!-- Page 380 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -380-
 (3) Bagr Dana Pensiun yang menyelenggarakan Program
 Pensiun berdasarkan Prinsip Syariah, pengalihan
@@ -17520,7 +17520,7 @@ SK No 163907 A
 (4)
 (s)
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -3813. perusahaan anak; dan/atau
 4. pejabat eksekutif dari badan sebagaimana
 dimaksud pada angka 1 dan angka 2, serta
@@ -17564,7 +17564,7 @@ SK No 164384A
 
 <!-- Page 382 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -382untuk tanah, bangunan, atau harta tetap lainnya milik
 Dana Pensiun sebagaimana dimaksud pada ayat (1)
 ditetapkan oleh penilai independen.
@@ -17610,7 +17610,7 @@ SK No 164383 A
 
 <!-- Page 383 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -383-
 
 ##### Pasal 173
@@ -17706,7 +17706,7 @@ SK No 164381A
 
 <!-- Page 385 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -385-
 
 ##### Pasal 175
@@ -17781,7 +17781,7 @@ ayat {21huruf g mempunyai tugas:
 a. menyelamatkan aset Dana Pensiun;
 b. mengendalikan dan mengelola kegiatan usaha dari
 Dana Pensiun sesuai dengan Undang-Undang ini;
-c. men5rusun langkah-langkah apabila Dana Pensiun
+c. menyusun langkah-langkah apabila Dana Pensiun
 tersebut masih dapat diselamatkan;
 d. mengajukan usulan agar Otoritas Jasa Keuangan
 membubarkan Dana Pensiun apabila Dana Pensiun
@@ -18159,7 +18159,7 @@ SK No 164371 A
 
 <!-- Page 395 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -395-
 (21 Besarnya iuran jaminan hari tua untuk peserta
 jaminan hari tua yang tidak menerima upah
@@ -18480,7 +18480,7 @@ SK No 164414 A
 
 <!-- Page 402 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -402dipidana dengan pidana penjara paling singkat 5 (lima) tahun
 dan paling lama 15 (lima belas) tahun dan pidana denda paling
 sedikit Rp1O.OOO.OOO.00O,00 (sepuluh miliar rupiah) dan
@@ -18651,7 +18651,7 @@ SK No 164410 A
 
 <!-- Page 406 -->
 PTTESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -4063
 Ketentuan Pasal 9 diubah sehingga berbunyi sebagai
 berikut:
@@ -19063,7 +19063,7 @@ SK No 163904A
 
 <!-- Page 415 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -415-
 (3) Dalam hal tindakan memaksa sebagaimana
 dimaksud pada ayat (1) dan memberikan informasi
@@ -19107,7 +19107,7 @@ SK No 164400 A
 
 <!-- Page 416 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -4t6-
 (9) Dalam hal penyitaan dan pelelangan harta benda
 sebagaimana dimaksud pada ayat (8) tidak cukup atau
@@ -19788,7 +19788,7 @@ SK No 164440 A
 
 <!-- Page 431 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -431-
 (3) Ketentuan lebih lanjut mengenai komite Keuangan
 Berkelanjutan sebagaimana dimaksud pada ayat (1) diatur
@@ -19888,7 +19888,7 @@ baik di luar jaringan maupun dalam jaringan.
 ##### Pasal 231
 Objek dalam penyelenggaraan Pelindungan Konsumen di
 sektor keuangan meliputi perilaku PUSK dalam:
-a. melakukan perancangan, men5rusun dan menyampaikan
+a. melakukan perancangan, menyusun dan menyampaikan
 informasi, dan melakukan penawaran atas produk
 dan/atau layanan di sektor keuangan;
 b. membuat perjanjian dan memberikan pelayanan atas
@@ -19920,7 +19920,7 @@ SK No 164437 A
 
 <!-- Page 434 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -434-
 
 ### Bagian Keempat
@@ -20410,7 +20410,7 @@ SK No 164426A
 
 <!-- Page 445 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -445-
 {21 Kemudahan akses pembiayaan Usaha Mikro, Kecil, dan
 Menengah sebagaimana dimaksud pada ayat (1) wajib
@@ -20767,7 +20767,7 @@ SK No 164476 A
 
 <!-- Page 453 -->
 PRESIDEN
-REP1IBUK INDONESIA
+REPUBLIK INDONESIA
 -453-
 
 #### Paragraf 6
@@ -20900,7 +20900,7 @@ REPUEUK INDONESIA
 -456-
 
 ##### Pasal 273
-Ketentuan lebih lanjut mengenai kewajiban pen5rusunan dan
+Ketentuan lebih lanjut mengenai kewajiban penyusunan dan
 penyampaian laporan keuangan, standar laporan keuangan,
 dan komite standar sebagaimana dimaksud dalam Pasal 271
 dan platform bersama pelaporan keuangan (financial reporting
@@ -21127,7 +21127,7 @@ SK No 164468 A
 
 <!-- Page 461 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 2. ;.lllr;-"n kepada Bank rain yang bersedia
 menerima pengalihan sebagian atau
 seluruh aset dan/atau kewajiban Bank;
@@ -21259,7 +21259,7 @@ SK No 164465 A
 
 <!-- Page 464 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -464l2l Otoritas Jasa Keuangan berkoordinasi dengan Bank
 Indonesia dan Lembaga Penjamin Simpanan
 melakukan pemutakhiran daftar Bank Sistemik
@@ -21286,7 +21286,7 @@ Di antara Pasal 18 dan Pasal 19 disisipkan 3 (tiga) pasal,
 yakni Pasal 18A, Pasal 18El, dan Pasal 18C sehingga
 berbunyi sebagai berikut:
 Pasal 18A
-(U Bank Sistemik wajib men5rusun rencana aksi
+(U Bank Sistemik wajib menyusun rencana aksi
 pemulihan untuk disetujui oleh Otoritas Jasa
 Keuangan.
 {21 Rencana aksi pemulihan sebagaimana dimaksud
@@ -21312,7 +21312,7 @@ serta tambahan kapasitas permodalan Bank Sistemik
 sebagaimana dimaksud pada ayat (3) diatur dalam
 Peraturan Otoritas Jasa Keuangan.
 Pasal 18B
-(1) Bank Sistemik wajib men5rusun dan menyampaikan
+(1) Bank Sistemik wajib menyusun dan menyampaikan
 rencana resolusi kepada Lembaga Penjamin
 Simpanan untuk mendapat persetujuan.
 l2l Rencana resolusi sebagaimana dimaksud pada
@@ -21404,7 +21404,7 @@ SK No 164462 A
 <!-- Page 467 -->
 9
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -467 -
 (3) Otoritas
 Jasa
@@ -21587,7 +21587,7 @@ SK No 164458 A
 
 <!-- Page 471 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 trl Lembaga ,::;.
 Simpanan dapat memberikan
 tambahan atas periode penempatan dana berikut
@@ -21895,7 +21895,7 @@ SK No 163976 A
 
 <!-- Page 478 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 478 -
 a. penempatan dana pada Bank sebagaimana
 dimaksud dalam Pasal 2OB dan pengembalian
@@ -21939,7 +21939,7 @@ SK No 164450 A
 <!-- Page 479 -->
 PRESTDEN
 REPUBLIK INDONESIA
--479c. pen5rusunan rencana resolusi sebagaimana dimaksud
+-479c. penyusunan rencana resolusi sebagaimana dimaksud
 dalam Pasal 188; dan
 d. penilaian rencana resolusi dan uji resolvabilitas
 sebagaimana dimaksud dalam Pasal 18C,
@@ -22642,7 +22642,7 @@ SK No 164486 A
 
 <!-- Page 495 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -495-
 
 ### Bagian Ketujuh
@@ -22671,7 +22671,7 @@ sebagaimana dimaksud dalam Pasal 28 ayat (2) untuk
 diperdagangkan di pasar sekunder tanpa izin dafi Bank
 Indonesia, dipidana dengan pidana penjara paling singkat
 5 (lima) tahun dan paling lama 1O (sepuluh) tahun dan
-pidana denda paling sedikit Rp5OO.OOO.O00,OO (lima ratus
+pidana denda paling sedikit Rp500.OOO.O00,OO (lima ratus
 juta rupiah) dan paling banyak Rp50.OOO.O00.00O,O0 (lima
 puluh miliar rupiah).
 l2l Dalam hal kegiatan sebagaimana dimaksud pada ayat (1)
@@ -22687,7 +22687,7 @@ SK No 164485 A
 
 <!-- Page 496 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -496-
 
 ##### Pasal 288
@@ -22740,7 +22740,7 @@ memastikan ketaatan sebagaimana dimaksud dalam
 Pasal 35 ayat (4),
 dipidana dengan pidana penjara paling singkat 3 (tiga) tahun
 dan paling lama 5 (lima) tahun dan pidana denda paling sedikit
-Rp5OO.OOO.OOO,OO (lima ratus juta rupiah) dan paling banyak
+Rp500.OOO.OOO,OO (lima ratus juta rupiah) dan paling banyak
 Rp2.OO0.OOO.O0O,OO (dua miliar rupiah).
 
 ##### Pasal 291
@@ -22964,7 +22964,7 @@ SK No 164479 A
 (6)
 (7t
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -502sebagaimana dimaksud dalam Pasal 118 ayat (1) dipidana
 dengan pidana penjara paling singkat 1 (satu) tahun dan
 paling lama 3 (tiga) tahun dan pidana denda paling sedikit
@@ -23114,7 +23114,7 @@ t2l
 (7t
 (8)
 PRESTDEN
-REPUBL|K TNDONESIA
+REPUBLIK TNDONESIA
 -50sDalam hal tindakan sebagaimana dimaksud pada ayat (1)
 mengakibatkan kerugian terhadap harta benda atau
 kerusakan barang, selain dipidana dengan pidana penjara
@@ -23157,7 +23157,7 @@ SK No 163524 A
 
 <!-- Page 506 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -506-
 
 ##### Pasal 302
@@ -23230,7 +23230,7 @@ singkat
 5 (lima) tahun dan paling lama 15 (lima belas)
 tahun dan pidana denda paling sedikit Rp5O.O00.OOO.0OO,OO
 (lima puluh miliar rupiah) dan paling banyak
-Rp6OO.OOO.O0O.O00,OO (enam ratus miliar rupiah).
+Rp600.OOO.O0O.O00,OO (enam ratus miliar rupiah).
 Pasal 3O4
 Setiap Orang yang melanggar ketentu an perizinan sebagaimana
 dimaksud dalam Pasal 218 dipidana dengan pidana penjara
@@ -23248,7 +23248,7 @@ SK No 163522 A
 
 <!-- Page 508 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -508-
 
 ### Bagian Ketujuh
@@ -23408,7 +23408,7 @@ masa jabatannya berakhir.
 a.
 Nomenklatur "Bank Perkreditan Ralryat' yang telah ada
 sebelum Undang-Undang ini berlaku dimaknai sama
-dengan nBank Perekonomian Ra1ryat" sebagaimana
+dengan nBank Perekonomian Rakyat" sebagaimana
 dimaksud dalam Undang-Undang ini.
 Nomenklatur "Bank Pembiayaan Ralryat Syariah" yang
 telah ada sebelum Undang-Undang ini berlaku dimaknai
@@ -23572,7 +23572,7 @@ menyelenggarakan Program Pensiun yang menjanjikan
 pembayaran uang secara sekaligus bagi peserta Program
 Pensiun sebelum 20 April L992, tetap dapat melanjutkan
 program tersebut sampai selesainya seluruh kewajiban
-kepada kar5rawan yang telah menjadi peserta Program
+kepada karyawan yang telah menjadi peserta Program
 Pensiun pada tanggal 20 April L992.
 (3) Pelaksana tugas Pengurus pada Dana Pensiun l,embaga
 Keuangan menjadi Pengurus Dana Pensiun Lembaga
@@ -23783,7 +23783,7 @@ SK No 163510 A
 
 <!-- Page 520 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -520h. Undang-Undang Nomor 24 Tahun 2OO4 tentang Lembaga
 Penjamin Simpanan (Lembaran Negara Republik
 lndonesia Tahun 2OO4 Nomor 96, Tambahan Lembaran
@@ -24002,7 +24002,7 @@ SK No 163504 A
 
 <!-- Page 525 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -525-
 
 ##### Pasal 337
@@ -24369,7 +24369,7 @@ Huruf b. . .
 
 <!-- Page 534 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -7 -
 Huruf b
 Yang dimaksud dengan oasas kemanfaatan" adalah seluruh
@@ -24630,7 +24630,7 @@ Angka4...
 
 <!-- Page 540 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -13Angka 4
 
 ##### Pasal 4
@@ -25424,7 +25424,7 @@ Angkas3.,.
 
 <!-- Page 559 -->
 PRESIDEN
-REPUBL|K INDONESIA 32
+REPUBLIK INDONESIA 32
 Angka 53
 
 ##### Pasal 82
@@ -25624,7 +25624,7 @@ AyatlTl ...
 
 <!-- Page 564 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -37Ayat (7)
 Cukup jelas.
 Ayat (8)
@@ -26004,7 +26004,7 @@ SK No 163986 A
 
 <!-- Page 573 -->
 PRESIDEN
-REPUBL|K INDONESIA 46
+REPUBLIK INDONESIA 46
 Ayat (6)
 Cukup jelas.
 AYat (7)
@@ -26130,7 +26130,7 @@ SK No 163605 A
 
 <!-- Page 576 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -49
 Jenis benturan kepentingan mencakup:
 a. bersifat personal adalah benturan kepentingan yang
@@ -26174,7 +26174,7 @@ Angka 11
 
 <!-- Page 577 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -50Angka 11
 
 ##### Pasal 25
@@ -26576,7 +26576,7 @@ Hunrf c. . .
 
 <!-- Page 587 -->
 PRESIDEN
-REPUBL|K INDONESIA 60
+REPUBLIK INDONESIA 60
 Huruf c
 Cukup jelas.
 Huruf d
@@ -26659,7 +26659,7 @@ Angka 2
 
 ##### Pasal 7
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -62Ayat (3)
 Bank Indonesia dinyatakan sebagai badan hukum
 dengan Undang-Undang ini dan dimaksudkan agar
@@ -27008,7 +27008,7 @@ Angka20...
 
 <!-- Page 597 -->
 PRESIDEN
-REPUBL|K INDONESIA 70
+REPUBLIK INDONESIA 70
 Angka 20
 
 ##### Pasal 35
@@ -27135,7 +27135,7 @@ Angka 29
 
 ##### Pasal 58
 PRESTDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -73Yang dimaksud dengan "mempunyai kepentingan
 tidak langsungl adalah apabila yang
 bersangkutan memiliki kepentingan melalui
@@ -27589,7 +27589,7 @@ Ayat(21 ...
 
 <!-- Page 611 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -84Ayat (21
 Pelaksanaan kerja sama ditujukan untuk mendorong
 transformasi digital dan membangun keterkaitan
@@ -27670,7 +27670,7 @@ Huruf c. . .
 
 <!-- Page 613 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -86Huruf c
 Cukup jelas.
 Huruf d
@@ -27710,7 +27710,7 @@ Angka 11 ..
 
 <!-- Page 614 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -87 -
 Angka 11
 
@@ -27839,7 +27839,7 @@ Angkat7...
 
 <!-- Page 617 -->
 PRESIDEN
-REPUBL|K INDONESIA 90
+REPUBLIK INDONESIA 90
 Angka 17
 Pasal 19A
 Cukup jelas.
@@ -28286,7 +28286,7 @@ Ayat(21 ...
 
 <!-- Page 628 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -101 -
 Ayat (2)
 Huruf a
@@ -28460,7 +28460,7 @@ Pasal
 Angka 1 1
 Pasal
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 - 10513
 Cukup jelas.
 t7
@@ -28738,7 +28738,7 @@ Ayat(3) ...
 
 <!-- Page 639 -->
 FRESTDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -1t2Ayat (3)
 Peraturan perundang-undangan di
 antaranya
@@ -28910,7 +28910,7 @@ SK No 093180 A
 
 <!-- Page 643 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 - 116 -
 Humf f
 Cukup jelas.
@@ -29513,7 +29513,7 @@ SK No 163674 A
 
 <!-- Page 658 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -131 -
 Angka 3
 Angka 4
@@ -29643,7 +29643,7 @@ Angka 11 .
 
 <!-- Page 661 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -134Angka 11
 Yang dimaksud dengan otindakan yang
 diperlukan untuk
@@ -29932,7 +29932,7 @@ Angka 9
 
 <!-- Page 668 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 - 141 -
 Angka 9
 Pasal 29A
@@ -30064,7 +30064,7 @@ Ayat(s) ...
 
 <!-- Page 671 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -t44Ayat (5)
 Yang dimaksud dengan "perubahan kegiatan usaha"
 adalah perubahan kegiatan usaha yang berdasarkan
@@ -30680,7 +30680,7 @@ Angka26...
 
 <!-- Page 685 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -158Angka 26
 
 ##### Pasal 82
@@ -30724,7 +30724,7 @@ Ayat(5) ...
 
 <!-- Page 686 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -159Ayat (5)
 Cukup jelas.
 Ayat (6)
@@ -31101,7 +31101,7 @@ c. obyek. . .
 
 <!-- Page 695 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -168c. obyek yang dirugikan;
 d. mekanisme pembayaran ganti rugi; dan
 e. biaya yang dikeluarkan dalam rangka penetapan
@@ -31320,7 +31320,7 @@ Pasal33...
 
 <!-- Page 700 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -r73-
 
 ##### Pasal 33
@@ -31657,7 +31657,7 @@ Huruf d. . .
 
 <!-- Page 708 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -181 -
 Huruf d
 Cukup jelas.
@@ -31694,7 +31694,7 @@ Angka 3
 
 ##### Pasal 5
 Ayat (1)
-Cukup je1as.
+Cukup jelas.
 SK No 163722A
 Ayat(21 ...
 
@@ -32198,7 +32198,7 @@ SK No 163763 A
 
 <!-- Page 721 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -194Ayat (2)
 Cukup jelas.
 Ayat (3)
@@ -32399,7 +32399,7 @@ Huruf b. . .
 
 <!-- Page 726 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -199Huruf b
 Yang dimaksud dengan "hubungan keluarga" adalah
 hubungan keluarga yang tedadi setelah pengangkatan
@@ -32880,7 +32880,7 @@ SK No 163747 A
 
 <!-- Page 737 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -2LA-
 
 ##### Pasal 125
@@ -32972,7 +32972,7 @@ SK No 163745 A
 
 <!-- Page 739 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -2t2Ayat (6)
 Huruf a
 Cukup jelas.
@@ -33310,7 +33310,7 @@ Ayat (2)
 
 <!-- Page 747 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -220Ayat (2)
 Yang dimaksud dengan "pembayaran Manfaat Pensiun pertama
 kali" adalah pembayaran pertama kepada Peserta atas Manfaat
@@ -33447,7 +33447,7 @@ SK No 163966 A
 
 <!-- Page 750 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -22sAyat (3)
 Cukup jelas.
 Ayat (4)
@@ -33529,7 +33529,7 @@ Pasal 183. . .
 
 <!-- Page 752 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -22s-
 
 ##### Pasal 183
@@ -33658,7 +33658,7 @@ SK No 163782A
 
 <!-- Page 755 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -228Ayat (3)
 Yang dimaksud dengan "sistem jaminan sosial nasional" adalah
 sistem jaminan sosial nasional sebagaimana diatur dalam Undang-Undang mengenai sistem jaminan sosial nasional.
@@ -33740,7 +33740,7 @@ SK No 163965 A
 
 <!-- Page 757 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -230-
 
 ##### Pasal 191
@@ -34075,7 +34075,7 @@ b. Anggota. . .
 
 <!-- Page 765 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -238b. Anggota Konglomerasi Keuangan meliputi:
 1. Bank;
 2. Perusahaan Asuransi, Perusahaan Asuransi Syariah,
@@ -34406,7 +34406,7 @@ SK No 163814 A
 
 <!-- Page 773 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -246-
 
 ##### Pasal 224
@@ -34541,7 +34541,7 @@ SK No 163811A
 
 <!-- Page 776 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -249Ayat (2)
 Huruf a
 Cukup jelas.
@@ -34701,7 +34701,7 @@ Huruf d.. .
 
 <!-- Page 780 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 ,253Huruf d
 Yang dimaksud dengan "memberi hak kepada PUSK untuk
 mengurangi kegunaan produk dan/atau layanan atau
@@ -34889,7 +34889,7 @@ Ayat (3)
 Cukup jelas.
 Ayat (a)
 Koordinasi dilakukan di antaranya terkait pertukaran data,
-pen5rusunan regulasi, pemeriksaan bersama, dan pengenaan
+penyusunan regulasi, pemeriksaan bersama, dan pengenaan
 sanksi sebagai tindak lanjut dari pemeriksaan bersama.
 Ayat (5)
 Kewajiban pendaftaran untuk memastikan kompetensi dan
@@ -34930,7 +34930,7 @@ SK No 163802 A
 
 <!-- Page 785 -->
 PRESIDEN
-REPUBL|K TNDONESIA
+REPUBLIK TNDONESIA
 -258Ayat (3)
 Penyusunan Peraturan Pemerintah dikoordinasikan oleh
 Kementerian Keuangan dengan melibatkan di antaranya Bank
@@ -34974,7 +34974,7 @@ Pasal267...
 
 <!-- Page 786 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -259-
 
 ##### Pasal 267
@@ -35018,20 +35018,20 @@ SK No 163800 A
 
 <!-- Page 787 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -260-
 
 ##### Pasal 273
 Materi pengaturan dalam Peraturan Pemerintah memuat minimal:
-a, kewajiban pen5rusunan dan penyampaian laporan keuangan oleh
+a, kewajiban penyusunan dan penyampaian laporan keuangan oleh
 PUSK dan pihak yang melakukan interaksi bisnis dengan sektor
-keuangan di antaranya kriteria pen5rusun laporan keuangan,
+keuangan di antaranya kriteria penyusun laporan keuangan,
 kompetensi penyusun laporan keuangan, penanggung jawab
 laporan keuangan, tata cara penyampaian laporan keuangan, dan
 batas waktu termasuk kelonggaran waktu {grace peiod)
 penyampaian laporan keuangan;
 b. standar laporan keuangan di antaranya mencakup proses
-pen5rusunan dan jenis standar laporan keuangan; dan
+penyusunan dan jenis standar laporan keuangan; dan
 c. komite standar laporan keuangan di antaranya mencakup
 wewenang, susunan keanggotaan, kualifikasi, tata cara seleksi,
 penetapan, dan pendanaan komite standar laporan keuangan.
@@ -35229,7 +35229,7 @@ SK No 163834A
 
 <!-- Page 792 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -265Perintah Otoritas Jasa Keuangan kepada Bank
 dimaksudkan untuk melancarkan proses
 pengalihan aset dan/atau kewajiban Bank.
@@ -35436,7 +35436,7 @@ Ayat(s) ...
 
 <!-- Page 797 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -270Ayat (5)
 Yang dimaksud dengan "uj i resolvabilitas" (re soluability
 assessment) adalah tindakan pengujian Lembaga
@@ -35467,7 +35467,7 @@ tertulis.
 Ayat (8)
 Materi muatan dalam Peraturan Lembaga Penjamin
 Simpanan di antaranya mengatur mengenai tata cara
-pen5rusunan rencana resolusi bagr Bank Sistemik
+penyusunan rencana resolusi bagr Bank Sistemik
 termasuk kewajiban pemutakhiran rencana resolusi
 oleh Bank Sistemik dan mekanisme penilaian rencana
 resolusi oleh [,embaga Penjamin Simpanan.
@@ -35657,7 +35657,7 @@ Angka 17
 
 ##### Pasal 25
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -27sPada dasarnya satu Bank Perantara digunakan untuk
 menerima pengalihan aset dan kewajiban dari satu
 Bank Sistemik. Dalam kondisi tertentu, satu Bank
@@ -35701,7 +35701,7 @@ Ayat (7)
 Ayat (8)
 Ayat (9)
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -276Uji kemampuan dan kepatutan bagi anggota dewan
 komisaris dan direksi Bank Perantara memperhatikan
 kebutuhan untuk beroperasinya Bank Perantara
@@ -35793,7 +35793,7 @@ Angka 22
 Pasal 29A
 Yang dimaksud dengan "mutatis mutandis" adalah
 ketentuan mengenai rasio kecukupan modal, kewajiban
-pen5rusunan rencana aksi pemulihan, kewajiban
+penyusunan rencana aksi pemulihan, kewajiban
 penyusunan rencana resolusi, dan penilaian rencana
 resolusi, dengan perubahan kecil atau yang perlu untuk
 disesuaikan, berlaku juga untuk Bank selain Bank Sistemik.
@@ -36080,7 +36080,7 @@ Ayat(4) ...
 
 <!-- Page 812 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -285Ayat (4)
 Cukup jelas.
 Pasal,279

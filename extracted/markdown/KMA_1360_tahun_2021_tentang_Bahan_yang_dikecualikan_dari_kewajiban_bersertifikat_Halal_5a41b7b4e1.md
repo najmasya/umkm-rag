@@ -1569,7 +1569,7 @@ lnjeksi Ros Bengal Natrium 131i
 18559-94-9
 Salbutamol (Salbutamol)
 296 51022-70-9
-Salbutamol Su1fat (Salbutamol Sulfate)
+Salbutamol Sulfat (Salbutamol Sulfate)
 297 65-45-2
 Salisilamida (Salicylamide)
 298 7446-34-6

@@ -41680,12 +41680,12 @@ Indonesia
 : …………………………………………… dst
 
 1. NIB ini diterbitkan dalam rangka pendaftaran Kantor Perwakilan Perusahaan
-Asing (KPPA) guna melaksanakan kegiatannya di Indonesia.
+Asing (KPPA) guna melaksanakan kegiatannya di Indonesia.
 2. NIB ini sebagai identitas dan legalitas KPPA untuk melakukan persiapan,
 kegiatan operasional dan/atau komersial dan berlaku selama menjalankan
 kegiatannya di Indonesia sesuai ketentuan peraturan perundang-undangan.
 3. Data yang tercantum dalam NIB dapat berubah sesuai dengan perkembangan
-kegiatan KPPA dan/atau perubahan ketentuan peraturan perundangundangan.
+kegiatan KPPA dan/atau perubahan ketentuan peraturan perundangundangan.
 4. Lembaga OSS berwenang untuk melakukan evaluasi dan/atau perubahan
 atas pendaftaran KPPA ini sesuai ketentuan perundang-undangan.
 
@@ -42748,12 +42748,12 @@ Email
 : ……………………………………………
 
 1. NIB ini diterbitkan dalam rangka pendaftaran Kantor Perwakilan Jasa
-Penunjang Tenaga Listrik Asing (KPJPTLA) guna melaksanakan kegiatannya
+Penunjang Tenaga Listrik Asing (KPJPTLA) guna melaksanakan kegiatannya
 di Indonesia.
 2. NIB ini sebagai identitas KPJPTLA dan berlaku selama menjalankan
 kegiatannya di Indonesia sesuai ketentuan peraturan perundang-undangan.
 3. Data yang tercantum dalam NIB dapat berubah sesuai dengan perkembangan
-kegiatan KPJPTLA dan/atau perubahan ketentuan peraturan perundangundangan.
+kegiatan KPJPTLA dan/atau perubahan ketentuan peraturan perundangundangan.
 4. Lembaga OSS berwenang untuk melakukan evaluasi dan/atau perubahan
 atas pendaftaran KPJPTLA ini sesuai ketentuan perundang-undangan.
 

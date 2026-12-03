@@ -157,11 +157,11 @@ terhadap pertumbuhan ekonomi provinsi atau
 kabupaten / kota.
 (4) Formuia penghitungan Upah minimum sebagaimana
 dimaksud pada ayat (2) sebagai berikut:
-UM6*t; = UM(t) + Nilai Penyesuaian UMlt+t1
+UM(t+1) = UM(t) + Nilai Penyesuaian UM(t+1)
 (5) Nilai penyesuaian Upah minimum dalam formula
 penghitungan Upah minimum sebagaimana
 dimaksud pada ayat (4) dihitung sebagai berikut:
-Nilai Penyesuaian UM6+t1 = flnflasi + (PE x o)] " UM(t)
+Nilai Penyesuaian UM6+t1 = Inflasi + (PE x o)] " UM(t)
 (6) Simbol o sebagaimana dimaksud pada ayat (5)
 merupakan variabel yang berada dalam rentang
 nilai 0,1O (noi koma satu nol) sampai dengan
@@ -174,7 +174,7 @@ SK No 187390A
 <!-- Page 4 -->
 4
 PRESIDES\i
-REPUBLII( !NDONESIA
+REPUBLIK !NDONESIA
 4
 (71 Simbol o sebagaimana dimaksud pada ayat (6)
 ditentukan nilainya oleh dewan pengupahan provinsi
@@ -204,7 +204,7 @@ tangga dibagi rata-rata banyaknya anggota rumah
 tangga yang bekerja pada provinsi atau
 kabupaten/kota, nilai penyesuaian Upah minimum
 dihitung dengan ketentuan:
-Nilai Penyesuaian UM6+11 = PExoxUMlg
+Nilai Penyesuaian UM6+11 = PE × α × UM(t)
 (2) Simbol o sebagaimana dimaksud pada ayat (1)
 merupakan variabel yang berada dalam rentang
 nilai O,10 (nol koma satu nol) sampai dengan
@@ -381,7 +381,7 @@ SK No 187395 A
 
 <!-- Page 8 -->
 PRESIDEN
-REPUBLII( INtrONESIP
+REPUBLIK INDONESIA
 -8b. kabupaten/ kota yang telah memiliki
 minimum;
 c. kabupaten/kota hasil pemekaran; atau
@@ -686,7 +686,7 @@ Pasal 7 I
 saran dan pertimbangan kepada Pemerintah Pusat
 dalam rangka:
 a. pemmusan kebijakan pengupahan; dan
-b. pen1rusunan dan pengembangan sistem
+b. penyusunan dan pengembangan sistem
 pengupahan.
 SK No 187400A
 (2) Dewan . . .
@@ -838,7 +838,7 @@ Pemerintah menetapkan kebijakan pengupahan, salah satunya untuk
 mewujudkan hubungan industrial yang harmonis, dinamis, dan
 berkeadilan. Kebijakan pengupahan tersebut antara lain mencakup
 kebijakan penetapan Upah minimum oleh gubernur setiap tahun dan
-kebijakan pen1rusunan dan penerapan struktur dan skala Upah di
+kebijakan penyusunan dan penerapan struktur dan skala Upah di
 Perusahaan.
 Berlakunya Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan
 Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tal;lun 2022
@@ -1271,7 +1271,7 @@ Yang.
 
 <!-- Page 26 -->
 PRESIDEN
-REPUBLII( INDONESIA
+REPUBLIK INDONESIA
 - 10Yang dimaksud dengan "rata-rata banyaknya anggota
 rumah tangga yang bekerja pada kabupaten/kota"
 adalah rata-rata banyaknya orang bekerja per rrmah
@@ -1296,7 +1296,7 @@ Cukup jelas.
 Angka 16
 
 ##### Pasal 35
-Cukup je1as.
+Cukup jelas.
 SK No 187413 A
 Ayat (3) . .
 Angka 17
