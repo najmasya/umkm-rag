@@ -1,0 +1,10 @@
+{
+  "A1": {
+    "text": "Heading-aware dan hierarchical chunking akan menaikkan passage recall dan groundedness dibanding fixed karena pasal/ayat tidak terpotong; biaya: index lebih besar (hierarchical) dan konteks lebih panjang.",
+    "saved_at": "2026-12-04T08:00:34.210854+00:00"
+  },
+  "A2": {
+    "text": "Hybrid > dense dan BM25 pada istilah teknis (NIB, KBLI, SPP-IRT) karena sinyal leksikal dan semantik saling melengkapi; reranking menambah nDCG@10 dengan kenaikan latensi.",
+    "saved_at": "2026-12-04T09:06:30.799184+00:00"
+  }
+}

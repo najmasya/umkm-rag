@@ -12,3 +12,11 @@ __pycache__/
 # Security test outputs
 tests/security/results/*.json
 !tests/security/results/.gitkeep
+
+# Local environment & interface artifacts
+.env
+interface/frontend/node_modules/
+interface/frontend/dist/
+interface/backend/data/logs/
+interface/backend/data/runs/
+interface/backend/smoke.log

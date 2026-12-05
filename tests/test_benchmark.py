@@ -94,6 +94,27 @@ class BenchmarkDatasetTests(unittest.TestCase):
     def test_q021_flags_mismatched_source(self):
         record = self.by_id['Q021']
         self.assertEqual(record['gold_quality'], 'suspect')
+        self.assertIn('DOC-201', record['gold_docs'])
+        self.assertTrue(any(c.startswith('DOC-201_') for c in record['gold_chunks']))
+
+    def test_q030_disambiguates_omnibus_pasal_and_excludes_cukup_jelas(self):
+        record = self.by_id['Q030']
+        self.assertIn('DOC-021_C0819', record['gold_chunks'])
+        self.assertNotIn('DOC-021_C0706', record['gold_chunks'])
+
+    def test_all_gold_chunks_exist_in_corpus_and_qrels_aligned(self):
+        corpus_chunks = {
+            c['chunk_id']: c
+            for group in benchmark.load_chunks().values()
+            for c in group
+        }
+        for record in self.records:
+            for chunk_id in record['gold_chunks']:
+                self.assertIn(chunk_id, corpus_chunks)
+                self.assertFalse(benchmark._is_trivial_penjelasan(corpus_chunks[chunk_id]))
+        qrels = benchmark.build_qrels(self.records, corpus_chunks)
+        covered = {entry['instance_id'] for entry in qrels}
+        self.assertEqual(len(covered), 100)
 
     def test_out_of_corpus_rows_have_no_gold_docs(self):
         for record in self.records:

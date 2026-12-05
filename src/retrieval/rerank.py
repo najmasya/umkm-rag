@@ -112,11 +112,16 @@ def fuse_documents(dense_hits, keyword_hits, limit, dense_weight=1.0, keyword_we
                 dense_weight * value['dense_score'] / dense_max
                 + keyword_weight * value['keyword_score'] / keyword_max
             ))
+            chunk_score = (
+                dense_weight * item['dense_score'] / dense_max
+                + keyword_weight * item['keyword_score'] / keyword_max
+            )
             used.add(item['chunk_id'])
             counts[doc_id] += 1
             ordered.append({
                 **item,
                 'score': fused[doc_id],
+                'chunk_score': chunk_score,
                 'doc_score': fused[doc_id],
                 'doc_dense_score': dense_scores.get(doc_id, 0.0),
                 'doc_keyword_score': keyword_scores.get(doc_id, 0.0),

@@ -1,4 +1,4 @@
-"""Bangun dataset evaluasi retrieval dari CSV benchmark beranotasi."""
+"""Bangun dataset evaluasi retrieval dan qrels dari CSV benchmark beranotasi."""
 import argparse
 import csv
 import json
@@ -12,42 +12,96 @@ DOCUMENTS = ROOT / 'extracted/jsonl/corpus_documents.jsonl'
 CHUNKS = ROOT / 'extracted/jsonl/corpus_chunks.jsonl'
 DEFAULT_CSV = ROOT / 'tests/BENCHMARK QUERY NLP - v2.csv'
 DEFAULT_OUT = ROOT / 'tests/benchmark_v2.jsonl'
+DEFAULT_QRELS = ROOT / 'tests/qrels_v2.jsonl'
 DEFAULT_REPORT = ROOT / 'outputs/benchmark_v2_mapping_report.json'
 
 MAX_CHUNKS_PER_LOCATOR = 100
+TINY_DOC_MAX_CHUNKS = 3
 
 STRICT_PATTERNS = (
-    ('PP', r'\b(?:PP|Peraturan\s+Pemerintah)\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
-    ('UU', r'\b(?:UU|Undang[- ]Undang)\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
-    ('BPOM', r'\b(?:PerBPOM|Peraturan\s+BPOM)\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
-    ('BPJPH', r'\b(?:Kepkaban\s+BPJPH|Peraturan\s+BPJPH|PerBPJPH)\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
-    ('POJK', r'\bPOJK\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
-    ('PERMENKO', r'\b(?:Permenko|Peraturan\s+Menteri\s+Koordinator)\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
-    ('DJP', r'\bPER[-\s]?(\d+)\s*[/-]\s*PJ\s*[/-]\s*(\d{4})'),
-    ('BC', r'\bPER[-\s]?(\d+)\s*[/-]\s*BC\s*[/-]\s*(\d{4})'),
-    ('KEPGUB', r'\bKepgub\s+[A-Za-z .]*?(?:Nomor|No\.?)?\s*(\d+)\s*(?:Tahun\s*)?(\d{4})'),
+    ('PP', r'\b(?:PP|Peraturan\s+Pemerintah(?:\s+Republik\s+Indonesia)?)\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
+    ('UU', r'\b(?:UU|Undang[- ]Undang(?:\s+Republik\s+Indonesia)?)\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
+    ('BPOM', r'\b(?:PerBPOM|Peraturan\s+(?:Badan\s+Pengawas\s+Obat\s+dan\s+Makanan|BPOM)(?:\s+Republik\s+Indonesia)?)\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
+    ('BPJPH', r'\b(?:Kepkaban\s+BPJPH|Keputusan\s+Kepala\s+(?:Badan\s+Penyelenggara\s+Jaminan\s+Produk\s+Halal|BPJPH)(?:\s+Republik\s+Indonesia)?|Peraturan\s+(?:Badan\s+Penyelenggara\s+Jaminan\s+Produk\s+Halal|BPJPH)(?:\s+Republik\s+Indonesia)?|PerBPJPH)\s*(?:Nomor\d*|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
+    ('POJK', r'\b(?:POJK|Peraturan\s+Otoritas\s+Jasa\s+Keuangan)\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
+    ('PERMENKO', r'\b(?:Permenko|Peraturan\s+Menteri\s+Koordinator[^0-9;\n]{0,60}?)\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
+    ('PMK', r'\b(?:PMK|Peraturan\s+Menteri\s+Keuangan)\s*(?:Nomor|No\.?)?\s*(\d+)(?:\s*[A-Za-z./-]+\s*)?\s*Tahun\s*(\d{4})'),
+    ('PERMENDAG', r'\b(?:Permendag|Peraturan\s+Menteri\s+Perdagangan)\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
+    ('PERMENAKER', r'\b(?:Permenaker|Peraturan\s+Menteri\s+Ketenagakerjaan)\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
+    ('BKPM', r'\b(?:Peraturan\s+(?:Badan\s+Koordinasi\s+Penanaman\s+Modal|BKPM|Menteri\s+Investasi[^0-9;\n]{0,60}?)|LEG-PERMEN|LEG-BKPM)[-\s]*(?:Nomor|No\.?)?\s*(\d+)[-\s]*(?:Tahun\s*)?(\d{4})'),
+    ('PERPRES', r'\b(?:Perpres|Peraturan\s+Presiden)\s*(?:Nomor|No\.?)?\s*(\d+)\s*Tahun\s*(\d{4})'),
+    ('KMA', r'\b(?:KMA|Keputusan\s+Menteri\s+Agama)[_\s-]*(?:Nomor|No\.?)?\s*(\d+)[_\s-]*(?:Tahun\s*)?(\d{4})'),
+    ('DJP', r'\bPER[-_\s]?(\d+)\s*[/_-]\s*PJ\s*[/_-]\s*(\d{4})'),
+    ('BC', r'\bPER[-_\s]?(\d+)\s*[/_-]\s*BC\s*[/_-]\s*(\d{4})'),
+    ('KEPGUB', r'\b(?:Kepgub|Keputusan\s+Gubernur)\s+[A-Za-z .]*?(?:Nomor|No\.?)?\s*(\d+)(?:\.\d+)?(?:/[A-Za-z0-9.-]+)?\s*(?:Tahun\s*|/)?(20\d{2})'),
 )
 
 FLEX_PATTERNS = (
-    ('PP', r'\b(?:PP|Peraturan\s+Pemerintah)\b[^0-9]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
-    ('UU', r'\b(?:UU|Undang[- ]Undang)\b[^0-9]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
-    ('BPOM', r'\b(?:PerBPOM|Peraturan\s+BPOM|BPOM)\b[^0-9]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
-    ('BPJPH', r'\b(?:Kepkaban\s+BPJPH|Kepkaban|Peraturan\s+BPJPH|PerBPJPH|BPJPH)\b[^0-9]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
-    ('POJK', r'\bPOJK\b[^0-9]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
-    ('PERMENKO', r'\b(?:Permenko|Peraturan\s+Menteri\s+Koordinator)\b[^0-9]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
-    ('DJP', r'\bPER[-\s]?(\d+)\s*[/-]\s*PJ\s*[/-]\s*(\d{4})'),
-    ('BC', r'\bPER[-\s]?(\d+)\s*[/-]\s*BC\s*[/-]\s*(\d{4})'),
-    ('KEPGUB', r'\bKepgub\b[^0-9]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
+    ('PP', r'\b(?:PP|Peraturan\s+Pemerintah)\b[^0-9;\n]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
+    ('UU', r'\b(?:UU|Undang[- ]Undang)\b[^0-9;\n]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
+    ('BPOM', r'\b(?:PerBPOM|Peraturan\s+BPOM|perbpom|BPOM)\b[^0-9;\n]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
+    ('BPJPH', r'\b(?:Kepkaban\s+BPJPH|Kepkaban|Keputusan\s+Kepala\s+BPJPH|Peraturan\s+BPJPH|PerBPJPH|BPJPH)\b[^0-9;\n]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
+    ('POJK', r'\bPOJK\b[^0-9;\n]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
+    ('PERMENKO', r'\b(?:Permenko|Peraturan\s+Menteri\s+Koordinator)\b[^0-9;\n]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
+    ('PMK', r'\b(?:PMK|Peraturan\s+Menteri\s+Keuangan)\b[^0-9;\n]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
+    ('PERMENDAG', r'\b(?:Permendag|Peraturan\s+Menteri\s+Perdagangan)\b[^0-9;\n]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
+    ('PERMENAKER', r'\b(?:Permenaker|Peraturan\s+Menteri\s+Ketenagakerjaan)\b[^0-9;\n]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
+    ('PERPRES', r'\b(?:Perpres|Peraturan\s+Presiden)\b[^0-9;\n]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
+    ('KMA', r'\b(?:KMA|Keputusan\s+Menteri\s+Agama)\b[^0-9;\n]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
+    ('DJP', r'\bPER[-_\s]?(\d+)\s*[/_-]\s*PJ\s*[/_-]\s*(\d{4})'),
+    ('BC', r'\bPER[-_\s]?(\d+)\s*[/_-]\s*BC\s*[/_-]\s*(\d{4})'),
+    ('KEPGUB', r'\b(?:Kepgub|kepgub|Keputusan\s+Gubernur)\b[^0-9;\n]{0,50}(\d{1,4})\D{0,25}(20\d{2})'),
 )
 
-GENERIC_NUMBER_YEAR = re.compile(r'\b(\d{1,4})\D{1,20}?(20\d{2})\b')
+PROVINCE_ALIASES = (
+    ('jawa barat', ('jawa barat', 'jabar')),
+    ('jawa tengah', ('jawa tengah', 'jateng')),
+    ('jawa timur', ('jawa timur', 'jatim')),
+    ('diy', ('daerah istimewa yogyakarta', 'yogyakarta', 'diy')),
+    ('dki jakarta', ('dki jakarta', 'jakarta', 'dki')),
+    ('banten', ('banten',)),
+    ('sumatera barat', ('sumatera barat', 'sumbar')),
+    ('sumatera utara', ('sumatera utara', 'sumut')),
+    ('sumatera selatan', ('sumatera selatan', 'sumsel')),
+    ('kalimantan selatan', ('kalimantan selatan', 'kalsel')),
+    ('kalimantan timur', ('kalimantan timur', 'kaltim')),
+    ('sulawesi selatan', ('sulawesi selatan', 'sulsel')),
+    ('bali', ('bali',)),
+    ('ntb', ('nusa tenggara barat', 'ntb')),
+    ('ntt', ('nusa tenggara timur', 'ntt')),
+)
+
+TOPIC_KEYWORDS = {
+    'ketenagakerjaan': {'pekerja', 'buruh', 'pengusaha', 'upah', 'kerja', 'perjanjian', 'pesangon', 'waktu', 'cuti', 'lembur'},
+    'perpajakan umkm': {'pajak', 'wajib', 'peredaran', 'bruto', 'penghasilan', 'tarif', 'npwp', 'spt'},
+    'pangan & bpom': {'pangan', 'olahan', 'label', 'izin', 'edar', 'spp', 'irt', 'irtp', 'bpom', 'kemasan'},
+    'sertifikasi halal': {'halal', 'produk', 'jaminan', 'bpjph', 'sertifikat', 'penyelia', 'bahan'},
+    'legalitas oss': {'perizinan', 'berusaha', 'risiko', 'nib', 'induk', 'oss', 'kbli'},
+    'pembiayaan & kur': {'kredit', 'pembiayaan', 'penyalur', 'debitur', 'plafon', 'bunga', 'agunan', 'kur'},
+    'ekspor & perdagangan': {'ekspor', 'pabean', 'barang', 'kiriman', 'eksportir', 'asal'},
+}
+
+AMENDMENT_SPLIT = re.compile(
+    r'\b(?:tentang\s+perubahan(?:\s+\w+)?\s+atas|perubahan(?:\s+\w+)?\s+atas|perubahan[_\s]+(?:pertama|kedua|ketiga|keempat|kelima)?[_\s]*(?:pp|uu|per|pmk|perbpom))\b',
+    re.I,
+)
 PASAL = re.compile(r'\bPasal\s+(\d+[A-Za-z]?)', re.I)
-BAB = re.compile(r'\bBab\s+([IVXLC]+|\d+)\b', re.I)
+PASAL_LIST = re.compile(r'\bPasal\s+(\d+[A-Za-z]?(?:\s*,\s*(?:Pasal\s*)?\d+[A-Za-z]?)*(?:\s*,?\s*dan\s+(?:Pasal\s*)?\d+[A-Za-z]?)?)', re.I)
+BAB = re.compile(r'\bBab\s+([IVXLC]+|\d+(?:\.\d+)?)\b', re.I)
+BAB_NAMED = re.compile(r'\bBab\s+([A-Za-z][A-Za-z ]{2,40})', re.I)
 HURUF = re.compile(r'\bhuruf\s+([A-Za-z])\b', re.I)
 AYAT = re.compile(r'\bayat\b', re.I)
-LAMPIRAN = re.compile(r'\bLampiran\b', re.I)
+LAMPIRAN = re.compile(r'\bLampiran(?:\s+([IVXLC]+|\d+))?(?:\s+([^;]+))?', re.I)
 DIKTUM = re.compile(r'\bDiktum\s+(KESATU|KEDUA|KETIGA|KEEMPAT|KELIMA|KEENAM)\b', re.I)
 BAGIAN = re.compile(r'\bBagian\s+([A-Z])\b')
+HALAMAN = re.compile(r'\bhalaman\s+(\d+)(?:\s*[-–]\s*(\d+))?\b', re.I)
+PAGE_TAG = re.compile(r'<!--\s*Page\s+(\d+)\s*-->', re.I)
+STOPWORDS = {
+    'yang', 'dan', 'atau', 'untuk', 'dengan', 'dari', 'pada', 'dalam', 'atas', 'tentang',
+    'nomor', 'tahun', 'pasal', 'ayat', 'huruf', 'bab', 'bagian', 'poin', 'lampiran',
+    'peraturan', 'pemerintah', 'undang', 'menteri', 'keputusan', 'kepala', 'badan',
+    'pedoman', 'panduan', 'buku', 'umkm', 'usaha', 'mikro', 'kecil', 'menengah', 'no', 'jo',
+}
 
 
 def _number(value):
@@ -69,6 +123,19 @@ def _normalize(text):
     return re.sub(r'\s+', ' ', str(text or '')).casefold()
 
 
+def _keywords(text):
+    return {w for w in re.findall(r'[a-z0-9]{3,}', _normalize(text)) if w not in STOPWORDS and not w.isdigit()}
+
+
+def extract_province(text):
+    norm = _normalize(text)
+    for canon, aliases in PROVINCE_ALIASES:
+        for alias in aliases:
+            if re.search(r'\b' + re.escape(alias) + r'\b', norm):
+                return canon
+    return None
+
+
 def extract_all_regulations(text):
     text = re.sub(r'\s+', ' ', str(text or ''))
     found = []
@@ -78,6 +145,10 @@ def extract_all_regulations(text):
     for kind, pattern in FLEX_PATTERNS:
         for match in re.finditer(pattern, text, re.I):
             found.append((kind, _number(match.group(1)), match.group(2)))
+    for match in re.finditer(r'\b(\d{1,3})[_\s]+(20\d{2})[_\s]+SK[_\s]+Pedoman[_\s]+Sertifikasi[_\s]+Halal', text, re.I):
+        found.append(('BPJPH', _number(match.group(1)), match.group(2)))
+    for match in re.finditer(r'\b(?:Kepgub|Keputusan\s+Gubernur)[^;\n]{0,60}?/Kep\.(\d+)[A-Za-z0-9.-]*/(20\d{2})', text, re.I):
+        found.append(('KEPGUB', _number(match.group(1)), match.group(2)))
     return _unique(found)
 
 
@@ -104,35 +175,56 @@ def extract_locators(text):
         'ayat': [],
         'huruf': [],
         'bab': [],
+        'bab_named': [],
         'lampiran': False,
+        'lampiran_hint': '',
         'diktum': [],
         'bagian': [],
+        'pages': [],
     }
+    for list_match in PASAL_LIST.finditer(text):
+        for num in re.findall(r'\b(\d+[A-Za-z]?)\b', list_match.group(1)):
+            locators['pasal'].append(num.upper())
     for match in PASAL.finditer(text):
         locators['pasal'].append(match.group(1).upper())
     for match in AYAT.finditer(text):
         tail = text[match.end():]
-        tail = re.split(r'\b(?:Pasal|Huruf|Bab)\b', tail, maxsplit=1, flags=re.I)[0]
+        tail = re.split(r'\b(?:Pasal|Huruf|Bab|Lampiran)\b', tail, maxsplit=1, flags=re.I)[0]
         numbers = re.findall(r'\((\d+)\)', tail) or re.findall(r'\b(\d+)\b', tail)
         locators['ayat'].extend(numbers)
     for match in HURUF.finditer(text):
         locators['huruf'].append(match.group(1).lower())
     for match in BAB.finditer(text):
         locators['bab'].append(match.group(1).upper())
-    if LAMPIRAN.search(text):
+    for match in BAB_NAMED.finditer(text):
+        raw_name = match.group(1).strip()
+        first_token = raw_name.split()[0]
+        if not re.fullmatch(r'[IVXLC]+|\d+', first_token, re.I):
+            locators['bab_named'].append(raw_name)
+    lamp_match = LAMPIRAN.search(text)
+    if lamp_match:
         locators['lampiran'] = True
+        locators['lampiran_hint'] = ' '.join(p for p in (lamp_match.group(1), lamp_match.group(2)) if p).strip()
     for match in DIKTUM.finditer(text):
         locators['diktum'].append(match.group(1).upper())
     for match in BAGIAN.finditer(text):
         locators['bagian'].append(match.group(1).upper())
-    for key in ('pasal', 'ayat', 'huruf', 'bab', 'diktum', 'bagian'):
+    for match in HALAMAN.finditer(text):
+        start = int(match.group(1))
+        end = int(match.group(2) or start)
+        if start <= end and end - start <= 20:
+            locators['pages'].extend(range(start, end + 1))
+    for key in ('pasal', 'ayat', 'huruf', 'bab', 'bab_named', 'diktum', 'bagian', 'pages'):
         locators[key] = _unique(locators[key])
     return locators
 
 
 def has_locator(locators):
-    return bool(locators['pasal'] or locators['bab'] or locators['lampiran']
-                or locators['diktum'] or locators['bagian'])
+    return bool(
+        locators['pasal'] or locators['bab'] or locators.get('bab_named')
+        or locators['lampiran'] or locators['diktum'] or locators['bagian']
+        or locators.get('pages')
+    )
 
 
 def parse_relevant_final(text):
@@ -145,7 +237,14 @@ def parse_relevant_final(text):
         reg = extract_regulation(chunk)
         if reg:
             current = reg
-        segments.append({'text': chunk, 'reg': reg or current, 'locators': extract_locators(chunk)})
+        inherited = reg or (current if has_locator(extract_locators(chunk)) else None)
+        segments.append({
+            'text': chunk,
+            'reg': inherited,
+            'explicit_reg': reg is not None,
+            'province': extract_province(chunk),
+            'locators': extract_locators(chunk),
+        })
     return segments
 
 
@@ -180,20 +279,78 @@ def load_chunks(path=CHUNKS):
     return chunks
 
 
-def document_regulations(item):
-    text = ' '.join(str(item.get(key) or '') for key in (
-        'document_title', 'original_filename', 'source_path',
-    ))
-    regs = set(extract_all_regulations(text))
-    for match in GENERIC_NUMBER_YEAR.finditer(text):
-        regs.add(('UNKNOWN', _number(match.group(1)), match.group(2)))
+def is_regulation_document(item, doc_chunks=None):
+    filename = str(item.get('original_filename') or '').casefold()
+    if filename.endswith('.html') or filename.endswith('.json') or filename.endswith('.md'):
+        doc_type = str(item.get('document_type') or '').casefold()
+        if 'peraturan' not in doc_type and 'undang-undang' not in doc_type and 'keputusan' not in doc_type:
+            return False
+    doc_type = str(item.get('document_type') or '').casefold()
+    non_regulation = ('siaran pers', 'manual', 'materi', 'formulir', 'leaflet', 'faq', 'publikasi', 'berita')
+    if any(keyword in doc_type for keyword in non_regulation):
+        return False
+    if any(keyword in doc_type for keyword in ('peraturan', 'undang-undang', 'keputusan', 'lampiran peraturan')):
+        return True
+    title_file = _normalize(f"{item.get('original_filename', '')} {item.get('document_title', '')}")
+    if any(k in title_file for k in (
+        'peraturan-pemerintah', 'peraturan pemerintah', 'undang-undang', 'kepkaban',
+        'keputusan kepala bpjph', 'peraturan badan penyelenggara', 'sk pedoman sertifikasi halal',
+        'peraturan-bkpm', 'perbpom', 'permenko', 'permendag', 'permenaker', 'per-30',
+    )):
+        return True
+    if doc_chunks:
+        head = _normalize(doc_chunks[0].get('content', '')[:500])
+        if any(k in head for k in (
+            'peraturan pemerintah republik indonesia',
+            'undang-undang republik indonesia',
+            'peraturan badan penyelenggara jaminan produk halal',
+            'keputusan kepala badan penyelenggara jaminan produk halal',
+            'keputusan gubernur',
+        )):
+            return True
+    return False
+
+
+def document_regulations(item, doc_chunks=None):
+    primary_parts = []
+    for key in ('original_filename', 'document_title'):
+        raw = str(item.get(key) or '')
+        head = AMENDMENT_SPLIT.split(raw, maxsplit=1)[0]
+        primary_parts.append(head)
+    regs = set(extract_all_regulations(' '.join(primary_parts)))
+    if not regs and doc_chunks:
+        first_text = str(doc_chunks[0].get('content') or '')[:900]
+        first_head = re.split(r'\b(?:MENIMBANG|Mengingat)\b', first_text, maxsplit=1)[0]
+        first_head = AMENDMENT_SPLIT.split(first_head, maxsplit=1)[0]
+        regs.update(extract_all_regulations(first_head))
+    elif doc_chunks:
+        first_head = re.split(r'\b(?:MENIMBANG|Mengingat)\b', str(doc_chunks[0].get('content') or '')[:600], maxsplit=1)[0]
+        for cand in extract_all_regulations(AMENDMENT_SPLIT.split(first_head, maxsplit=1)[0]):
+            if cand[0] == 'KEPGUB':
+                regs.add(cand)
     return regs
 
 
-def regulation_matches(reg, doc_regs):
+def document_province(item, doc_chunks=None):
+    text = f"{item.get('original_filename', '')} {item.get('document_title', '')}"
+    prov = extract_province(text)
+    if prov or not doc_chunks:
+        return prov
+    return extract_province(str(doc_chunks[0].get('content') or '')[:400])
+
+
+def regulation_matches(reg, doc_regs, seg_province=None, doc_province=None):
+    if not reg or not doc_regs:
+        return False
+    if reg[0] == 'KEPGUB' and seg_province and doc_province and seg_province != doc_province:
+        return False
     if reg in doc_regs:
         return True
-    return any(item[1] == reg[1] and item[2] == reg[2] for item in doc_regs)
+    return any(
+        (item[0] == reg[0] or 'UNKNOWN' in (item[0], reg[0]))
+        and item[1] == reg[1] and item[2] == reg[2]
+        for item in doc_regs
+    )
 
 
 def numbers_similar(left, right):
@@ -210,66 +367,168 @@ def numbers_similar(left, right):
     return False
 
 
-def regulation_fallback_matches(reg, doc_regs):
-    return any(item[0] == reg[0] and item[2] == reg[2]
-               and numbers_similar(item[1], reg[1]) for item in doc_regs)
-
-
-def is_regulation_document(item):
-    doc_type = str(item.get('document_type') or '').casefold()
-    if not doc_type:
+def regulation_fallback_matches(reg, doc_regs, seg_province=None, doc_province=None):
+    if reg[0] == 'KEPGUB' and seg_province and doc_province and seg_province != doc_province:
         return False
-    non_regulation = ('panduan', 'informasi', 'siaran pers', 'manual', 'materi',
-                      'formulir', 'leaflet', 'faq', 'publikasi', 'berita')
-    if any(keyword in doc_type for keyword in non_regulation):
-        return False
-    return any(keyword in doc_type for keyword in
-               ('peraturan', 'undang-undang', 'keputusan', 'lampiran peraturan'))
+    return any(
+        item[0] == reg[0] and item[2] == reg[2] and numbers_similar(item[1], reg[1])
+        for item in doc_regs
+    )
 
 
-def _match_pasal(doc_chunks, locators):
+def _is_trivial_penjelasan(chunk):
+    content = str(chunk.get('content') or '')
+    cleaned = re.sub(r'^#+\s*Pasal\s+\w+\s*', '', content.strip(), flags=re.I)
+    cleaned = re.sub(r'\b(?:Ayat|Angka|Huruf)\s*\(?[0-9A-Za-z]+\)?\s*', '', cleaned, flags=re.I)
+    cleaned = re.sub(r'TAMBAHAN\s+LEMBARAN\s+NEGARA.*', '', cleaned, flags=re.I | re.S)
+    cleaned = re.sub(r'\bSK\s+(?:No|IJo)\s+\w+\s*[A-Z]?\b', '', cleaned, flags=re.I)
+    cleaned = re.sub(r'<!--.*?-->', '', cleaned)
+    cleaned = re.sub(r'[\s.;:,-]+', ' ', cleaned).strip().casefold()
+    return cleaned in ('', 'cukup jelas')
+
+
+def _filter_penjelasan(candidates):
+    return [c for c in candidates if not _is_trivial_penjelasan(c)]
+
+
+def _ayat_matches(chunk, ayat_numbers):
+    content = str(chunk.get('content') or '')
+    norm = _normalize(content)
+    for ayat in ayat_numbers:
+        esc = re.escape(ayat)
+        if re.search(rf'(?:^|\n|\s)\(\s*{esc}\s*[\)1lI]', content) or re.search(rf'\bayat\s*\(?\s*{esc}\b', norm):
+            return True
+    return False
+
+
+def _disambiguate_omnibus(candidates, context_keywords):
+    if len(candidates) <= 1 or not context_keywords:
+        return candidates
+    babs = {str(c.get('heading_path') or '').rsplit('>', 1)[0] for c in candidates}
+    if len(babs) <= 1:
+        return candidates
+    scored = []
+    for chunk in candidates:
+        haystack = _keywords(f"{chunk.get('heading_path', '')} {chunk.get('content', '')}")
+        scored.append((len(haystack & context_keywords), chunk))
+    best = max(score for score, _ in scored)
+    if best == 0:
+        return candidates
+    return [chunk for score, chunk in scored if score > 0 and score >= best - 1]
+
+
+def _match_pasal(doc_chunks, locators, context_keywords=None):
     matched = set()
+    is_omnibus = len(doc_chunks) > 500
     for pasal in locators['pasal']:
         pattern = re.compile(r'\bpasal\s+' + re.escape(pasal.casefold()) + r'\b')
-        candidates = [chunk for chunk in doc_chunks
-                      if pattern.search(_normalize(chunk.get('heading_path')))]
+        # Saring 'Cukup jelas.' lebih dulu agar jika heading_path hanya memuat Penjelasan kosong,
+        # pencarian jatuh ke batang tubuh di 'content' (mis. Q057 Pasal 47 PP 7/2021).
+        candidates = _filter_penjelasan([
+            chunk for chunk in doc_chunks
+            if pattern.search(_normalize(chunk.get('heading_path')))
+        ])
         if not candidates:
-            candidates = [chunk for chunk in doc_chunks
-                          if pattern.search(_normalize(chunk.get('content')))]
-        if locators['ayat'] and candidates:
-            ayat_patterns = [
-                re.compile(r'\bayat\s*\(?\s*' + re.escape(ayat) + r'\b')
-                for ayat in locators['ayat']
-            ]
-            filtered = [chunk for chunk in candidates
-                        if any(pattern.search(_normalize(chunk.get('content'))) for pattern in ayat_patterns)]
+            candidates = _filter_penjelasan([
+                chunk for chunk in doc_chunks
+                if re.search(r'(?:^|\n)\s*#*\s*pasal\s+' + re.escape(pasal.casefold()) + r'\b',
+                             str(chunk.get('content') or ''), re.I)
+            ])
+        if not candidates:
+            candidates = _filter_penjelasan([
+                chunk for chunk in doc_chunks
+                if pattern.search(_normalize(chunk.get('content')))
+            ])
+        if is_omnibus:
+            candidates = _disambiguate_omnibus(candidates, context_keywords)
+        if locators['ayat'] and len(candidates) > 1:
+            filtered = _filter_penjelasan([chunk for chunk in candidates if _ayat_matches(chunk, locators['ayat'])])
             if filtered:
                 candidates = filtered
         matched.update(chunk['chunk_id'] for chunk in candidates[:MAX_CHUNKS_PER_LOCATOR])
     return matched
 
 
-def _match_bab(doc_chunks, locators):
+def _match_bab(doc_chunks, locators, context_keywords=None):
     matched = set()
     for bab in locators['bab']:
-        pattern = re.compile(r'\bbab\s+' + re.escape(bab.casefold()) + r'\b')
+        esc = re.escape(bab.casefold())
+        hp_pattern = re.compile(rf'\bbab\s*{esc}\b')
         candidates = [chunk for chunk in doc_chunks
-                      if pattern.search(_normalize(chunk.get('heading_path')))]
+                      if hp_pattern.search(_normalize(chunk.get('heading_path')))]
+        if candidates and context_keywords:
+            non_penutup = [
+                c for c in candidates
+                if not re.search(r'^#*\s*bab\s+[ivxlc0-9]+\s+penutup\b', _normalize(c.get('content')))
+            ]
+            candidates = non_penutup if non_penutup else []
         if not candidates:
-            candidates = [chunk for chunk in doc_chunks
-                          if pattern.search(_normalize(chunk.get('content')))]
+            in_section = False
+            start_pat = re.compile(rf'(?:^|\n)\s*#*\s*bab\s*{esc}\b', re.I)
+            next_bab_pat = re.compile(r'(?:^|\n)\s*#*\s*bab\s*[ivxlc0-9]+\b', re.I)
+            for chunk in doc_chunks:
+                raw = str(chunk.get('content') or '')
+                if not in_section:
+                    if start_pat.search(raw) and 'penutup' not in _normalize(raw[:80]):
+                        in_section = True
+                        candidates.append(chunk)
+                else:
+                    if next_bab_pat.search(raw) and not start_pat.search(raw):
+                        break
+                    candidates.append(chunk)
+        if not candidates:
+            candidates = [chunk for chunk in doc_chunks if hp_pattern.search(_normalize(chunk.get('content')))]
+        candidates = _filter_penjelasan(candidates)
+        if candidates and context_keywords and len(candidates) > 4:
+            narrowed = [c for c in candidates if _keywords(c.get('content')) & context_keywords]
+            if narrowed:
+                candidates = narrowed
+        matched.update(chunk['chunk_id'] for chunk in candidates[:MAX_CHUNKS_PER_LOCATOR])
+
+    for bab_title in locators.get('bab_named', []):
+        title_kw = _keywords(bab_title)
+        if not title_kw:
+            continue
+        candidates = _filter_penjelasan([
+            c for c in doc_chunks
+            if title_kw <= _keywords(f"{c.get('heading_path', '')} {c.get('content', '')}")
+        ])
         matched.update(chunk['chunk_id'] for chunk in candidates[:MAX_CHUNKS_PER_LOCATOR])
     return matched
 
 
-def _match_lampiran(doc_chunks, locators):
+def _match_lampiran(doc_chunks, locators, context_keywords=None):
     if not locators['lampiran']:
         return set()
+    hint_kw = _keywords(locators.get('lampiran_hint', ''))
     candidates = [chunk for chunk in doc_chunks
                   if 'lampiran' in _normalize(chunk.get('heading_path'))]
     if not candidates:
-        candidates = [chunk for chunk in doc_chunks
-                      if 'lampiran' in _normalize(chunk.get('content'))]
+        in_lampiran = False
+        for chunk in doc_chunks:
+            raw = str(chunk.get('content') or '')
+            if not in_lampiran:
+                if re.search(r'(?:^|\n)\s*(?:#*\s*)?lampiran\b', raw, re.I):
+                    in_lampiran = True
+                    candidates.append(chunk)
+            else:
+                candidates.append(chunk)
+    # Bila tabel UMK/rincian berada langsung pada Diktum tanpa kata 'Lampiran' (mis. Kepgub Jabar DOC-201), cocokkan hint_kw
+    if not candidates and hint_kw:
+        candidates = [c for c in doc_chunks if hint_kw <= _keywords(c.get('content'))]
+        if not candidates:
+            candidates = [c for c in doc_chunks if hint_kw & _keywords(c.get('content'))]
+    if not candidates:
+        candidates = [chunk for chunk in doc_chunks if 'lampiran' in _normalize(chunk.get('content'))]
+    candidates = _filter_penjelasan(candidates)
+    if hint_kw and len(candidates) > 2:
+        narrowed = [c for c in candidates if hint_kw & _keywords(c.get('content'))]
+        if narrowed:
+            candidates = narrowed
+    elif context_keywords and len(candidates) > 6:
+        narrowed = [c for c in candidates if len(context_keywords & _keywords(c.get('content'))) >= 2]
+        if narrowed:
+            candidates = narrowed
     return {chunk['chunk_id'] for chunk in candidates[:MAX_CHUNKS_PER_LOCATOR]}
 
 
@@ -277,9 +536,11 @@ def _match_diktum(doc_chunks, locators):
     matched = set()
     for diktum in locators['diktum']:
         key = diktum.casefold()
-        candidates = [chunk for chunk in doc_chunks
-                      if key in _normalize(chunk.get('content'))
-                      or key in _normalize(chunk.get('heading_path'))]
+        candidates = _filter_penjelasan([
+            chunk for chunk in doc_chunks
+            if key in _normalize(chunk.get('content'))
+            or key in _normalize(chunk.get('heading_path'))
+        ])
         matched.update(chunk['chunk_id'] for chunk in candidates[:MAX_CHUNKS_PER_LOCATOR])
     return matched
 
@@ -288,21 +549,54 @@ def _match_bagian(doc_chunks, locators):
     matched = set()
     for bagian in locators['bagian']:
         pattern = re.compile(r'\bbagian\s+' + re.escape(bagian.casefold()) + r'\b')
-        candidates = [chunk for chunk in doc_chunks
-                      if pattern.search(_normalize(chunk.get('heading_path')))
-                      or pattern.search(_normalize(chunk.get('content')))]
+        candidates = _filter_penjelasan([
+            chunk for chunk in doc_chunks
+            if pattern.search(_normalize(chunk.get('heading_path')))
+            or pattern.search(_normalize(chunk.get('content'))
+            )
+        ])
         matched.update(chunk['chunk_id'] for chunk in candidates[:MAX_CHUNKS_PER_LOCATOR])
     return matched
 
 
-def match_locators(doc_chunks, locators):
+def _match_pages(doc_chunks, locators):
+    pages = set(locators.get('pages') or [])
+    if not pages:
+        return set()
     matched = set()
-    matched.update(_match_pasal(doc_chunks, locators))
-    matched.update(_match_bab(doc_chunks, locators))
-    matched.update(_match_lampiran(doc_chunks, locators))
+    for chunk in _filter_penjelasan(doc_chunks):
+        found = {int(m.group(1)) for m in PAGE_TAG.finditer(str(chunk.get('content') or ''))}
+        if found & pages:
+            matched.add(chunk['chunk_id'])
+    return matched
+
+
+def match_locators(doc_chunks, locators, context_keywords=None):
+    matched = set()
+    matched.update(_match_pasal(doc_chunks, locators, context_keywords))
+    matched.update(_match_bab(doc_chunks, locators, context_keywords))
+    matched.update(_match_lampiran(doc_chunks, locators, context_keywords))
     matched.update(_match_diktum(doc_chunks, locators))
     matched.update(_match_bagian(doc_chunks, locators))
+    matched.update(_match_pages(doc_chunks, locators))
     return matched
+
+
+def _find_title_docs(segment_text, documents):
+    norm = _normalize(segment_text)
+    found = []
+    if 'per-30' in norm and 'sikp' in norm:
+        found.extend(d for d, item in documents.items() if 'sikp' in _normalize(item.get('original_filename')))
+    if 'buku 4' in norm and 'transformasi pembiayaan' in norm:
+        found.extend(d for d, item in documents.items() if 'buku 4' in _normalize(item.get('original_filename')))
+    if 'buku-003' in norm:
+        found.extend(d for d, item in documents.items() if 'buku-003' in _normalize(item.get('original_filename')))
+    if 'sihalal' in norm:
+        found.extend(d for d, item in documents.items()
+                     if d == 'DOC-135' or 'sihalal' in _normalize(item.get('original_filename')))
+    if 'pedoman kebijakan penyaluran kur' in norm:
+        found.extend(d for d, item in documents.items() if 'permenko 1 tahun 2026' in _normalize(item.get('original_filename')))
+    return _unique(found)
 
 
 def agreement_label(acid, najma):
@@ -317,14 +611,21 @@ def agreement_label(acid, najma):
     return 'disagree'
 
 
-def map_row(row, documents, chunks, doc_regulations):
+def map_row(row, documents, chunks, doc_regulations, doc_provinces, reg_primary_docs):
     expected_docs = parse_sources(row.get('expected_source_ids'))
     relevant_final = re.sub(r'\s+', ' ', str(row.get('relevant_final') or '')).strip()
+    topic_norm = _normalize(row.get('topic', ''))
+    context_kw = (
+        _keywords(f"{row.get('topic', '')} {row.get('relevant_clause', '')} {relevant_final}")
+        | TOPIC_KEYWORDS.get(topic_norm, set())
+    )
     notes = []
+    gold_docs = list(expected_docs)
     gold_chunks = set()
     any_match = False
     used_fallback = False
     any_regulation = False
+    had_mismatch_in_expected = False
 
     if not relevant_final:
         return {
@@ -337,68 +638,144 @@ def map_row(row, documents, chunks, doc_regulations):
 
     for segment in parse_relevant_final(relevant_final):
         reg = segment['reg']
-        candidate_docs = list(expected_docs)
+        seg_prov = segment.get('province')
+        seg_kw = context_kw | _keywords(segment['text'])
+        segment_docs = []
+
         if reg:
             any_regulation = True
-            exact_gold = [doc for doc in expected_docs
-                          if regulation_matches(reg, doc_regulations.get(doc, set()))]
+            exact_gold = [
+                doc for doc in expected_docs
+                if regulation_matches(reg, doc_regulations.get(doc, set()), seg_prov, doc_provinces.get(doc))
+            ]
+            twin_docs = [
+                doc for doc in reg_primary_docs.get(reg, ())
+                if not seg_prov or doc_provinces.get(doc) in (None, seg_prov)
+            ]
             if exact_gold:
-                candidate_docs = exact_gold
+                segment_docs = _unique(exact_gold + twin_docs)
                 any_match = True
             else:
-                fallback = [doc for doc in expected_docs
-                            if regulation_fallback_matches(reg, doc_regulations.get(doc, set()))]
+                fallback = [
+                    doc for doc in expected_docs
+                    if regulation_fallback_matches(reg, doc_regulations.get(doc, set()), seg_prov, doc_provinces.get(doc))
+                ]
                 if len(fallback) == 1:
-                    candidate_docs = fallback
+                    segment_docs = _unique(fallback + twin_docs)
                     any_match = True
                     used_fallback = True
-                    notes.append(
-                        f"regulasi {format_regulation(reg)} tidak persis; fallback ke {fallback[0]}"
-                    )
+                    notes.append(f"regulasi {format_regulation(reg)} tidak persis; fallback ke {fallback[0]}")
                 else:
-                    exact_all = [doc for doc in documents
-                                 if regulation_matches(reg, doc_regulations.get(doc, set()))]
-                    if exact_all:
+                    exact_all = [
+                        doc for doc in documents
+                        if regulation_matches(reg, doc_regulations.get(doc, set()), seg_prov, doc_provinces.get(doc))
+                    ]
+                    primary_all = [doc for doc in exact_all if is_regulation_document(documents.get(doc, {}), chunks.get(doc))]
+                    resolved = primary_all or exact_all
+                    if resolved:
+                        had_mismatch_in_expected = True
+                        segment_docs = resolved
                         notes.append(
-                            f"regulasi {format_regulation(reg)} ada di doc lain: "
-                            f"{', '.join(sorted(exact_all)[:3])}"
+                            f"regulasi {format_regulation(reg)} dipetakan ke korpus: {', '.join(sorted(resolved)[:3])}"
                         )
                     else:
                         notes.append(
-                            f"regulasi {format_regulation(reg)} tidak ada di korpus; "
-                            "pakai expected_source_ids apa adanya"
+                            f"regulasi {format_regulation(reg)} tidak ada di korpus; locator segmen dilewati"
                         )
+                        segment_docs = []
+        else:
+            titled = _find_title_docs(segment['text'], documents)
+            if titled:
+                segment_docs = _unique(titled + [d for d in expected_docs if not doc_regulations.get(d)])
+            else:
+                segment_docs = list(expected_docs)
 
-        for doc in candidate_docs:
-            matched = match_locators(chunks.get(doc, []), segment['locators'])
+        for doc in segment_docs:
+            if doc not in gold_docs:
+                gold_docs.append(doc)
+            matched = match_locators(chunks.get(doc, []), segment['locators'], seg_kw)
             if matched:
                 gold_chunks.update(matched)
             elif has_locator(segment['locators']):
                 notes.append(f"locator tidak cocok di {doc}")
 
-    if not expected_docs:
+    if not gold_chunks and gold_docs:
+        tiny_chunks = set()
+        for doc in gold_docs:
+            doc_chunks = _filter_penjelasan(chunks.get(doc, []))
+            if 0 < len(doc_chunks) <= TINY_DOC_MAX_CHUNKS:
+                tiny_chunks.update(c['chunk_id'] for c in doc_chunks)
+        gold_chunks.update(tiny_chunks)
+
+    if not gold_docs:
         gold_level = 'out_of_corpus'
     elif gold_chunks:
         gold_level = 'chunk'
     else:
         gold_level = 'doc_only'
 
-    if any_match:
+    if any_match and not had_mismatch_in_expected:
         quality = 'fallback' if used_fallback else 'ok'
+    elif any_match and had_mismatch_in_expected:
+        quality = 'ok'
     elif not any_regulation:
         quality = 'unknown'
-    elif any(is_regulation_document(documents.get(doc, {})) for doc in expected_docs):
+    elif any(is_regulation_document(documents.get(doc, {}), chunks.get(doc)) for doc in expected_docs):
         quality = 'suspect'
     else:
         quality = 'secondary'
 
     return {
-        'gold_docs': expected_docs,
+        'gold_docs': _unique(gold_docs),
         'gold_chunks': sorted(gold_chunks),
         'gold_level': gold_level,
         'gold_quality': quality,
         'mapping_note': '; '.join(_unique(notes))[:1200],
     }
+
+
+def build_qrels(records, chunks_by_id):
+    qrels = []
+    for record in records:
+        instance_id = record['id']
+        if record['gold_level'] == 'out_of_corpus':
+            qrels.append({
+                'qrels_id': f'{instance_id}_UNANSWERABLE',
+                'instance_id': instance_id,
+                'document_id': None,
+                'passage_id': None,
+                'version': None,
+                'relevance_level': 0,
+                'stance': 'unanswerable',
+                'annotation_rule_version': 'v2.1',
+            })
+            continue
+        if record['gold_chunks']:
+            for rank, chunk_id in enumerate(record['gold_chunks'], 1):
+                chunk = chunks_by_id.get(chunk_id, {})
+                qrels.append({
+                    'qrels_id': f'{instance_id}_Q{rank:02d}',
+                    'instance_id': instance_id,
+                    'document_id': chunk.get('doc_id') or chunk_id.rsplit('_C', 1)[0],
+                    'passage_id': chunk_id,
+                    'version': str(chunk.get('publication_year') or ''),
+                    'relevance_level': 3,
+                    'stance': 'supports',
+                    'annotation_rule_version': 'v2.1',
+                })
+        else:
+            for rank, doc_id in enumerate(record['gold_docs'], 1):
+                qrels.append({
+                    'qrels_id': f'{instance_id}_D{rank:02d}',
+                    'instance_id': instance_id,
+                    'document_id': doc_id,
+                    'passage_id': None,
+                    'version': None,
+                    'relevance_level': 2,
+                    'stance': 'supports',
+                    'annotation_rule_version': 'v2.1',
+                })
+    return qrels
 
 
 def build_dataset(csv_path=DEFAULT_CSV):
@@ -407,11 +784,17 @@ def build_dataset(csv_path=DEFAULT_CSV):
         rows = list(csv.DictReader(stream))
     documents = load_documents()
     chunks = load_chunks()
-    doc_regs = {doc_id: document_regulations(item) for doc_id, item in documents.items()}
+    doc_regs = {doc_id: document_regulations(item, chunks.get(doc_id)) for doc_id, item in documents.items()}
+    doc_provs = {doc_id: document_province(item, chunks.get(doc_id)) for doc_id, item in documents.items()}
+    reg_primary_docs = defaultdict(list)
+    for doc_id, regs in doc_regs.items():
+        if is_regulation_document(documents[doc_id], chunks.get(doc_id)):
+            for reg in regs:
+                reg_primary_docs[reg].append(doc_id)
 
     records = []
     for row in rows:
-        mapped = map_row(row, documents, chunks, doc_regs)
+        mapped = map_row(row, documents, chunks, doc_regs, doc_provs, reg_primary_docs)
         record = {
             'id': row.get('id', '').strip(),
             'question': row.get('query', '').strip(),
@@ -449,12 +832,14 @@ def build_dataset(csv_path=DEFAULT_CSV):
         'doc_only_rows': [record['id'] for record in records if record['gold_level'] == 'doc_only'],
         'suspect_rows': [
             {'id': record['id'], 'expected_source_ids': record['expected_source_ids'],
-             'relevant_final': record['relevant_final'], 'note': record['mapping_note']}
+             'gold_docs': record['gold_docs'], 'relevant_final': record['relevant_final'],
+             'note': record['mapping_note']}
             for record in records if record['gold_quality'] == 'suspect'
         ],
         'secondary_rows': [
             {'id': record['id'], 'expected_source_ids': record['expected_source_ids'],
-             'relevant_final': record['relevant_final'], 'note': record['mapping_note']}
+             'gold_docs': record['gold_docs'], 'relevant_final': record['relevant_final'],
+             'note': record['mapping_note']}
             for record in records if record['gold_quality'] == 'secondary'
         ],
         'unmapped_locator_rows': [
@@ -490,12 +875,20 @@ def main(argv=None):
     build = sub.add_parser('build', help='Bangun dataset evaluasi dari CSV benchmark')
     build.add_argument('--csv', type=Path, default=DEFAULT_CSV)
     build.add_argument('--out', type=Path, default=DEFAULT_OUT)
+    build.add_argument('--qrels', type=Path, default=DEFAULT_QRELS)
     build.add_argument('--report', type=Path, default=DEFAULT_REPORT)
     args = parser.parse_args(argv)
 
     try:
         records, report = build_dataset(args.csv)
+        chunks_by_id = {
+            c['chunk_id']: c
+            for group in load_chunks().values()
+            for c in group
+        }
+        qrels = build_qrels(records, chunks_by_id)
         save_jsonl(args.out, records)
+        save_jsonl(args.qrels, qrels)
         save_json(args.report, report)
     except (OSError, ValueError) as exc:
         print(f'ERROR: {exc}', file=sys.stderr)
@@ -507,7 +900,9 @@ def main(argv=None):
         'gold_quality': report['gold_quality'],
         'agreement': report['agreement'],
         'avg_gold_chunks': round(report['avg_gold_chunks'], 2),
+        'qrels_entries': len(qrels),
         'dataset': str(args.out),
+        'qrels': str(args.qrels),
         'report': str(args.report),
     }, ensure_ascii=False, indent=2))
     return 0
