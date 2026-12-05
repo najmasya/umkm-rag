@@ -54,7 +54,7 @@ Buka browser ke **`http://127.0.0.1:8000`** dan biarkan terminal PowerShell teta
 > **Konfigurasi Opsional (`.env`):**
 > - `UMKM_LORA_MODEL=` → isi dengan nama model Ollama ber-adapter LoRA/QLoRA jika ingin mengaktifkan **B5** dan **A4-on**.
 > - `UMKM_VERIFIER_MODEL=` → kosong = memakai base generator dengan prompt `verifier_v1.md`.
-> - `UMKM_SPLIT_SEED=20261125` → seed pembagian `dev:test = 30:70` (jangan diubah agar konsisten satu tim).
+> - `UMKM_SPLIT_SEED=20261125` → seed pembagian *stratified* `test:train:dev = 70:15:15` (jangan diubah agar konsisten satu tim).
 > - `UMKM_SNAPSHOT_DATE=2026-12-01` → tanggal `as_of` default untuk snapshot korpus.
 
 ---
@@ -97,7 +97,8 @@ Digunakan untuk menguji **satu variabel per percobaan** (`A1`–`A7`):
 
 ### E. `Benchmark & Split`
 - Menampilkan 100 soal benchmark (`tests/benchmark_v2.jsonl`) beserta `gold_docs`, `gold_chunks`, dan agreement annotator.
-- Tombol **Lock split test**: mengunci pembagian `dev` (30 soal) dan `test` (70 soal) dengan mencatat SHA-256.
+- Pembagian **stratified `70 : 15 : 15` (`test` 70 · `train` 15 · `dev` 15)** membagi soal *unanswerable* (`2` train, `2` dev, `8` test), *out-of-corpus* (`3` train, `3` dev, `12` test), serta topik UMKM secara merata.
+- Tombol **Lock split test**: mengunci pembagian `train` (15 soal), `dev` (15 soal), dan `test` (70 soal) dengan mencatat SHA-256 ketiganya.
 
 ### F. `Knowledge Sources` & `Traces & Log`
 - **Knowledge Sources:** Daftar 372 dokumen korpus, distribusi per domain, status hukum, dan *Prompt Registry* beserta SHA-256.
@@ -109,8 +110,8 @@ Digunakan untuk menguji **satu variabel per percobaan** (`A1`–`A7`):
 
 | Opsi | Pilihan | Penjelasan & Kapan Digunakan |
 | :--- | :--- | :--- |
-| **Split** | `dev` vs `test` | **`dev` (30 soal):** dipakai selama pengembangan, *tuning*, dan memilih varian di `A1–A7`.<br>**`test` (70 soal):** **HANYA** untuk evaluasi akhir setelah semua keputusan selesai dan di-lock. |
-| **Jumlah instance** | `1` – `100` | Jumlah pertanyaan dari split yang mau diuji. Untuk uji cepat pakai `10`–`20`; untuk hasil final pakai penuh (**`30`** untuk `dev`, **`70`** untuk `test`). |
+| **Split** | `dev` / `train` / `test` | **`dev` (15 soal):** dipakai selama pengembangan, *tuning*, dan memilih varian di `A1–A7`.<br>**`train` (15 soal):** sumber contoh *few-shot* / *anchor* training LoRA & cek *fit*.<br>**`test` (70 soal):** **HANYA** untuk evaluasi akhir setelah semua keputusan selesai dan di-lock. |
+| **Jumlah instance** | `1` – `100` | Jumlah pertanyaan dari split yang mau diuji. Untuk hasil penuh per split gunakan **`15`** untuk `dev`/`train` dan **`70`** untuk `test`. |
 | **Repeat** | `1` – `5` | Berapa kali percobaan diulang (dengan seed `42, 43, 44...`). **Wajib `≥ 3`** untuk klaim resmi di laporan agar `mean ± std` dapat dihitung. |
 | **Tahap** | `retrieval` vs `full` | **`retrieval`:** hanya menjalankan pencarian dokumen (tanpa LLM, sangat cepat — cocok untuk `A2`).<br>**`full`:** menjalankan retrieval + generator LLM + verifier (wajib untuk `B0`, `B1`, `A3–A7`, dan evaluasi akhir `B0–B6`). |
 | **Mode** | `live` vs `demo` | **`live`:** memakai Qdrant + Ollama nyata (**satu-satunya mode yang valid untuk laporan**).<br>**`demo`:** memakai BM25 + heuristik (tidak valid untuk laporan). |

@@ -141,7 +141,7 @@ function RunDetail({ run }: { run: Run }) {
           <dt>run_id</dt><dd className="mono">{mf.run_id}</dd>
           <dt>Spec</dt><dd className="mono">{JSON.stringify(mf.spec)}</dd>
           <dt>Split</dt><dd>{mf.split} · {mf.n_instances} instance · {mf.repeats} repeat · seed {mf.seeds.join(', ')} · tahap {mf.stage}</dd>
-          <dt>Hash split</dt><dd className="mono">dev {lock?.dev?.sha256?.slice(0, 16)}… · test {lock?.test?.sha256?.slice(0, 16)}… · {mf.split_locked ? 'test LOCKED' : 'test belum di-lock'}</dd>
+          <dt>Hash split</dt><dd className="mono">{lock?.train?.sha256 ? `train ${lock.train.sha256.slice(0, 12)}… · ` : ''}dev {lock?.dev?.sha256?.slice(0, 12)}… · test {lock?.test?.sha256?.slice(0, 12)}… · {mf.split_locked ? 'test LOCKED' : 'test belum di-lock'}</dd>
           <dt>Model/index</dt><dd className="mono">{String((mf.versions as any).generator)} · {String((mf.versions as any).embedding)} · adapter {String((mf.versions as any).adapter ?? '—')} · snapshot {String((mf.versions as any).corpus_snapshot)}</dd>
           <dt>Prompt registry</dt><dd className="mono">{Object.entries(mf.prompt_registry).map(([k, v]) => `${k}@${v.version}:${v.sha256.slice(0, 8)}`).join(' · ')}</dd>
           {mf.note && <><dt>Catatan</dt><dd>{mf.note}</dd></>}

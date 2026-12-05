@@ -30,4 +30,5 @@ VERIFIER_MODEL = os.environ.get('UMKM_VERIFIER_MODEL', '').strip()   # kosong = 
 SPLIT_SEED = int(os.environ.get('UMKM_SPLIT_SEED', '20261125'))
 TRAIN_RATIO = 0.15
 DEV_RATIO = 0.15
+TEST_RATIO = 0.70
 CORPUS_SNAPSHOT_DATE = os.environ.get('UMKM_SNAPSHOT_DATE', '2026-12-01')

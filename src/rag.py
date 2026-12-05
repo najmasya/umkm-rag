@@ -12,7 +12,7 @@ from functools import lru_cache
 from pathlib import Path
 
 from src import citations, prompting, verdict
-from src.retrieval import dense, filters, hybrid, keyword, metadata
+from src.retrieval import dense, filters, hybrid, keyword, metadata, rerank
 from src.retrieval.types import RETRIEVAL_MODES
 
 

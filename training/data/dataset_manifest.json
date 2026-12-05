@@ -1,0 +1,110 @@
+{
+  "created_for": "B5 (B4 + PEFT LoRA/QLoRA) & Ablation A4",
+  "base_generator": "Qwen/Qwen2.5-1.5B-Instruct (identik dengan qwen2.5:1.5b pada B0-B4)",
+  "prompt_id": "structured_v1",
+  "prompt_sha256": "cc67b1e36590bdc5b21d9e59a8a01bf5ab7baca3618cc16b64f5ddd65cde30a4",
+  "seed": 20261205,
+  "benchmark_split_ratios": {
+    "test": 70,
+    "train": 15,
+    "dev": 15
+  },
+  "source_provenance": {
+    "corpus_file": "extracted/jsonl/corpus_chunks.jsonl",
+    "corpus_sha256": "e6900de56b43c7eeee0c7fb3da25bd8c1a2d328214b776254bc21301fc9b68c8",
+    "benchmark_file": "tests/benchmark_v2.jsonl",
+    "license_note": "Diturunkan dari split train (15) & dev (15) benchmark_v2 serta dokumen regulasi publik resmi pemerintah Indonesia di korpus berizin proyek.",
+    "generation_method": "15 instance benchmark train (ke lora_train) + 15 instance benchmark dev (ke lora_val) dengan stratifikasi unanswerable merata, diperkaya ekstraksi klausa Pasal bersih + kontradiksi terkontrol + konteks distraktor lintas dokumen + kasus temporal & klarifikasi; divalidasi otomatis terhadap parser contract.py."
+  },
+  "leakage_audit": {
+    "test_instances_count": 70,
+    "train_benchmark_instances_used": 15,
+    "dev_benchmark_instances_used_in_val": 15,
+    "test_benchmark_instances_used_in_train_or_val": 0,
+    "benchmark_gold_chunks_excluded_from_synthetic_count": 303,
+    "synthetic_train_val_doc_overlap_count": 0,
+    "max_synthetic_token_jaccard_against_locked_test": 0.3478,
+    "jaccard_rejection_threshold": 0.4,
+    "passed": true
+  },
+  "files": {
+    "train": {
+      "path": "training/data/lora_train.jsonl",
+      "sha256": "a00aa6425729a3e0d1e1eb7b3064670fd208fa74c493f7d6d0d9d21deeb989d9",
+      "n": 252,
+      "n_benchmark_split": 15,
+      "n_corpus_synthetic": 237,
+      "by_verdict": {
+        "REFUTED": 64,
+        "SUPPORTED": 100,
+        "NOT_ENOUGH_EVIDENCE": 88
+      },
+      "by_category": {
+        "refuted": 64,
+        "supported_multi": 20,
+        "no_evidence_out_of_scope": 14,
+        "supported_single": 68,
+        "temporal_not_yet_effective": 24,
+        "no_evidence_missing_context": 27,
+        "ambiguous_clarification": 20,
+        "benchmark_unanswerable": 2,
+        "benchmark_negative_constraint": 2,
+        "benchmark_factoid": 7,
+        "benchmark_out_of_corpus": 1,
+        "benchmark_multi-hop": 3
+      },
+      "by_domain": {
+        "legalitas": 80,
+        "bpom": 23,
+        "out_of_scope": 14,
+        "ekspor": 9,
+        "pajak": 73,
+        "lainnya": 10,
+        "pembiayaan": 24,
+        "halal": 6,
+        "ketenagakerjaan": 13
+      },
+      "rejected_near_dup_with_heldout": 0,
+      "max_synthetic_jaccard_with_heldout": 0.3478
+    },
+    "val": {
+      "path": "training/data/lora_val.jsonl",
+      "sha256": "453818d63f4fba83e70b1224030f208d62b1230218e9bf933d06223b3500279d",
+      "n": 58,
+      "n_benchmark_split": 15,
+      "n_corpus_synthetic": 43,
+      "by_verdict": {
+        "SUPPORTED": 26,
+        "REFUTED": 12,
+        "NOT_ENOUGH_EVIDENCE": 20
+      },
+      "by_category": {
+        "supported_multi": 4,
+        "supported_single": 10,
+        "refuted": 12,
+        "no_evidence_missing_context": 4,
+        "benchmark_multi-hop": 2,
+        "benchmark_factoid": 9,
+        "ambiguous_clarification": 5,
+        "no_evidence_out_of_scope": 3,
+        "temporal_not_yet_effective": 5,
+        "benchmark_unanswerable": 2,
+        "benchmark_negative_constraint": 1,
+        "benchmark_out_of_corpus": 1
+      },
+      "by_domain": {
+        "pajak": 18,
+        "legalitas": 3,
+        "ketenagakerjaan": 9,
+        "lainnya": 9,
+        "pembiayaan": 6,
+        "bpom": 5,
+        "out_of_scope": 3,
+        "ekspor": 1,
+        "halal": 4
+      },
+      "rejected_near_dup_with_heldout": 2,
+      "max_synthetic_jaccard_with_heldout": 0.3478
+    }
+  }
+}
