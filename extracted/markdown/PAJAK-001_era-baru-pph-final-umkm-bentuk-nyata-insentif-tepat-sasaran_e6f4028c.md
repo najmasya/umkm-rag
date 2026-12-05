@@ -26,7 +26,7 @@ Rab, 03 Jun 2026
 Oleh: (
 Aptri Oktaviyoni
 ), pegawai Direktorat Jenderal Pajak
-Mulai  22 April 2026, Indonesia memasuki era baru pengenaan Pajak Penghasilan bersifat final bagi wajib pajak dengan peredaran bruto tertentu (PPh Final UMKM). Melalui Peraturan Pemerintah nomor 20 Tahun 2026 (PP 20/2026) tentang Penyesuain Pengaturan di Bidang Pajak Penghasilan yang merupakan
+Mulai  22 April 2026, Indonesia memasuki era baru pengenaan Pajak Penghasilan bersifat final bagi wajib pajak dengan peredaran bruto tertentu (PPh Final UMKM). Melalui Peraturan Pemerintah nomor 20 Tahun 2026 (PP 20/2026) tentang Penyesuain Pengaturan di Bidang Pajak Penghasilan yang merupakan
 beleid
 revisi atas Peraturan Pemerintah nomor 55 Tahun 2022 (PP 55/2022), pemerintah menetapkan insentif PPh Final UMKM hanya diberikan kepada tiga kelompok subjek pajak yaitu orang pribadi, perseroan perorangan (PT Perorangan) yang didirikan oleh satu orang, dan koperasi.
 Pemerintah menata ulang insentif PPh Final UMKM agar lebih tepat sasaran. Tarif PPh Final UMKM tetap 0,5% dan batas omzet tetap Rp4,8 miliar. Orang pribadi dan PT Perorangan dapat memanfaatkan tarif PPh Final UMKM tanpa batas waktu, sedangkan koperasi dapat memanfaatkan tarif PPh Final UMKM maksimal empat tahun sejak terdaftar, selama peredaran bruto orang pribadi, PT Perorangan, dan koperasi dalam satu tahun pajak tidak melebihi Rp4,8 miliar.

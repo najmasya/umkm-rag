@@ -2,12 +2,18 @@ import unittest
 from types import SimpleNamespace
 
 from src import citations, prompting, rag
-from src.retrieval import filters, hybrid, keyword, metadata
+from src.retrieval import filters, hybrid, keyword, metadata, rerank
 
 
 class RetrievalTests(unittest.TestCase):
     def test_tokenize_keeps_compound_terms_searchable(self):
         self.assertEqual(keyword.tokenize('SPP-IRT NIB KBLI'), ['spp', 'irt', 'nib', 'kbli'])
+
+    def test_tokenize_normalizes_ocr_numbers(self):
+        self.assertEqual(
+            keyword.tokenize('Rp5OO.OOO.OOO dan 0,5o/o'),
+            ['rp', '500', '000', '000', 'dan', '0', '5'],
+        )
 
     def test_bm25_search_respects_filters(self):
         chunks = [
@@ -44,6 +50,54 @@ class RetrievalTests(unittest.TestCase):
         self.assertEqual(ordered[0]['dense_score'], 0.9)
         self.assertEqual(ordered[0]['keyword_score'], 4.0)
         self.assertIn('fusion_ms', timing)
+
+    def test_diversify_limits_chunks_per_doc(self):
+        hits = [
+            {'chunk_id': 'A', 'doc_id': 'D1', 'payload': {}},
+            {'chunk_id': 'B', 'doc_id': 'D1', 'payload': {}},
+            {'chunk_id': 'C', 'doc_id': 'D2', 'payload': {}},
+            {'chunk_id': 'D', 'doc_id': 'D1', 'payload': {}},
+        ]
+        ordered = rerank.diversify(hits, 2, 1)
+        self.assertEqual([hit['chunk_id'] for hit in ordered], ['A', 'C'])
+
+    def test_document_fusion_ranks_fused_documents(self):
+        dense_hits = [
+            {'chunk_id': 'A', 'doc_id': 'D1', 'payload': {'chunk_id': 'A', 'doc_id': 'D1'},
+             'score': 0.9, 'dense_score': 0.9},
+            {'chunk_id': 'B', 'doc_id': 'D1', 'payload': {'chunk_id': 'B', 'doc_id': 'D1'},
+             'score': 0.8, 'dense_score': 0.8},
+            {'chunk_id': 'C', 'doc_id': 'D2', 'payload': {'chunk_id': 'C', 'doc_id': 'D2'},
+             'score': 0.7, 'dense_score': 0.7},
+        ]
+        keyword_hits = [
+            {'chunk_id': 'A', 'doc_id': 'D1', 'payload': {'chunk_id': 'A', 'doc_id': 'D1'},
+             'score': 5.0, 'keyword_score': 5.0},
+            {'chunk_id': 'D', 'doc_id': 'D3', 'payload': {'chunk_id': 'D', 'doc_id': 'D3'},
+             'score': 4.0, 'keyword_score': 4.0},
+        ]
+        ordered, timing = rerank.fuse_documents(dense_hits, keyword_hits, 3)
+        self.assertEqual([hit['chunk_id'] for hit in ordered], ['A', 'D', 'C'])
+        self.assertEqual(ordered[0]['retrieval_sources'], ['dense', 'keyword'])
+        self.assertEqual(ordered[0]['dense_score'], 0.9)
+        self.assertEqual(ordered[0]['keyword_score'], 5.0)
+        self.assertIn('fusion_ms', timing)
+
+    def test_document_fusion_boosts_primary_documents(self):
+        dense_hits = [
+            {'chunk_id': 'A', 'doc_id': 'D1', 'payload': {'chunk_id': 'A', 'doc_id': 'D1'},
+             'score': 1.0, 'dense_score': 1.0},
+            {'chunk_id': 'B', 'doc_id': 'D2', 'payload': {'chunk_id': 'B', 'doc_id': 'D2'},
+             'score': 0.95, 'dense_score': 0.95},
+        ]
+        documents = {
+            'D1': {'document_type': 'Dokumen Panduan/Informasi'},
+            'D2': {'document_type': 'Peraturan Pemerintah'},
+        }
+        ordered, _ = rerank.fuse_documents(
+            dense_hits, [], 2, documents=documents, primary_boost=1.1,
+        )
+        self.assertEqual([hit['doc_id'] for hit in ordered], ['D2', 'D1'])
 
     def test_metadata_domain_and_document_filters(self):
         documents = {

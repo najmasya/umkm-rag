@@ -1,0 +1,505 @@
+{
+  "dataset": "tests\\benchmark_v2.jsonl",
+  "runs": [
+    {
+      "mode": "keyword",
+      "k": 5,
+      "summary": {
+        "doc_level": {
+          "n": 5,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "mrr_at_k": 0.0,
+          "hit_at_k": 0.0
+        },
+        "chunk_level": {
+          "n": 5,
+          "precision_at_k": 0.0,
+          "recall_at_k": 0.0,
+          "mrr_at_k": 0.0,
+          "hit_at_k": 0.0
+        },
+        "by_topic": {
+          "Perpajakan UMKM": {
+            "n": 5,
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0.0,
+            "hit_at_k": 0.0
+          }
+        },
+        "by_difficulty": {
+          "easy": {
+            "n": 4,
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0.0,
+            "hit_at_k": 0.0
+          },
+          "medium": {
+            "n": 1,
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0.0,
+            "hit_at_k": 0.0
+          }
+        },
+        "by_query_type": {
+          "factoid": {
+            "n": 5,
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0.0,
+            "hit_at_k": 0.0
+          }
+        },
+        "by_agreement": {
+          "both0": {
+            "n": 1,
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0.0,
+            "hit_at_k": 0.0
+          },
+          "both1": {
+            "n": 4,
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0.0,
+            "hit_at_k": 0.0
+          }
+        },
+        "gold_level": {
+          "answerable": 5,
+          "out_of_corpus": 0
+        }
+      },
+      "abstention": {
+        "supported": false,
+        "note": "Mode keyword memakai skor BM25; threshold cosine tidak berlaku."
+      },
+      "results": [
+        {
+          "id": "Q001",
+          "question": "Berapa batas peredaran bruto (omzet) Wajib Pajak Orang Pribadi UMKM yang tidak dikenai PPh Final 0,5%?",
+          "topic": "Perpajakan UMKM",
+          "difficulty": "easy",
+          "query_type": "factoid",
+          "agreement": "both1",
+          "is_answerable": true,
+          "gold_level": "chunk",
+          "gold_quality": "ok",
+          "gold_docs": [
+            "DOC-011"
+          ],
+          "gold_chunks_count": 3,
+          "metrics_doc": {
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0.0,
+            "hit_at_k": 0
+          },
+          "metrics_chunk": {
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0,
+            "hit_at_k": 0
+          },
+          "max_dense_score": null,
+          "timing": {
+            "keyword_ms": 144.82569999745465,
+            "retrieval_ms": 3691.981299998588
+          },
+          "hits": [
+            {
+              "chunk_id": "DOC-289_C0001_1",
+              "doc_id": "DOC-289",
+              "score": 67.24250265751921,
+              "dense_score": null,
+              "keyword_score": 67.24250265751921,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-059_C0007_11",
+              "doc_id": "DOC-059",
+              "score": 64.05612603574568,
+              "dense_score": null,
+              "keyword_score": 64.05612603574568,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-288_C0001_1",
+              "doc_id": "DOC-288",
+              "score": 63.745310585731936,
+              "dense_score": null,
+              "keyword_score": 63.745310585731936,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-076_C0002_5",
+              "doc_id": "DOC-076",
+              "score": 61.83629030949468,
+              "dense_score": null,
+              "keyword_score": 61.83629030949468,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-059_C0007_4",
+              "doc_id": "DOC-059",
+              "score": 60.61551489758641,
+              "dense_score": null,
+              "keyword_score": 60.61551489758641,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q002",
+          "question": "Berapa lama jangka waktu maksimal pengenaan tarif PPh Final 0,5% bagi Wajib Pajak Badan berbentuk PT Perseroan Terbatas?",
+          "topic": "Perpajakan UMKM",
+          "difficulty": "easy",
+          "query_type": "factoid",
+          "agreement": "both1",
+          "is_answerable": true,
+          "gold_level": "chunk",
+          "gold_quality": "ok",
+          "gold_docs": [
+            "DOC-011"
+          ],
+          "gold_chunks_count": 3,
+          "metrics_doc": {
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0.0,
+            "hit_at_k": 0
+          },
+          "metrics_chunk": {
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0,
+            "hit_at_k": 0
+          },
+          "max_dense_score": null,
+          "timing": {
+            "keyword_ms": 164.11410000000615,
+            "retrieval_ms": 164.16770000068936
+          },
+          "hits": [
+            {
+              "chunk_id": "DOC-076_C0002_7",
+              "doc_id": "DOC-076",
+              "score": 58.21560318000306,
+              "dense_score": null,
+              "keyword_score": 58.21560318000306,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-059_C0006_9",
+              "doc_id": "DOC-059",
+              "score": 56.2515108058191,
+              "dense_score": null,
+              "keyword_score": 56.2515108058191,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-063_C0007",
+              "doc_id": "DOC-063",
+              "score": 55.50883814402669,
+              "dense_score": null,
+              "keyword_score": 55.50883814402669,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-061_C0001_1",
+              "doc_id": "DOC-061",
+              "score": 54.594121394602645,
+              "dense_score": null,
+              "keyword_score": 54.594121394602645,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-076_C0002_3",
+              "doc_id": "DOC-076",
+              "score": 52.49965787565745,
+              "dense_score": null,
+              "keyword_score": 52.49965787565745,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q003",
+          "question": "Berapa jangka waktu maksimal pemanfaatan PPh Final 0,5% untuk Wajib Pajak Koperasi, CV, atau Firma?",
+          "topic": "Perpajakan UMKM",
+          "difficulty": "easy",
+          "query_type": "factoid",
+          "agreement": "both0",
+          "is_answerable": true,
+          "gold_level": "chunk",
+          "gold_quality": "ok",
+          "gold_docs": [
+            "DOC-011"
+          ],
+          "gold_chunks_count": 3,
+          "metrics_doc": {
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0.0,
+            "hit_at_k": 0
+          },
+          "metrics_chunk": {
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0,
+            "hit_at_k": 0
+          },
+          "max_dense_score": null,
+          "timing": {
+            "keyword_ms": 132.63039999947068,
+            "retrieval_ms": 132.6727999985451
+          },
+          "hits": [
+            {
+              "chunk_id": "DOC-059_C0006_9",
+              "doc_id": "DOC-059",
+              "score": 56.19328554148434,
+              "dense_score": null,
+              "keyword_score": 56.19328554148434,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-076_C0002_7",
+              "doc_id": "DOC-076",
+              "score": 55.20146417988147,
+              "dense_score": null,
+              "keyword_score": 55.20146417988147,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-059_C0007_8",
+              "doc_id": "DOC-059",
+              "score": 54.90041587172354,
+              "dense_score": null,
+              "keyword_score": 54.90041587172354,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-288_C0001_1",
+              "doc_id": "DOC-288",
+              "score": 48.22021213802717,
+              "dense_score": null,
+              "keyword_score": 48.22021213802717,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-061_C0001_1",
+              "doc_id": "DOC-061",
+              "score": 47.39148514220963,
+              "dense_score": null,
+              "keyword_score": 47.39148514220963,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q004",
+          "question": "Kapan batas waktu penyampaian Surat Pemberitahuan Tahunan (SPT) Pajak Penghasilan untuk Wajib Pajak Orang Pribadi?",
+          "topic": "Perpajakan UMKM",
+          "difficulty": "easy",
+          "query_type": "factoid",
+          "agreement": "both1",
+          "is_answerable": true,
+          "gold_level": "chunk",
+          "gold_quality": "ok",
+          "gold_docs": [
+            "DOC-018"
+          ],
+          "gold_chunks_count": 2,
+          "metrics_doc": {
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0.0,
+            "hit_at_k": 0
+          },
+          "metrics_chunk": {
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0,
+            "hit_at_k": 0
+          },
+          "max_dense_score": null,
+          "timing": {
+            "keyword_ms": 121.54319999899599,
+            "retrieval_ms": 121.57360000128392
+          },
+          "hits": [
+            {
+              "chunk_id": "DOC-029_C0031_6",
+              "doc_id": "DOC-029",
+              "score": 50.52745936950056,
+              "dense_score": null,
+              "keyword_score": 50.52745936950056,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-029_C0031_12",
+              "doc_id": "DOC-029",
+              "score": 50.51179794057715,
+              "dense_score": null,
+              "keyword_score": 50.51179794057715,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-029_C0007",
+              "doc_id": "DOC-029",
+              "score": 50.43710446244365,
+              "dense_score": null,
+              "keyword_score": 50.43710446244365,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-029_C0008_1",
+              "doc_id": "DOC-029",
+              "score": 50.113800249610414,
+              "dense_score": null,
+              "keyword_score": 50.113800249610414,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-037_C0002_229",
+              "doc_id": "DOC-037",
+              "score": 49.71879911165082,
+              "dense_score": null,
+              "keyword_score": 49.71879911165082,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Q005",
+          "question": "Bagaimana batas peredaran bruto maksimal agar pelaku usaha mikro dan kecil berhak menggunakan Norma Penghitungan Penghasilan Neto (NPPN)?",
+          "topic": "Perpajakan UMKM",
+          "difficulty": "medium",
+          "query_type": "factoid",
+          "agreement": "both1",
+          "is_answerable": true,
+          "gold_level": "chunk",
+          "gold_quality": "ok",
+          "gold_docs": [
+            "DOC-034"
+          ],
+          "gold_chunks_count": 2,
+          "metrics_doc": {
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0.0,
+            "hit_at_k": 0
+          },
+          "metrics_chunk": {
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "mrr_at_k": 0,
+            "hit_at_k": 0
+          },
+          "max_dense_score": null,
+          "timing": {
+            "keyword_ms": 197.59610000255634,
+            "retrieval_ms": 197.6448999994318
+          },
+          "hits": [
+            {
+              "chunk_id": "DOC-037_C0002_313",
+              "doc_id": "DOC-037",
+              "score": 58.906848107475696,
+              "dense_score": null,
+              "keyword_score": 58.906848107475696,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-032_C0001_328",
+              "doc_id": "DOC-032",
+              "score": 58.12732838577173,
+              "dense_score": null,
+              "keyword_score": 58.12732838577173,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-019_C0070_34",
+              "doc_id": "DOC-019",
+              "score": 53.054449516831724,
+              "dense_score": null,
+              "keyword_score": 53.054449516831724,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-037_C0002_305",
+              "doc_id": "DOC-037",
+              "score": 52.0012168903536,
+              "dense_score": null,
+              "keyword_score": 52.0012168903536,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            },
+            {
+              "chunk_id": "DOC-032_C0001_320",
+              "doc_id": "DOC-032",
+              "score": 51.75153745470886,
+              "dense_score": null,
+              "keyword_score": 51.75153745470886,
+              "retrieval_sources": [
+                "keyword"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

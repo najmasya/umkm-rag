@@ -100,7 +100,7 @@ Tambahan Lembaran Negara Republik Indonesia Nomor
 dengan Undang-Undang Nomor 6 Tahun 2023 tentang
 Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja
 menjadi Undang-Undang (Lembaran Negara Republik
-Indonesia Tahun 2023 Nomor 41, Tambahan Lembaran
+Indonesia Tahun 2023 Nomor 41, Tambahan Lembaran
 Negara Republik Indonesia Nomor 6856);
 2.
 Undang-Undang Nomor 7 Tahun 1983 tentang Pajak
@@ -144,7 +144,7 @@ Peraturan Menteri Keuangan Nomor 124 Tahun 2024
 tentang Organisasi dan Tata Kerja Kementerian
 Keuangan (Berita Negara Republik Indonesia Tahun
 2024
-Nomor 1063)
+Nomor 1063)
 sebagaimana
 diubah
 dengan

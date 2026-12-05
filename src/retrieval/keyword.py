@@ -8,10 +8,26 @@ from rank_bm25 import BM25Okapi
 from src.retrieval.types import make_hit
 
 TOKEN = re.compile(r'[a-z0-9]+')
+NUMERIC = re.compile(r'[\dOoIl][\dOoIl.,]*')
+PERCENT = re.compile(r'o\s*/\s*o', re.I)
+SPLIT = re.compile(r'(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])')
+
+
+def _fix_numeric(match):
+    token = match.group(0)
+    if not any(character.isdigit() for character in token):
+        return token
+    return token.replace('O', '0').replace('o', '0').replace('I', '1').replace('l', '1')
+
+
+def normalize(text):
+    text = PERCENT.sub('%', str(text or '').casefold())
+    text = NUMERIC.sub(_fix_numeric, text)
+    return SPLIT.sub(' ', text)
 
 
 def tokenize(text):
-    return TOKEN.findall(str(text or '').casefold())
+    return TOKEN.findall(normalize(text))
 
 
 class BM25Index:

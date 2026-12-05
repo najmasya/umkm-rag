@@ -229,26 +229,43 @@ def retrieve(settings, model, question, args):
     min_score = getattr(args, 'min_score', None)
     url = collection_url(settings)
     chunk_filter = lambda chunk: filters.chunk_matches(args, chunk)
+    max_per_doc = max(1, int(options.get('max_chunks_per_doc', 1) or 1))
+    multiplier = int(options.get('candidate_multiplier', 10))
+    minimum = int(options.get('candidate_min', 100))
+    candidates = max(k * multiplier, minimum)
     if mode == 'dense':
-        hits, timing = dense.search(model, question, k, http, url, query_filter, min_score)
+        hits, timing = dense.search(model, question, candidates, http, url, query_filter, min_score)
+        hits = rerank.diversify(hits, k, max_per_doc)
     elif mode == 'keyword':
-        hits, timing = bm25_index().search(question, k, allowed_doc_ids, chunk_filter)
+        hits, timing = bm25_index().search(question, candidates, allowed_doc_ids, chunk_filter)
+        hits = rerank.diversify(hits, k, max_per_doc)
     else:
-        multiplier = int(options.get('candidate_multiplier', 4))
-        minimum = int(options.get('candidate_min', 20))
-        candidates = max(k * multiplier, minimum)
         dense_hits, dense_timing = dense.search(
             model, question, candidates, http, url, query_filter, min_score,
         )
         keyword_hits, keyword_timing = bm25_index().search(
             question, candidates, allowed_doc_ids, chunk_filter,
         )
-        hits, fusion_timing = hybrid.reciprocal_rank_fusion(
-            dense_hits, keyword_hits, k,
-            rrf_k=float(options.get('rrf_k', 60)),
-            dense_weight=float(options.get('dense_weight', 1.0)),
-            keyword_weight=float(options.get('keyword_weight', 1.0)),
-        )
+        fusion = str(options.get('fusion', 'doc')).casefold()
+        if fusion == 'rrf':
+            hits, fusion_timing = hybrid.reciprocal_rank_fusion(
+                dense_hits, keyword_hits, k,
+                rrf_k=float(options.get('rrf_k', 60)),
+                dense_weight=float(options.get('dense_weight', 1.0)),
+                keyword_weight=float(options.get('keyword_weight', 1.0)),
+            )
+        elif fusion == 'doc':
+            hits, fusion_timing = rerank.fuse_documents(
+                dense_hits, keyword_hits, k,
+                dense_weight=float(options.get('dense_weight', 1.0)),
+                keyword_weight=float(options.get('keyword_weight', 1.0)),
+                aggregation=str(options.get('doc_aggregation', 'sum2')).casefold(),
+                documents=metadata.load_documents(),
+                primary_boost=float(options.get('primary_doc_boost', 1.0)),
+                max_per_doc=max_per_doc,
+            )
+        else:
+            raise ValueError(f'Metode fusi tidak dikenal: {fusion}')
         timing = {**dense_timing, **keyword_timing, **fusion_timing}
 
     documents = metadata.load_documents()
