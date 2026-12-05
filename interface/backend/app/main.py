@@ -63,7 +63,7 @@ class RunRequest(BaseModel):
     ref: str
     parent: Optional[Literal['B4', 'B5']] = None
     overrides: dict = {}
-    split: Literal['dev', 'test'] = 'dev'
+    split: Literal['train', 'dev', 'test'] = 'dev'
     limit: Optional[int] = Field(None, ge=1, le=100)
     repeats: int = Field(3, ge=1, le=5)
     stage: Literal['retrieval', 'full'] = 'retrieval'

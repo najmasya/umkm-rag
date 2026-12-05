@@ -25,11 +25,11 @@ export default function Benchmark() {
 
   return (
     <>
-      <PageHead title="Benchmark & Split" desc="100 instance benchmark v2 dengan split deterministik dev:test ≈ 30:70. Hash SHA-256 manifest dicatat saat test di-lock; run test hanya boleh setelah lock." />
+      <PageHead title="Benchmark & Split" desc="100 instance benchmark v2 dengan stratified split deterministik test:train:dev = 70:15:15 (merata untuk unanswerable & topik). Hash SHA-256 manifest dicatat saat test di-lock; run test hanya boleh setelah lock." />
       {st && (
         <div className="grid-3" style={{ marginBottom: 16 }}>
           <div className="card"><div className="small muted">Instance</div><div className="stat-big">{stats?.total ?? '…'}</div><div className="small muted">{stats?.answerable} answerable · {stats ? stats.total - stats.answerable : ''} unanswerable · {stats?.with_gold_chunks} dengan gold chunk</div></div>
-          <div className="card"><div className="small muted">Split</div><div className="stat-big">{stats?.by_split?.dev ?? 0} / {stats?.by_split?.test ?? 0}</div><div className="small muted">dev / test (belum ada train: few-shot & LoRA butuh dataset terpisah)</div></div>
+          <div className="card"><div className="small muted">Split (test / train / dev)</div><div className="stat-big">{stats?.by_split?.test ?? 0} / {stats?.by_split?.train ?? 0} / {stats?.by_split?.dev ?? 0}</div><div className="small muted">stratified 70:15:15 · unanswerable {stats?.by_split_detail?.test?.unanswerable ?? 0}/{stats?.by_split_detail?.train?.unanswerable ?? 0}/{stats?.by_split_detail?.dev?.unanswerable ?? 0}</div></div>
           <div className="card stack">
             <div className="small muted">Status lock test</div>
             {st.locked ? (
@@ -53,7 +53,7 @@ export default function Benchmark() {
       <div className="card stack">
         <div className="row">
           <input style={{ width: 260 }} placeholder="Cari id / pertanyaan…" value={q} onChange={(e) => setQ(e.target.value)} />
-          <select style={{ width: 130 }} value={split} onChange={(e) => setSplit(e.target.value)}><option value="">semua split</option><option value="dev">dev</option><option value="test">test</option></select>
+          <select style={{ width: 145 }} value={split} onChange={(e) => setSplit(e.target.value)}><option value="">semua split</option><option value="test">test (70)</option><option value="train">train (15)</option><option value="dev">dev (15)</option></select>
           <select style={{ width: 190 }} value={slice} onChange={(e) => setSlice(e.target.value)}>
             <option value="">semua slice</option>
             {stats && Object.entries(stats.by_slice).map(([k, v]) => <option key={k} value={k}>{k} ({String(v)})</option>)}
@@ -69,7 +69,7 @@ export default function Benchmark() {
                   <tr key={r.id} className="clickable" onClick={() => setOpen(open === r.id ? null : r.id)}>
                     <td className="mono">{r.id}</td><td style={{ maxWidth: 520 }}>{r.question}</td>
                     <td><Chip tone={r.slice === 'no-evidence' ? 'warn' : 'blue'}>{r.slice}</Chip></td><td>{r.difficulty}</td>
-                    <td><Chip tone={r.split === 'test' ? 'bad' : 'green'}>{r.split}</Chip></td>
+                    <td><Chip tone={r.split === 'test' ? 'bad' : r.split === 'train' ? 'blue' : 'green'}>{r.split}</Chip></td>
                     <td className="small">{r.gold_docs.length} doc · {r.gold_chunks.length} chunk</td>
                   </tr>
                   {open === r.id && (

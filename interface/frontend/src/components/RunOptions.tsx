@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Banner } from './ui'
 
 export interface RunOpts {
-  split: 'dev' | 'test'
+  split: 'train' | 'dev' | 'test'
   limit: number
   repeats: number
   stage: 'retrieval' | 'full'
@@ -11,7 +11,7 @@ export interface RunOpts {
   note: string
 }
 
-export const defaultOpts: RunOpts = { split: 'dev', limit: 20, repeats: 3, stage: 'retrieval', run_mode: 'live', seed: 42, note: '' }
+export const defaultOpts: RunOpts = { split: 'dev', limit: 15, repeats: 3, stage: 'retrieval', run_mode: 'live', seed: 42, note: '' }
 
 export function useRunOpts() {
   return useState<RunOpts>(defaultOpts)
@@ -19,13 +19,19 @@ export function useRunOpts() {
 
 export function RunOptions({ value, onChange }: { value: RunOpts; onChange: (v: RunOpts) => void }) {
   const set = <K extends keyof RunOpts>(k: K, v: RunOpts[K]) => onChange({ ...value, [k]: v })
+  const onSplitChange = (next: RunOpts['split']) => {
+    const defaultSize = next === 'test' ? 70 : 15
+    const nextLimit = [15, 20, 30, 70].includes(value.limit) ? defaultSize : value.limit
+    onChange({ ...value, split: next, limit: nextLimit })
+  }
   return (
     <div className="stack">
       <div className="grid-3">
         <label className="field">Split
-          <select value={value.split} onChange={(e) => set('split', e.target.value as any)}>
-            <option value="dev">dev (boleh tuning)</option>
-            <option value="test">test (locked)</option>
+          <select value={value.split} onChange={(e) => onSplitChange(e.target.value as RunOpts['split'])}>
+            <option value="dev">dev (15 — boleh tuning)</option>
+            <option value="train">train (15 — cek fit/prompt)</option>
+            <option value="test">test (70 — locked)</option>
           </select>
         </label>
         <label className="field">Jumlah instance

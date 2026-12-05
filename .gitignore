@@ -20,3 +20,10 @@ interface/frontend/dist/
 interface/backend/data/logs/
 interface/backend/data/runs/
 interface/backend/smoke.log
+
+# Large LoRA / GGUF binary artifacts (keep JSON logs & loss_curve.png trackable)
+training/artifacts/*.gguf
+training/artifacts/*.zip
+training/artifacts/merged_fp16/
+training/artifacts/checkpoints/
+

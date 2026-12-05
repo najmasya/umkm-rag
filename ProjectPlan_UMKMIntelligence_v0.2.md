@@ -283,7 +283,7 @@ Setiap instance menyimpan: `instance_id`, klaim/pertanyaan, domain, slice, `as_o
 - Lakukan **dedup dan near-dup checks** antar-split (instance dan klaim) agar tidak terjadi kebocoran.
 - Pisahkan split berdasarkan klaim/dokumen sumber bila perlu, bukan hanya acak, agar test tidak menjadi parafrase train.
 
-**Catatan keputusan (perlu disepakati hari pertama):** 100 instance adalah minimum untuk benchmark utama. Karena train (few-shot dan LoRA) dan dev juga memerlukan data, usulan: benchmark inti ≥ 100 instance dengan pembagian dev:test sekitar 30:70, ditambah **dataset training LoRA terpisah** (usulan ≥ 150–300 contoh yang diturunkan dari corpus berizin dan divalidasi manusia, tanpa overlap klaim/dokumen-jawaban dengan test). Jumlah akhir dicatat di ADR.
+**Catatan keputusan (disepakati):** 100 instance pada `tests/benchmark_v2.jsonl` dibagi secara **stratified deterministik `70 : 15 : 15` (`test`: 70, `train`: 15, `dev`: 15)** agar soal *unanswerable* (`no-evidence` = 8:2:2), *out-of-corpus* (12:3:3), serta ke-7 topik UMKM tersebar merata di ketiga split. Untuk `B5` (LoRA/QLoRA), 15 instance `train` dan 15 instance `dev` diperkaya klaim sintetis dari korpus berizin (`lora_train.jsonl` = 252 contoh, `lora_val.jsonl` = 58 contoh) dengan 0% overlap terhadap 70 instance `locked test`.
 
 ## 6.3 Qrels
 
