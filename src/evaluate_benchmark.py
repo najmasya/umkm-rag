@@ -156,8 +156,8 @@ def run_evaluation(settings, model, dataset, mode, k, limit=None):
             'topic': row.get('topic'),
             'difficulty': row.get('difficulty'),
             'query_type': row.get('query_type'),
-            'agreement': row.get('agreement'),
             'is_answerable': row.get('is_answerable'),
+            'relevant_final': row.get('relevant_final'),
             'gold_level': row.get('gold_level'),
             'gold_quality': row.get('gold_quality'),
             'gold_docs': row.get('gold_docs', []),
@@ -185,7 +185,6 @@ def run_evaluation(settings, model, dataset, mode, k, limit=None):
         'by_topic': grouped_summary(answerable, 'topic', 'metrics_doc'),
         'by_difficulty': grouped_summary(answerable, 'difficulty', 'metrics_doc'),
         'by_query_type': grouped_summary(answerable, 'query_type', 'metrics_doc'),
-        'by_agreement': grouped_summary(answerable, 'agreement', 'metrics_doc'),
         'gold_level': {
             'answerable': len(answerable),
             'out_of_corpus': len(results) - len(answerable),

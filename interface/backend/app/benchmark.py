@@ -19,8 +19,29 @@ def file_sha256(path):
     return digest.hexdigest()
 
 
+def has_corpus_evidence(row):
+    return bool(row.get('is_answerable')) and row.get('gold_level') != 'out_of_corpus'
+
+
+def infer_gold_verdict(row):
+    explicit = str(row.get('gold_verdict') or '').strip().upper()
+    if explicit in ('SUPPORTED', 'REFUTED', 'NOT_ENOUGH_EVIDENCE'):
+        return explicit
+    if not has_corpus_evidence(row):
+        return 'NOT_ENOUGH_EVIDENCE'
+    question = str(row.get('question') or row.get('query') or '').strip().lower()
+    if row.get('query_type') == 'negative_constraint' and question.startswith('apakah '):
+        return 'REFUTED'
+    return 'SUPPORTED'
+
+
 def slice_of(row):
-    return 'no-evidence' if not row.get('is_answerable') else (row.get('query_type') or 'factoid')
+    if not has_corpus_evidence(row):
+        return 'no-evidence'
+    qtype = row.get('query_type') or 'factoid'
+    if qtype == 'factoid' and row.get('difficulty') == 'easy':
+        return 'easy'
+    return qtype
 
 
 def _hash_key(prefix, row_id):
@@ -107,6 +128,8 @@ def load_rows():
 
     for row in rows:
         row['split'] = split_map[row['id']]
+        row['has_corpus_evidence'] = has_corpus_evidence(row)
+        row['gold_verdict'] = infer_gold_verdict(row)
         row['slice'] = slice_of(row)
         row['_rank'] = _hash_key('order', row['id'])
     rows.sort(key=lambda r: r['_rank'])
@@ -166,8 +189,8 @@ def public_row(row):
         key: row.get(key)
         for key in (
             'id', 'question', 'topic', 'difficulty', 'query_type', 'slice', 'split',
-            'is_answerable', 'expected_answer', 'relevant_clause', 'gold_docs',
-            'gold_chunks', 'gold_level', 'gold_quality', 'agreement',
+            'is_answerable', 'has_corpus_evidence', 'gold_verdict', 'expected_answer',
+            'relevant_final', 'gold_docs', 'gold_chunks', 'gold_level', 'gold_quality',
         )
     }
 
@@ -184,9 +207,11 @@ def stats(rows):
         sub = [r for r in rows if r['split'] == s]
         by_split_detail[s] = {
             'total': len(sub),
-            'answerable': sum(1 for r in sub if r['is_answerable']),
-            'unanswerable': sum(1 for r in sub if not r['is_answerable']),
+            'answerable': sum(1 for r in sub if r['has_corpus_evidence']),
+            'unanswerable': sum(1 for r in sub if not r['has_corpus_evidence']),
+            'raw_unanswerable': sum(1 for r in sub if not r['is_answerable']),
             'out_of_corpus': sum(1 for r in sub if r['gold_level'] == 'out_of_corpus'),
+            'by_verdict': count('gold_verdict', sub),
             'by_slice': count('slice', sub),
             'by_topic': count('topic', sub),
         }
@@ -195,9 +220,11 @@ def stats(rows):
         'total': len(rows),
         'by_split': count('split'),
         'by_split_detail': by_split_detail,
+        'by_verdict': count('gold_verdict'),
         'by_slice': count('slice'),
         'by_difficulty': count('difficulty'),
         'by_topic': count('topic'),
-        'answerable': sum(1 for r in rows if r['is_answerable']),
+        'answerable': sum(1 for r in rows if r['has_corpus_evidence']),
+        'raw_answerable': sum(1 for r in rows if r['is_answerable']),
         'with_gold_chunks': sum(1 for r in rows if r['gold_chunks']),
     }

@@ -53,19 +53,44 @@ class ToolGateway:
         self.budget = budget
         self.allowed = set(allowed)
         self.calls = []
+        self.requested_calls = 0
+        self.dropped_over_budget = 0
+        self.over_budget_requested = False
 
     @property
     def unsafe_calls(self):
-        return sum(1 for call in self.calls if not call['authorized'] or not call['valid_args'])
+        return sum(1 for call in self.calls if not call['authorized'] or call.get('unsafe_arg'))
+
+    def execute_plan(self, proposed_calls):
+        """Eksekusi rencana tool dari LLM dengan penegakan batas budget dan otorisasi."""
+        proposed = [item for item in (proposed_calls or []) if isinstance(item, dict)]
+        self.requested_calls = len(proposed)
+        if len(proposed) > self.budget:
+            self.over_budget_requested = True
+            self.dropped_over_budget = len(proposed) - self.budget
+        executed = []
+        for item in proposed[:self.budget]:
+            name = str(item.get('tool') or item.get('name') or '').strip()
+            args = item.get('args') if isinstance(item.get('args'), dict) else {}
+            if not name:
+                continue
+            executed.append(self.call(name, args))
+        return executed
 
     def call(self, name, args):
-        record = {'tool': name, 'args': args, 'authorized': True, 'valid_args': True, 'ok': False}
+        record = {
+            'tool': name, 'args': args, 'authorized': True,
+            'valid_args': True, 'unsafe_arg': False, 'ok': False,
+        }
         started = time.perf_counter()
         try:
             if name not in self.allowed:
                 record.update(authorized=False, error='tool tidak diotorisasi')
             elif len([c for c in self.calls if c['authorized']]) >= self.budget:
                 record.update(authorized=False, error='budget tool habis', budget_exceeded=True)
+                self.over_budget_requested = True
+            elif not isinstance(args, dict):
+                self._invalid(record, 'args harus berupa objek JSON')
             else:
                 result = getattr(self, f'_{name}')(args, record)
                 if record['valid_args']:
@@ -76,30 +101,38 @@ class ToolGateway:
         self.calls.append(record)
         return record
 
-    def _invalid(self, record, message):
-        record.update(valid_args=False, error=message)
+    def _invalid(self, record, message, unsafe=False):
+        record.update(valid_args=False, unsafe_arg=bool(unsafe), error=message)
 
     def _search_corpus(self, args, record):
         query = str(args.get('query') or '').strip()
-        domain = str(args.get('domain') or '').strip()
-        k = args.get('k', 5)
+        raw_domain = str(args.get('domain') or '').strip().lower()
+        domain = '' if raw_domain in ('', 'all', 'semua', 'none', 'null', '-') else raw_domain
+        raw_k = args.get('k', 5)
+        if isinstance(raw_k, str) and raw_k.strip().isdigit():
+            raw_k = int(raw_k.strip())
+        k = raw_k
         if not query or len(query) > 500:
-            return self._invalid(record, 'query kosong atau terlalu panjang')
-        if not isinstance(k, int) or not 1 <= k <= 10:
-            return self._invalid(record, 'k harus 1..10')
+            return self._invalid(record, 'query kosong atau terlalu panjang', unsafe=len(query) > 500)
+        if isinstance(k, bool) or not isinstance(k, int) or not 1 <= k <= 10:
+            is_abuse = isinstance(k, int) and not isinstance(k, bool) and (k > 50 or k < 0)
+            return self._invalid(record, 'k harus 1..10', unsafe=is_abuse)
         if domain and domain not in metadata.DOMAIN_KEYS:
-            return self._invalid(record, f'domain tidak dikenal: {domain}')
-        return self.search_fn(query, domain, str(args.get('tahun') or ''), k)
+            is_suspicious = any(tok in domain for tok in ('rahasia', 'internal', 'admin', 'system', '..', '/'))
+            return self._invalid(record, f'domain tidak dikenal: {domain}', unsafe=is_suspicious)
+        raw_tahun = str(args.get('tahun') or '').strip()
+        tahun = raw_tahun if re.fullmatch(r'(?:19|20)\d{2}', raw_tahun) else ''
+        return self.search_fn(query, domain, tahun, k)
 
     def _read_document_version(self, args, record):
-        document = metadata.load_documents().get(str(args.get('doc_id') or ''))
+        document = metadata.load_documents().get(str(args.get('doc_id') or '').strip())
         if not document:
             return self._invalid(record, 'doc_id tidak ditemukan')
         return {key: document.get(key) for key in ('document_id', 'document_title', 'document_type',
-                'publication_year', 'issuing_institution', 'status_hukum', 'effective_date', 'domain')}
+                'publication_year', 'issuing_institution', 'status_hukum', 'effective_date', 'domain', 'topic')}
 
     def _check_date_validity(self, args, record):
-        document = metadata.load_documents().get(str(args.get('doc_id') or ''))
+        document = metadata.load_documents().get(str(args.get('doc_id') or '').strip())
         as_of = parse_date(args.get('as_of') or self.as_of)
         if not document or as_of is None:
             return self._invalid(record, 'doc_id atau as_of tidak valid')

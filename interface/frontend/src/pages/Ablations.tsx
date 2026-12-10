@@ -11,7 +11,7 @@ function AblationCard({ a, opts, runs, onChanged }: { a: AblationDef; opts: any;
   const [msg, setMsg] = useState('')
   const [busy, setBusy] = useState(false)
   const [open, setOpen] = useState(false)
-  const [metric, setMetric] = useState<'doc_recall@10' | 'chunk_recall@10' | 'chunk_ndcg@10' | 'latency_mean_ms'>('doc_recall@10')
+  const [metric, setMetric] = useState<'doc_recall@10' | 'chunk_recall@10' | 'chunk_ndcg@10' | 'passage_recall' | 'macro_f1' | 'groundedness' | 'unsupported_claim_rate' | 'tool_correctness' | 'context_tokens_used' | 'latency_mean_ms'>('doc_recall@10')
   const dirty = text !== a.hypothesis.text
   const runnable = a.variants.filter((v) => v.issues.length === 0)
 
@@ -81,10 +81,16 @@ function AblationCard({ a, opts, runs, onChanged }: { a: AblationDef; opts: any;
         <div className="stack" style={{ gap: 6, paddingTop: 6 }}>
           <div className="row" style={{ justifyContent: 'space-between' }}>
             <span className="small muted">Perbandingan {a.id} (run terbaru per varian)</span>
-            <select style={{ width: 190 }} value={metric} onChange={(e) => setMetric(e.target.value as any)}>
+            <select style={{ width: 220 }} value={metric} onChange={(e) => setMetric(e.target.value as any)}>
               <option value="doc_recall@10">Doc Recall@10</option>
               <option value="chunk_recall@10">Chunk Recall@10</option>
               <option value="chunk_ndcg@10">Chunk nDCG@10</option>
+              <option value="passage_recall">Passage Recall (konteks)</option>
+              <option value="macro_f1">Macro-F1 Verdict</option>
+              <option value="groundedness">Groundedness</option>
+              <option value="unsupported_claim_rate">Unsupported Claims</option>
+              <option value="tool_correctness">Tool Correctness (B6/A5)</option>
+              <option value="context_tokens_used">Panjang Konteks (token)</option>
               <option value="latency_mean_ms">Latensi rata-rata (ms)</option>
             </select>
           </div>
@@ -95,7 +101,7 @@ function AblationCard({ a, opts, runs, onChanged }: { a: AblationDef; opts: any;
               <div className="bar-row" key={v.id}>
                 <span><b>{v.label}</b></span>
                 <div className="bar"><div style={{ width: `${(val / maxVal) * 100}%` }} /></div>
-                <span className="mono">{metric === 'latency_mean_ms' ? `${val.toFixed(0)} ms` : metric === 'chunk_ndcg@10' ? num(stat?.mean) : pct(stat?.mean)}</span>
+                <span className="mono">{metric === 'latency_mean_ms' ? `${val.toFixed(0)} ms` : metric === 'context_tokens_used' ? `${val.toFixed(0)} tok` : (metric === 'chunk_ndcg@10' || metric === 'macro_f1') ? num(stat?.mean) : pct(stat?.mean)}</span>
               </div>
             )
           })}

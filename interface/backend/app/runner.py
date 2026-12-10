@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 
 from . import benchmark, catalog, metrics, settings
 from .pipelines import ENGINE, PROMPTS, Unavailable, versions
-from src.retrieval import metadata
+from src.retrieval import chunking, metadata
 
 _EXECUTOR = ThreadPoolExecutor(max_workers=1)
 _STATE = {}          # run_id -> {'status', 'done', 'total', 'cancel', 'error'}
@@ -16,7 +16,12 @@ _LOCK = threading.Lock()
 
 
 def doc_of(chunk_id):
-    return chunk_id.rsplit('_C', 1)[0] if chunk_id and '_C' in chunk_id else chunk_id
+    if not chunk_id:
+        return chunk_id
+    for sep in ('_FX', '_C'):
+        if sep in chunk_id:
+            return chunk_id.split(sep, 1)[0]
+    return chunk_id
 
 
 def _write(path, value):
@@ -93,8 +98,10 @@ def start(request):
         'n_instances': len(rows), 'repeats': repeats, 'seeds': [seed + i for i in range(repeats)], 'stage': request.get('stage', 'retrieval'),
         'mode': mode, 'demo': mode == 'demo', 'valid_for_reporting': mode == 'live' and (split != 'test' or lock['locked']),
         'split_hashes': lock['current'], 'split_locked': lock['locked'], 'versions': versions(),
+        'chunking_index': chunking.index_stats(spec['chunking']),
         'prompt_registry': {k: {'version': p['version'], 'sha256': p['sha256']} for k, p in PROMPTS.items()},
-        'sampling': {'temperature': 0, 'seed_base': seed}, 'note': request.get('note', ''),
+        'sampling': {'temperature': settings.TEMPERATURE, 'top_p': settings.TOP_P, 'seed_base': seed},
+        'note': request.get('note', ''),
     }
     path = settings.RUNS_DIR / run_id
     path.mkdir(parents=True, exist_ok=True)
@@ -130,8 +137,9 @@ def _execute(run_id, manifest, spec, rows):
                               'topic': row['topic'], 'difficulty': row['difficulty'], 'is_answerable': row['is_answerable'],
                               'error': error}
                     if result:
-                        item = metrics.item_metrics(row, result, doc_of)
-                        item.update(metrics.retrieval_metrics(row, result['retrieved_chunk_ids'], doc_of))
+                        base_fn = lambda cid: chunking.base_chunks_of(cid, spec['chunking'])
+                        item = metrics.item_metrics(row, result, doc_of, base_chunks_of=base_fn)
+                        item.update(metrics.retrieval_metrics(row, result['retrieved_chunk_ids'], doc_of, base_chunks_of=base_fn))
                         record.update({'metrics': item, 'retrieved_chunk_ids': result['retrieved_chunk_ids'][:10],
                                        'context_chunk_ids': result['context_chunk_ids'], 'fallbacks': result['fallbacks'],
                                        'verdict': result['contract']['final_verdict'],

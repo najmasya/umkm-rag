@@ -74,7 +74,7 @@ export default function Benchmark() {
                   </tr>
                   {open === r.id && (
                     <tr key={r.id + 'x'}><td colSpan={6} style={{ background: '#f9fbfc' }}>
-                      <dl className="kv"><dt>Jawaban acuan</dt><dd>{r.expected_answer}</dd><dt>Klausul</dt><dd>{r.relevant_clause}</dd><dt>Gold docs</dt><dd className="mono">{r.gold_docs.join(', ') || '—'}</dd><dt>Gold chunks</dt><dd className="mono">{r.gold_chunks.join(', ') || '—'}</dd><dt>Kualitas gold</dt><dd>{r.gold_level} · {r.gold_quality} · agreement {r.agreement}</dd></dl>
+                      <dl className="kv"><dt>Jawaban acuan</dt><dd>{r.expected_answer}</dd><dt>Rujukan final</dt><dd>{r.relevant_final || '—'}</dd><dt>Verdict acuan</dt><dd><Chip tone={r.gold_verdict === 'SUPPORTED' ? 'green' : r.gold_verdict === 'REFUTED' ? 'bad' : 'warn'} mono>{r.gold_verdict}</Chip></dd><dt>Gold docs</dt><dd className="mono">{r.gold_docs.join(', ') || '—'}</dd><dt>Gold chunks</dt><dd className="mono">{r.gold_chunks.join(', ') || '—'}</dd><dt>Kualitas gold</dt><dd>{r.gold_level} · {r.gold_quality}</dd></dl>
                     </td></tr>
                   )}
                 </>

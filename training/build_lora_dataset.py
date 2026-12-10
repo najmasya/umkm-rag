@@ -335,7 +335,7 @@ def build_benchmark_anchor_examples(
             category = 'benchmark_unanswerable' if not row.get('is_answerable') else 'benchmark_out_of_corpus'
         else:
             ref_tokens = tokens_for_similarity(
-                f"{row.get('expected_answer', '')} {row.get('relevant_clause', '')} {question}"
+                f"{row.get('expected_answer', '')} {row.get('relevant_final') or row.get('relevant_clause', '')} {question}"
             )
             gold_cids = [cid for cid in row.get('gold_chunks', []) if cid in raw_chunks]
             if gold_cids:
@@ -371,7 +371,7 @@ def build_benchmark_anchor_examples(
                 else []
             )
             ans_text = (row.get('expected_answer') or '').strip()
-            clause_text = (row.get('relevant_clause') or targets[0].get('document_title') or targets[0]['doc_id']).strip()
+            clause_text = (row.get('relevant_final') or row.get('relevant_clause') or targets[0].get('document_title') or targets[0]['doc_id']).strip()
             cite_str = ', '.join(f'[{lb}]' for lb in target_labels)
             assistant_obj = {
                 'atomic_claims': [{

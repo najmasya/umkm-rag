@@ -10,8 +10,8 @@ DEFAULT_SPEC = {
     'k': 5,
     'context_tokens': 3000,     # budget konteks (A7)
     'prompt': 'structured',     # zero | structured
-    'chunking': 'fixed',        # fixed | heading_aware | hierarchical (A1)
-    'rerank': False,            # fusi dokumen + metadata filter (B3)
+    'chunking': 'heading_aware',  # fixed | heading_aware | hierarchical (A1)
+    'rerank': False,            # fusi dokumen + passage reranker + metadata filter (B3)
     'adaptive': False,          # planner + sufficiency + retry (B4)
     'max_retries': 2,
     'verifier': False,          # verifier independen + bounded repair (A3)
@@ -40,10 +40,10 @@ CONFIGS = [
     {
         'id': 'B2', 'name': 'Naive RAG', 'tier': 'retrieval',
         'summary': 'Dense retrieval + fixed chunk + top-k context.',
-        'differs': 'Menambahkan dense retrieval terhadap B1.',
+        'differs': 'Menambahkan dense retrieval dengan fixed chunking terhadap B1.',
         'measures': 'Efek retrieval dibanding B1.',
         'parent': 'B1',
-        'spec': {'retrieval': 'dense', 'prompt': 'structured'},
+        'spec': {'retrieval': 'dense', 'chunking': 'fixed', 'prompt': 'structured'},
     },
     {
         'id': 'B3', 'name': 'Hybrid RAG', 'tier': 'retrieval',
@@ -143,8 +143,8 @@ ABLATIONS = [
         'variable': 'context_tokens', 'measures': 'Pareto kualitas, p95 latensi, biaya',
         'default_hypothesis': 'Budget 6k token menaikkan evidence recall tetapi dengan gain menurun (diminishing returns) dan p95 latensi lebih tinggi; 2k cukup untuk slice easy.',
         'variants': [
-            {'id': 'A7-2k', 'label': '2k token (k=3)', 'overrides': {'context_tokens': 2000, 'k': 3}},
-            {'id': 'A7-6k', 'label': '6k token (k=8)', 'overrides': {'context_tokens': 6000, 'k': 8}},
+            {'id': 'A7-2k', 'label': '2k token budget', 'overrides': {'context_tokens': 2000, 'k': 10}},
+            {'id': 'A7-6k', 'label': '6k token budget', 'overrides': {'context_tokens': 6000, 'k': 10}},
         ],
     },
 ]

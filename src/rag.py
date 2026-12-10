@@ -12,7 +12,7 @@ from functools import lru_cache
 from pathlib import Path
 
 from src import citations, prompting
-from src.retrieval import dense, filters, hybrid, keyword, metadata, rerank
+from src.retrieval import chunking, dense, filters, hybrid, keyword, metadata, rerank
 from src.retrieval.types import RETRIEVAL_MODES
 
 
@@ -228,23 +228,34 @@ def retrieve(settings, model, question, args):
 
     k = args.k
     min_score = getattr(args, 'min_score', None)
+    chunk_strategy = getattr(args, 'chunking', None) or 'heading_aware'
+    if chunk_strategy not in chunking.STRATEGIES:
+        raise ValueError(f'Strategi chunking tidak dikenal: {chunk_strategy}')
     url = collection_url(settings)
     chunk_filter = lambda chunk: filters.chunk_matches(args, chunk)
     max_per_doc = max(1, int(options.get('max_chunks_per_doc', 1) or 1))
     multiplier = int(options.get('candidate_multiplier', 10))
     minimum = int(options.get('candidate_min', 100))
     candidates = max(k * multiplier, minimum)
+    bm25 = bm25_index() if chunk_strategy == 'heading_aware' else chunking.bm25_for(chunk_strategy)
+
+    def _dense_search():
+        if chunk_strategy == 'heading_aware':
+            return dense.search(model, question, candidates, http, url, query_filter, min_score)
+        return chunking.dense_search_strategy(
+            chunk_strategy, settings, model, question, candidates, http,
+            query_filter, allowed_doc_ids, chunk_filter, min_score,
+        )
+
     if mode == 'dense':
-        hits, timing = dense.search(model, question, candidates, http, url, query_filter, min_score)
+        hits, timing = _dense_search()
         hits = rerank.diversify(hits, k, max_per_doc)
     elif mode == 'keyword':
-        hits, timing = bm25_index().search(question, candidates, allowed_doc_ids, chunk_filter)
+        hits, timing = bm25.search(question, candidates, allowed_doc_ids, chunk_filter)
         hits = rerank.diversify(hits, k, max_per_doc)
     else:
-        dense_hits, dense_timing = dense.search(
-            model, question, candidates, http, url, query_filter, min_score,
-        )
-        keyword_hits, keyword_timing = bm25_index().search(
+        dense_hits, dense_timing = _dense_search()
+        keyword_hits, keyword_timing = bm25.search(
             question, candidates, allowed_doc_ids, chunk_filter,
         )
         fusion = str(options.get('fusion', 'doc')).casefold()
@@ -258,6 +269,16 @@ def retrieve(settings, model, question, args):
         elif fusion == 'doc':
             hits, fusion_timing = rerank.fuse_documents(
                 dense_hits, keyword_hits, k,
+                dense_weight=float(options.get('dense_weight', 1.0)),
+                keyword_weight=float(options.get('keyword_weight', 1.0)),
+                aggregation=str(options.get('doc_aggregation', 'sum2')).casefold(),
+                documents=metadata.load_documents(),
+                primary_boost=float(options.get('primary_doc_boost', 1.0)),
+                max_per_doc=max_per_doc,
+            )
+        elif fusion == 'rerank':
+            hits, fusion_timing = rerank.rerank_passages(
+                question, dense_hits, keyword_hits, k,
                 dense_weight=float(options.get('dense_weight', 1.0)),
                 keyword_weight=float(options.get('keyword_weight', 1.0)),
                 aggregation=str(options.get('doc_aggregation', 'sum2')).casefold(),

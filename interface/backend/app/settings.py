@@ -32,3 +32,5 @@ TRAIN_RATIO = 0.15
 DEV_RATIO = 0.15
 TEST_RATIO = 0.70
 CORPUS_SNAPSHOT_DATE = os.environ.get('UMKM_SNAPSHOT_DATE', '2026-12-01')
+TEMPERATURE = float(os.environ.get('UMKM_TEMPERATURE', '0.2'))
+TOP_P = float(os.environ.get('UMKM_TOP_P', '0.9'))

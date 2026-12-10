@@ -1,32 +1,23 @@
 {
-  "csv": "D:\\Adel\\SADAT UNS\\Saind Data 2024\\Smt 5\\NLP\\final\\umkm-rag\\tests\\BENCHMARK QUERY NLP - v2.csv",
+  "csv": "D:\\KULIAH\\SEMESTER 5\\NLP\\ProjekNLP\\umkm-rag\\tests\\BENCHMARK QUERY NLP - fix.csv",
   "total": 100,
   "gold_level": {
-    "chunk": 71,
-    "out_of_corpus": 18,
-    "doc_only": 11
+    "chunk": 72,
+    "doc_only": 10,
+    "out_of_corpus": 18
   },
   "gold_quality": {
-    "ok": 56,
-    "out_of_corpus": 18,
-    "secondary": 9,
-    "suspect": 10,
-    "unknown": 7
-  },
-  "agreement": {
-    "both1": 43,
-    "both0": 35,
-    "disagree": 10,
-    "blank": 12
+    "ok": 82,
+    "out_of_corpus": 18
   },
   "is_answerable": {
-    "TRUE": 88,
-    "FALSE": 12
+    "TRUE": 82,
+    "FALSE": 18
   },
   "out_of_corpus_ids": [
     "Q009",
+    "Q011",
     "Q015",
-    "Q017",
     "Q020",
     "Q022",
     "Q031",
@@ -52,18 +43,16 @@
     "Q006",
     "Q007",
     "Q008",
-    "Q010",
-    "Q011",
     "Q012",
     "Q013",
     "Q014",
     "Q016",
+    "Q017",
     "Q018",
     "Q019",
     "Q021",
     "Q023",
     "Q024",
-    "Q025",
     "Q026",
     "Q027",
     "Q028",
@@ -74,7 +63,6 @@
     "Q034",
     "Q035",
     "Q036",
-    "Q037",
     "Q039",
     "Q040",
     "Q041",
@@ -83,6 +71,9 @@
     "Q045",
     "Q046",
     "Q047",
+    "Q048",
+    "Q049",
+    "Q050",
     "Q051",
     "Q052",
     "Q053",
@@ -92,7 +83,7 @@
     "Q057",
     "Q058",
     "Q059",
-    "Q061",
+    "Q060",
     "Q062",
     "Q063",
     "Q064",
@@ -114,274 +105,52 @@
     "Q081",
     "Q082",
     "Q086",
-    "Q087"
+    "Q088",
+    "Q069"
   ],
   "doc_only_rows": [
+    "Q010",
+    "Q025",
+    "Q037",
     "Q038",
     "Q043",
-    "Q048",
-    "Q049",
-    "Q050",
-    "Q060",
-    "Q069",
+    "Q061",
     "Q083",
     "Q084",
     "Q085",
-    "Q088"
+    "Q087"
   ],
-  "suspect_rows": [
-    {
-      "id": "Q021",
-      "expected_source_ids": [
-        "DOC-333"
-      ],
-      "gold_docs": [
-        "DOC-333",
-        "DOC-199",
-        "DOC-201"
-      ],
-      "relevant_final": "Kepgub Jawa Barat No. 561 Tahun 2025 Lampiran UMK Kota Bandung",
-      "note": "regulasi KEPGUB 561/2025 dipetakan ke korpus: DOC-199, DOC-201"
-    },
-    {
-      "id": "Q028",
-      "expected_source_ids": [
-        "DOC-021",
-        "DOC-151"
-      ],
-      "gold_docs": [
-        "DOC-021",
-        "DOC-151",
-        "DOC-216"
-      ],
-      "relevant_final": "PP No. 35 Tahun 2021 Pasal 8",
-      "note": "regulasi PP 35/2021 dipetakan ke korpus: DOC-216"
-    },
-    {
-      "id": "Q029",
-      "expected_source_ids": [
-        "DOC-021",
-        "DOC-151"
-      ],
-      "gold_docs": [
-        "DOC-021",
-        "DOC-151",
-        "DOC-216"
-      ],
-      "relevant_final": "PP No. 35 Tahun 2021 Pasal 15 dan Pasal 16",
-      "note": "regulasi PP 35/2021 dipetakan ke korpus: DOC-216"
-    },
-    {
-      "id": "Q040",
-      "expected_source_ids": [
-        "DOC-089",
-        "DOC-296"
-      ],
-      "gold_docs": [
-        "DOC-089",
-        "DOC-296",
-        "DOC-092"
-      ],
-      "relevant_final": "Pedoman Teknis CPPOB-IRTP; PerBPOM No. 10 Tahun 2023 Lampiran I Bab 3.17",
-      "note": "regulasi BPOM 10/2023 dipetakan ke korpus: DOC-092"
-    },
-    {
-      "id": "Q043",
-      "expected_source_ids": [
-        "DOC-088"
-      ],
-      "gold_docs": [
-        "DOC-088",
-        "DOC-089"
-      ],
-      "relevant_final": "PerBPOM No. 4 Tahun 2024",
-      "note": "regulasi BPOM 4/2024 dipetakan ke korpus: DOC-089"
-    },
-    {
-      "id": "Q048",
-      "expected_source_ids": [
-        "DOC-001"
-      ],
-      "gold_docs": [
-        "DOC-001",
-        "DOC-256"
-      ],
-      "relevant_final": "PP No. 28 Tahun 2025 Pasal 220 ayat (2)",
-      "note": "regulasi PP 28/2025 dipetakan ke korpus: DOC-256; locator tidak cocok di DOC-256"
-    },
-    {
-      "id": "Q049",
-      "expected_source_ids": [
-        "DOC-001"
-      ],
-      "gold_docs": [
-        "DOC-001",
-        "DOC-256"
-      ],
-      "relevant_final": "PP No. 28 Tahun 2025 Pasal 220 ayat (1)",
-      "note": "regulasi PP 28/2025 dipetakan ke korpus: DOC-256; locator tidak cocok di DOC-256"
-    },
-    {
-      "id": "Q056",
-      "expected_source_ids": [
-        "DOC-001"
-      ],
-      "gold_docs": [
-        "DOC-001",
-        "DOC-263"
-      ],
-      "relevant_final": "PP No. 5 Tahun 2021 Pasal 13",
-      "note": "regulasi PP 5/2021 dipetakan ke korpus: DOC-263"
-    },
-    {
-      "id": "Q059",
-      "expected_source_ids": [
-        "DOC-001"
-      ],
-      "gold_docs": [
-        "DOC-001",
-        "DOC-263"
-      ],
-      "relevant_final": "PP No. 5 Tahun 2021 Pasal 12 ayat (3)",
-      "note": "regulasi PP 5/2021 dipetakan ke korpus: DOC-263"
-    },
-    {
-      "id": "Q068",
-      "expected_source_ids": [
-        "DOC-128",
-        "DOC-130"
-      ],
-      "gold_docs": [
-        "DOC-128",
-        "DOC-130",
-        "DOC-147",
-        "DOC-141"
-      ],
-      "relevant_final": "Pedoman SJPH BPJPH; Kepkaban BPJPH No. 20 Tahun 2023; Kepkaban BPJPH No. 146 Tahun 2025 Bab II Bagian A Poin 2.2",
-      "note": "regulasi BPJPH 20/2023 dipetakan ke korpus: DOC-147; regulasi BPJPH 146/2025 dipetakan ke korpus: DOC-141"
-    }
-  ],
-  "secondary_rows": [
+  "suspect_rows": [],
+  "secondary_rows": [],
+  "unmapped_locator_rows": [
     {
       "id": "Q010",
-      "expected_source_ids": [
-        "DOC-045",
-        "DOC-052"
-      ],
       "gold_docs": [
-        "DOC-045",
         "DOC-052",
         "DOC-030"
       ],
-      "relevant_final": "Buku Manual Coretax DJP; PER-8/PJ/2025",
-      "note": "regulasi DJP 8/2025 dipetakan ke korpus: DOC-030"
+      "relevant_final": "Buku Manual Coretax DJP & PER-8/PJ/2025",
+      "note": ""
     },
     {
       "id": "Q025",
-      "expected_source_ids": [
-        "DOC-151",
-        "DOC-152"
-      ],
       "gold_docs": [
-        "DOC-151",
-        "DOC-152",
-        "DOC-177",
         "DOC-185",
         "DOC-184",
         "DOC-021",
         "DOC-144"
       ],
-      "relevant_final": "PP No. 44 Tahun 2021 Pasal 2 dan Pasal 9 ayat (1) dan (2); PP No. 37 Tahun 2021 Pasal 2; UU No. 40 Tahun 2004; UU No. 24 Tahun 2011; UU No. 6 Tahun 2023 Pasal 83",
-      "note": "regulasi PP 44/2021 tidak ada di korpus; locator segmen dilewati; regulasi PP 37/2021 dipetakan ke korpus: DOC-177; regulasi UU 40/2004 dipetakan ke korpus: DOC-185; regulasi UU 24/2011 dipetakan ke korpus: DOC-184; regulasi UU 6/2023 dipetakan ke korpus: DOC-021, DOC-144; locator tidak cocok di DOC-144"
+      "relevant_final": "UU No. 40 Tahun 2004, UU No. 24 Tahun 2011, serta penyesuaian dalam UU No. 6 Tahun 2023 tentang Cipta Kerja",
+      "note": ""
     },
     {
-      "id": "Q026",
-      "expected_source_ids": [
-        "DOC-151"
-      ],
+      "id": "Q037",
       "gold_docs": [
-        "DOC-151",
-        "DOC-178"
+        "DOC-093"
       ],
-      "relevant_final": "Pedoman Iuran BPJS Ketenagakerjaan; PP No. 44 Tahun 2015 Pasal 16 ayat (1)",
-      "note": "regulasi PP 44/2015 dipetakan ke korpus: DOC-178"
+      "relevant_final": "PerBPOM No. 10 Tahun 2026",
+      "note": ""
     },
-    {
-      "id": "Q027",
-      "expected_source_ids": [
-        "DOC-151"
-      ],
-      "gold_docs": [
-        "DOC-151",
-        "DOC-178"
-      ],
-      "relevant_final": "Pedoman Iuran BPJS Ketenagakerjaan; PP No. 44 Tahun 2015 Pasal 18",
-      "note": "regulasi PP 44/2015 dipetakan ke korpus: DOC-178"
-    },
-    {
-      "id": "Q032",
-      "expected_source_ids": [
-        "DOC-151"
-      ],
-      "gold_docs": [
-        "DOC-151",
-        "DOC-178"
-      ],
-      "relevant_final": "Pedoman Sanksi dan Kepatuhan BPJS Ketenagakerjaan; PP No. 44 Tahun 2015 Pasal 22",
-      "note": "regulasi PP 44/2015 dipetakan ke korpus: DOC-178"
-    },
-    {
-      "id": "Q074",
-      "expected_source_ids": [
-        "DOC-270"
-      ],
-      "gold_docs": [
-        "DOC-270",
-        "DOC-277"
-      ],
-      "relevant_final": "Pedoman Penyaluran Kredit Usaha Rakyat; Permenko No. 1 Tahun 2026 Pasal 37",
-      "note": "regulasi PERMENKO 1/2026 dipetakan ke korpus: DOC-277"
-    },
-    {
-      "id": "Q076",
-      "expected_source_ids": [
-        "DOC-270"
-      ],
-      "gold_docs": [
-        "DOC-270",
-        "DOC-277"
-      ],
-      "relevant_final": "Kriteria Calon Debitur KUR Bank Penyalur; Permenko No. 1 Tahun 2026 Pasal 27 ayat (1) dan (2); Pasal 41 ayat (1) huruf a",
-      "note": "regulasi PERMENKO 1/2026 dipetakan ke korpus: DOC-277"
-    },
-    {
-      "id": "Q079",
-      "expected_source_ids": [
-        "DOC-270"
-      ],
-      "gold_docs": [
-        "DOC-270",
-        "DOC-277"
-      ],
-      "relevant_final": "Pedoman Penyaluran Kredit Usaha Rakyat; Permenko No. 1 Tahun 2026 Pasal 31 dan Pasal 38",
-      "note": "regulasi PERMENKO 1/2026 dipetakan ke korpus: DOC-277"
-    },
-    {
-      "id": "Q087",
-      "expected_source_ids": [
-        "DOC-110",
-        "DOC-111"
-      ],
-      "gold_docs": [
-        "DOC-110",
-        "DOC-111",
-        "DOC-120"
-      ],
-      "relevant_final": "Panduan Pemanfaatan SKA LNSW; Permendag No. 32 Tahun 2022 Pasal 1 ayat (5)",
-      "note": "regulasi PERMENDAG 32/2022 dipetakan ke korpus: DOC-120"
-    }
-  ],
-  "unmapped_locator_rows": [
     {
       "id": "Q038",
       "gold_docs": [
@@ -393,52 +162,17 @@
     {
       "id": "Q043",
       "gold_docs": [
-        "DOC-088",
-        "DOC-089"
+        "DOC-088"
       ],
-      "relevant_final": "PerBPOM No. 4 Tahun 2024",
-      "note": "regulasi BPOM 4/2024 dipetakan ke korpus: DOC-089"
-    },
-    {
-      "id": "Q048",
-      "gold_docs": [
-        "DOC-001",
-        "DOC-256"
-      ],
-      "relevant_final": "PP No. 28 Tahun 2025 Pasal 220 ayat (2)",
-      "note": "regulasi PP 28/2025 dipetakan ke korpus: DOC-256; locator tidak cocok di DOC-256"
-    },
-    {
-      "id": "Q049",
-      "gold_docs": [
-        "DOC-001",
-        "DOC-256"
-      ],
-      "relevant_final": "PP No. 28 Tahun 2025 Pasal 220 ayat (1)",
-      "note": "regulasi PP 28/2025 dipetakan ke korpus: DOC-256; locator tidak cocok di DOC-256"
-    },
-    {
-      "id": "Q050",
-      "gold_docs": [
-        "DOC-001"
-      ],
-      "relevant_final": "Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2020",
+      "relevant_final": "PerBPOM No. 3 Tahun 2026 tentang Batas Maksimal Cemaran Mikroba",
       "note": ""
     },
     {
-      "id": "Q060",
+      "id": "Q061",
       "gold_docs": [
-        "DOC-001"
+        "DOC-141"
       ],
-      "relevant_final": "Buku Panduan KBLI 2020 OSS-RBA",
-      "note": ""
-    },
-    {
-      "id": "Q069",
-      "gold_docs": [
-        "DOC-130"
-      ],
-      "relevant_final": "Kepkaban BPJPH No. 375 Tahun 2026",
+      "relevant_final": "Kepkaban BPJPH No. 146 Tahun 2025",
       "note": ""
     },
     {
@@ -460,22 +194,21 @@
     {
       "id": "Q085",
       "gold_docs": [
-        "DOC-018",
-        "DOC-112"
+        "DOC-019",
+        "DOC-018"
       ],
-      "relevant_final": "UU PPN; PP No. 50 Tahun 2022",
+      "relevant_final": "UU PPN jo PP No. 50 Tahun 2022",
       "note": ""
     },
     {
-      "id": "Q088",
+      "id": "Q087",
       "gold_docs": [
-        "DOC-001",
-        "DOC-112",
-        "DOC-263"
+        "DOC-111",
+        "DOC-120"
       ],
-      "relevant_final": "PP No. 5 Tahun 2021; PER-22/BC/2024",
-      "note": "regulasi PP 5/2021 dipetakan ke korpus: DOC-263"
+      "relevant_final": "Panduan Pemanfaatan SKA LNSW",
+      "note": ""
     }
   ],
-  "avg_gold_chunks": 4.99
+  "avg_gold_chunks": 4.22
 }

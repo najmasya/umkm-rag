@@ -91,9 +91,11 @@ class BenchmarkDatasetTests(unittest.TestCase):
         self.assertTrue(record['gold_chunks'])
         self.assertTrue(all(chunk.startswith('DOC-089') for chunk in record['gold_chunks']))
 
-    def test_q021_flags_mismatched_source(self):
+    def test_q021_ignores_expected_source_ids_and_maps_from_relevant_final(self):
         record = self.by_id['Q021']
-        self.assertEqual(record['gold_quality'], 'suspect')
+        self.assertNotIn('expected_source_ids', record)
+        self.assertEqual(record['gold_quality'], 'ok')
+        self.assertNotIn('DOC-333', record['gold_docs'])
         self.assertIn('DOC-201', record['gold_docs'])
         self.assertTrue(any(c.startswith('DOC-201_') for c in record['gold_chunks']))
 

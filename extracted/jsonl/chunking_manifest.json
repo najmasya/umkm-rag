@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-10T12:13:30",
+  "base_corpus_sha256": "e6900de56b43c7eeee0c7fb3da25bd8c1a2d328214b776254bc21301fc9b68c8",
+  "strategies": {
+    "fixed": {
+      "strategy": "fixed",
+      "path": "extracted/jsonl/corpus_chunks_fixed.jsonl",
+      "chunks": 20345,
+      "avg_words": 317.5,
+      "jsonl_size_mb": 85.287,
+      "vector_size_mb": 29.802,
+      "index_size_mb": 115.089,
+      "sha256": "b7a2a180257ad7dd559a6e19e253a2264c646b524d227070c3fe2fae5c47c002"
+    },
+    "heading_aware": {
+      "strategy": "heading_aware",
+      "path": "extracted/jsonl/corpus_chunks.jsonl",
+      "chunks": 23756,
+      "avg_words": 230.8,
+      "jsonl_size_mb": 51.093,
+      "vector_size_mb": 34.799,
+      "index_size_mb": 85.892,
+      "sha256": "e6900de56b43c7eeee0c7fb3da25bd8c1a2d328214b776254bc21301fc9b68c8"
+    },
+    "hierarchical": {
+      "strategy": "hierarchical",
+      "path": "extracted/jsonl/corpus_chunks_hierarchical.jsonl",
+      "chunks": 73777,
+      "avg_words": 145.0,
+      "jsonl_size_mb": 123.12,
+      "vector_size_mb": 108.072,
+      "index_size_mb": 231.192,
+      "sha256": "de2682fd77811e31c4e6eef4d250e16adeafb45f6ee716fe314e7638976cb9fa"
+    }
+  }
+}

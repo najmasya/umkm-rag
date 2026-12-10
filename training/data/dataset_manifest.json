@@ -21,7 +21,7 @@
     "train_benchmark_instances_used": 15,
     "dev_benchmark_instances_used_in_val": 15,
     "test_benchmark_instances_used_in_train_or_val": 0,
-    "benchmark_gold_chunks_excluded_from_synthetic_count": 303,
+    "benchmark_gold_chunks_excluded_from_synthetic_count": 341,
     "synthetic_train_val_doc_overlap_count": 0,
     "max_synthetic_token_jaccard_against_locked_test": 0.3478,
     "jaccard_rejection_threshold": 0.4,
@@ -30,46 +30,46 @@
   "files": {
     "train": {
       "path": "training/data/lora_train.jsonl",
-      "sha256": "a00aa6425729a3e0d1e1eb7b3064670fd208fa74c493f7d6d0d9d21deeb989d9",
+      "sha256": "308d0f72c1eee3f7c2e7127f32e579bf07a6276d1bba99dd821ea4537f9a7710",
       "n": 252,
       "n_benchmark_split": 15,
       "n_corpus_synthetic": 237,
       "by_verdict": {
         "REFUTED": 64,
-        "SUPPORTED": 100,
-        "NOT_ENOUGH_EVIDENCE": 88
+        "NOT_ENOUGH_EVIDENCE": 88,
+        "SUPPORTED": 100
       },
       "by_category": {
         "refuted": 64,
+        "no_evidence_missing_context": 27,
+        "temporal_not_yet_effective": 24,
         "supported_multi": 20,
+        "benchmark_unanswerable": 3,
         "no_evidence_out_of_scope": 14,
         "supported_single": 68,
-        "temporal_not_yet_effective": 24,
-        "no_evidence_missing_context": 27,
         "ambiguous_clarification": 20,
-        "benchmark_unanswerable": 2,
+        "benchmark_easy": 5,
         "benchmark_negative_constraint": 2,
-        "benchmark_factoid": 7,
-        "benchmark_out_of_corpus": 1,
-        "benchmark_multi-hop": 3
+        "benchmark_multi-hop": 3,
+        "benchmark_factoid": 2
       },
       "by_domain": {
-        "legalitas": 80,
-        "bpom": 23,
-        "out_of_scope": 14,
-        "ekspor": 9,
-        "pajak": 73,
+        "pajak": 80,
+        "ekspor": 11,
+        "legalitas": 74,
         "lainnya": 10,
-        "pembiayaan": 24,
-        "halal": 6,
-        "ketenagakerjaan": 13
+        "out_of_scope": 14,
+        "bpom": 19,
+        "ketenagakerjaan": 15,
+        "pembiayaan": 23,
+        "halal": 6
       },
       "rejected_near_dup_with_heldout": 0,
       "max_synthetic_jaccard_with_heldout": 0.3478
     },
     "val": {
       "path": "training/data/lora_val.jsonl",
-      "sha256": "453818d63f4fba83e70b1224030f208d62b1230218e9bf933d06223b3500279d",
+      "sha256": "512fd1cff8fe2730817689eee876b33fb6f0c9de75fd852618851b20b4274a33",
       "n": 58,
       "n_benchmark_split": 15,
       "n_corpus_synthetic": 43,
@@ -79,31 +79,31 @@
         "NOT_ENOUGH_EVIDENCE": 20
       },
       "by_category": {
-        "supported_multi": 4,
         "supported_single": 10,
         "refuted": 12,
-        "no_evidence_missing_context": 4,
-        "benchmark_multi-hop": 2,
-        "benchmark_factoid": 9,
-        "ambiguous_clarification": 5,
-        "no_evidence_out_of_scope": 3,
+        "benchmark_factoid": 7,
         "temporal_not_yet_effective": 5,
-        "benchmark_unanswerable": 2,
+        "ambiguous_clarification": 5,
         "benchmark_negative_constraint": 1,
-        "benchmark_out_of_corpus": 1
+        "supported_multi": 4,
+        "no_evidence_out_of_scope": 3,
+        "no_evidence_missing_context": 4,
+        "benchmark_unanswerable": 3,
+        "benchmark_easy": 2,
+        "benchmark_multi-hop": 2
       },
       "by_domain": {
-        "pajak": 18,
-        "legalitas": 3,
-        "ketenagakerjaan": 9,
+        "pajak": 16,
+        "halal": 5,
         "lainnya": 9,
-        "pembiayaan": 6,
-        "bpom": 5,
-        "out_of_scope": 3,
+        "bpom": 3,
+        "legalitas": 2,
         "ekspor": 1,
-        "halal": 4
+        "pembiayaan": 11,
+        "ketenagakerjaan": 8,
+        "out_of_scope": 3
       },
-      "rejected_near_dup_with_heldout": 2,
+      "rejected_near_dup_with_heldout": 0,
       "max_synthetic_jaccard_with_heldout": 0.3478
     }
   }

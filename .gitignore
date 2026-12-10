@@ -27,3 +27,7 @@ training/artifacts/*.zip
 training/artifacts/merged_fp16/
 training/artifacts/checkpoints/
 
+
+# Generated A1 chunking corpora (>100MB, rebuild via python -m src.retrieval.chunking)
+extracted/jsonl/corpus_chunks_fixed.jsonl
+extracted/jsonl/corpus_chunks_hierarchical.jsonl

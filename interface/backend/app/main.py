@@ -13,7 +13,7 @@ from pydantic import BaseModel, Field
 
 from . import benchmark, catalog, runner, settings
 from .pipelines import ENGINE, PROMPTS, Unavailable, versions
-from src.retrieval import metadata
+from src.retrieval import chunking, metadata
 
 app = FastAPI(title='UMKM Lab API', version='0.2')
 app.add_middleware(CORSMiddleware, allow_origins=['http://localhost:5173', 'http://127.0.0.1:5173'],
@@ -157,8 +157,8 @@ def get_catalog():
         issues = []
         if spec['adapter'] and not health_report['ollama'].get('lora_present'):
             issues.append('Adapter LoRA/QLoRA belum tersedia (set UMKM_LORA_MODEL).')
-        if spec['chunking'] != 'fixed':
-            issues.append('Index chunking varian belum dibangun.')
+        if not chunking.is_ready(spec['chunking']):
+            issues.append(f"Index chunking '{spec['chunking']}' belum dibangun.")
         configs.append({**item, 'spec': spec, 'issues': issues})
     ablations = []
     hypotheses = runner.load_hypotheses()
@@ -169,8 +169,8 @@ def get_catalog():
             issues = []
             if spec['adapter'] and not health_report['ollama'].get('lora_present'):
                 issues.append('Adapter LoRA/QLoRA belum tersedia.')
-            if spec['chunking'] != 'fixed':
-                issues.append('Index chunking varian belum dibangun.')
+            if not chunking.is_ready(spec['chunking']):
+                issues.append(f"Index chunking '{spec['chunking']}' belum dibangun.")
             variants.append({**variant, 'spec': spec, 'issues': issues})
         ablations.append({**{k: v for k, v in ablation.items() if k != 'variants'}, 'variants': variants,
                           'hypothesis': hypotheses[ablation['id']]})

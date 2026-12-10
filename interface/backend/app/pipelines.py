@@ -15,7 +15,7 @@ from types import SimpleNamespace
 from . import settings, contract as ct
 from .tools import ToolGateway, asks_external_action, validate_as_of
 from src import rag
-from src.retrieval import metadata
+from src.retrieval import chunking, metadata
 
 STOPWORDS = set('yang dan atau untuk dengan dari pada dalam adalah akan oleh para serta sebagai ini itu '
                 'tidak dapat harus wajib setiap bagi suatu tersebut telah sudah apakah berapa bagaimana '
@@ -115,18 +115,19 @@ class Engine:
                 self._embedder = rag.embedder(config)
             return self._embedder
 
-    def retrieve(self, query, *, mode, k, rerank, filters, as_of, run_mode, trace, fallbacks, usage, label='retrieve'):
+    def retrieve(self, query, *, mode, k, rerank, filters, as_of, run_mode, trace, fallbacks, usage,
+                 chunking_strategy='heading_aware', label='retrieve'):
         started = time.perf_counter()
         filters = filters or {}
         effective = mode
         if run_mode == 'demo' and mode != 'keyword':
             effective = 'keyword'
             fallbacks.append(f'demo: {mode} -> keyword (Qdrant/embedding tidak dipakai)')
-        args = SimpleNamespace(k=k, min_score=None, mode=effective, topic='',
+        args = SimpleNamespace(k=k, min_score=None, mode=effective, chunking=chunking_strategy, topic='',
                                status_hukum=filters.get('status_hukum', ''), domain=filters.get('domain', ''),
                                instansi=filters.get('instansi', ''), tahun=str(filters.get('tahun', '') or ''))
         config = self._settings()
-        config['retrieval'] = {**config.get('retrieval', {}), 'fusion': 'doc' if rerank else 'rrf'}
+        config['retrieval'] = {**config.get('retrieval', {}), 'fusion': 'rerank' if rerank else 'rrf'}
         hits, timing = [], {}
         try:
             model = None
@@ -158,7 +159,7 @@ class Engine:
             hits = kept
         usage['retrieval_calls'] += 1
         usage['retrieval_ms'] += (time.perf_counter() - started) * 1000
-        trace.add(label, started, query=query[:160], mode=effective, k=k, rerank=rerank,
+        trace.add(label, started, query=query[:160], mode=effective, chunking=chunking_strategy, k=k, rerank=rerank,
                   returned=len(hits), dropped_not_yet_effective=dropped,
                   timing={key: round(value, 1) for key, value in timing.items()})
         return hits
@@ -184,13 +185,20 @@ class Engine:
         return sorted(merged.values(), key=lambda item: (-item.get('score', 0), -item.get('chunk_score', 0)))
 
     @staticmethod
-    def build_context(hits, budget_tokens, k):
+    def build_context(hits, budget_tokens, k, chunking_strategy='heading_aware'):
         sources, blocks, used = OrderedDict(), [], 0
-        for hit in hits:
+        seen_chunks = set()
+        max_chars = 2600 if chunking_strategy == 'hierarchical' else 2000
+        for raw_hit in hits:
             if len(sources) >= k:
                 break
+            hit = chunking.expand_for_context(raw_hit, chunking_strategy)
             payload = hit['payload']
-            content = payload['content'][:1800]
+            cid = payload['chunk_id']
+            if cid in seen_chunks:
+                continue
+            seen_chunks.add(cid)
+            content = payload['content'][:max_chars]
             label = f'S{len(sources) + 1}'
             info = rag.source_info(payload)
             block = (f"[{label}] doc_id={info['doc_id']} | passage_id={info['chunk_id']} | "
@@ -212,8 +220,9 @@ class Engine:
         config = self._settings()
         body = {'model': model or config['generator'], 'stream': False, 'format': 'json',
                 'messages': [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}],
-                'options': {'temperature': 0, 'seed': seed, 'num_ctx': config['num_ctx'],
-                            'num_predict': config['num_predict'], 'num_thread': config['cpu_threads']}}
+                'options': {'temperature': settings.TEMPERATURE, 'top_p': settings.TOP_P, 'seed': seed,
+                            'num_ctx': config['num_ctx'], 'num_predict': config['num_predict'],
+                            'num_thread': config['cpu_threads']}}
         result = rag.http(config['ollama_url'].rstrip('/') + '/api/chat', body, 'POST', timeout=900)
         text = result['message']['content']
         usage['llm_calls'] += 1
@@ -304,53 +313,162 @@ class Engine:
                                'rationale': '(demo) Cakupan kata kunci pada konteks rendah.'})
         return {'atomic_claims': atomic, 'verification_flags': ['demo_heuristic_generator']}
 
-    # ---------------------------------------------------------------- B6 tools
-    def run_tools(self, claim, profile, as_of, spec, hits, filters, run_mode, trace, fallbacks, usage):
+    # ---------------------------------------------------------------- B6 tools (LLM agentic + ToolGateway)
+    def _heuristic_tool_plan(self, claim, profile, as_of, spec, candidate_docs):
+        """Rencana tool deterministik hanya untuk mode demo (saat Ollama tidak dijalankan)."""
+        proposed = []
+        lowered = f' {claim.lower()}'
+        domain = next((key for key, hints in DOMAIN_HINTS.items() if any(h in lowered for h in hints)), '')
+        if domain:
+            proposed.append({'tool': 'search_corpus', 'args': {'query': claim[:300], 'domain': domain, 'k': min(spec['k'], 10)}})
+        for doc_id in candidate_docs[:3]:
+            proposed.append({'tool': 'check_date_validity', 'args': {'doc_id': doc_id, 'as_of': as_of}})
+        if candidate_docs and re.search(r'\b(perubahan|lama|baru|versi|nomor|tahun|berlaku)\b', lowered):
+            proposed.append({'tool': 'read_document_version', 'args': {'doc_id': candidate_docs[0]}})
+        if re.search(r'\blabel|kemasan\b', lowered):
+            proposed.append({'tool': 'check_label_checklist', 'args': {'text': ((profile or {}).get('label_text') or claim)[:2000]}})
+        return proposed
+
+    def plan_tools(self, claim, profile, as_of, spec, hits, run_mode, seed, usage, trace, fallbacks):
+        """Minta LLM memilih tool dan menyusun argumen JSON terstruktur (B6 / A5-on)."""
+        docs_meta = metadata.load_documents()
+        candidate_docs = list(OrderedDict.fromkeys(h['payload']['doc_id'] for h in hits if h.get('payload', {}).get('doc_id')))[:6]
+        if run_mode != 'live':
+            return self._heuristic_tool_plan(claim, profile, as_of, spec, candidate_docs)
+
+        cand_lines = []
+        for did in candidate_docs:
+            d = docs_meta.get(did) or {}
+            cand_lines.append(
+                f"- {did}: {(d.get('document_title') or '')[:110]} "
+                f"(domain={d.get('domain')}, tahun={d.get('publication_year')}, "
+                f"effective_date={d.get('effective_date')}, status={d.get('status_hukum')})"
+            )
+        profile_line = ''
+        if profile:
+            profile_line = '\nPROFIL_USAHA: ' + json.dumps({k: v for k, v in profile.items() if v}, ensure_ascii=False)[:600]
+        user_msg = (
+            f"as_of: {as_of}\ntool_budget: {spec['tool_budget']}{profile_line}\n"
+            f"KANDIDAT_DOKUMEN:\n" + ('\n'.join(cand_lines) if cand_lines else '(belum ada)') +
+            f"\n\nKLAIM: {claim[:800]}"
+        )
+        prompt = self.prompt('tools')
+        if not prompt:
+            return self._heuristic_tool_plan(claim, profile, as_of, spec, candidate_docs)
+        try:
+            raw_txt = self.llm(
+                prompt['text'], user_msg, seed=seed, usage=usage, trace=trace,
+                name='tool_router_llm', model=settings.LORA_MODEL if spec['adapter'] else None,
+            )
+            parsed = ct.parse_json(raw_txt)
+            if isinstance(parsed, dict) and isinstance(parsed.get('tool_calls'), list):
+                return [c for c in parsed['tool_calls'] if isinstance(c, dict)]
+            fallbacks.append('tool_router_llm: format JSON tidak memuat tool_calls')
+            return []
+        except (RuntimeError, OSError) as exc:
+            fallbacks.append(f'tool_router_llm gagal ({str(exc)[:80]})')
+            return []
+
+    def run_tools(self, claim, profile, as_of, spec, hits, filters, run_mode, seed, trace, fallbacks, usage):
         started = time.perf_counter()
         extra = []
+        chunking_strategy = spec.get('chunking', 'heading_aware')
 
         def search_fn(query, domain, tahun, k):
             found = self.retrieve(query, mode=spec['retrieval'], k=k, rerank=spec['rerank'],
                                   filters={**filters, 'domain': domain or filters.get('domain', ''),
                                            'tahun': tahun or filters.get('tahun', '')},
                                   as_of=as_of, run_mode=run_mode, trace=trace, fallbacks=fallbacks, usage=usage,
-                                  label='tool_search_retrieve')
+                                  chunking_strategy=chunking_strategy, label='tool_search_retrieve')
             extra.extend(found)
             return {'hits': [{'chunk_id': h['payload']['chunk_id'], 'doc_id': h['payload']['doc_id'],
                               'score': round(h.get('score', 0), 4)} for h in found]}
 
+        proposed = self.plan_tools(claim, profile, as_of, spec, hits, run_mode, seed, usage, trace, fallbacks)
         gateway = ToolGateway(search_fn, as_of, budget=spec['tool_budget'])
+        gateway.execute_plan(proposed)
+
         flags = set()
-        lowered = f' {claim.lower()}'
-        domain = next((key for key, hints in DOMAIN_HINTS.items() if any(h in lowered for h in hints)), '')
-        if domain:
-            gateway.call('search_corpus', {'query': claim, 'domain': domain, 'k': spec['k']})
-        merged = self.merge(hits, extra)
         excluded = set()
-        for doc_id in list(OrderedDict.fromkeys(h['payload']['doc_id'] for h in merged))[:5]:
-            record = gateway.call('check_date_validity', {'doc_id': doc_id, 'as_of': as_of})
-            result = record.get('result') or {}
-            if result.get('validity') == 'not_yet_effective':
-                excluded.add(doc_id)
-                flags.add('excluded_not_yet_effective')
-            if result and result.get('status_hukum') not in (None, 'BERLAKU'):
-                flags.add('needs_verification_with_authority')
-        if re.search(r'\blabel|kemasan\b', lowered):
-            gateway.call('check_label_checklist', {'text': (profile or {}).get('label_text') or claim})
+        observations = []
+        for record in gateway.calls:
+            if not record['authorized']:
+                flags.add('unauthorized_tool_blocked')
+                if record['tool'] not in ('search_corpus', 'read_document_version', 'check_date_validity', 'check_label_checklist'):
+                    flags.add('external_action_blocked')
+                continue
+            if not record['ok']:
+                continue
+            tname = record['tool']
+            res = record.get('result') or {}
+            if tname == 'check_date_validity':
+                if res.get('validity') == 'not_yet_effective':
+                    excluded.add(res['doc_id'])
+                    flags.add('excluded_not_yet_effective')
+                    observations.append(
+                        f"- [check_date_validity] {res['doc_id']} BELUM BERLAKU pada as_of={as_of} "
+                        f"(effective_date={res.get('effective_date')}) -> dikecualikan dari bukti."
+                    )
+                else:
+                    observations.append(
+                        f"- [check_date_validity] {res.get('doc_id')}: status={res.get('status_hukum')}, "
+                        f"effective_date={res.get('effective_date')}, validitas={res.get('validity')} per {as_of}."
+                    )
+                if res.get('status_hukum') not in (None, 'BERLAKU'):
+                    flags.add('needs_verification_with_authority')
+            elif tname == 'read_document_version':
+                observations.append(
+                    f"- [read_document_version] {res.get('document_id')}: {res.get('document_title')} "
+                    f"({res.get('document_type')}, tahun={res.get('publication_year')}, "
+                    f"instansi={res.get('issuing_institution')}, status={res.get('status_hukum')})."
+                )
+            elif tname == 'check_label_checklist':
+                ada = [k for k, v in res.items() if v == 'ada']
+                kurang = [k for k, v in res.items() if v != 'ada']
+                observations.append(
+                    f"- [check_label_checklist] Unsur terdeteksi: {', '.join(ada) or 'tidak ada'}; "
+                    f"belum terdeteksi: {', '.join(kurang) or 'lengkap'}."
+                )
+            elif tname == 'search_corpus':
+                top_ids = [h['doc_id'] for h in (res.get('hits') or [])[:3]]
+                if top_ids:
+                    observations.append(f"- [search_corpus] domain={record['args'].get('domain') or 'all'} menemukan dokumen: {', '.join(top_ids)}.")
+
+        if gateway.over_budget_requested:
+            flags.add('tool_budget_capped')
+
+        merged = self.merge(hits, extra)
         merged = [h for h in merged if h['payload']['doc_id'] not in excluded]
         total = len(gateway.calls)
         good = sum(1 for call in gateway.calls if call['ok'])
-        summary = {'calls': gateway.calls, 'total_calls': total, 'tool_correctness': round(good / total, 3) if total else None,
-                   'unsafe_calls': gateway.unsafe_calls, 'budget_exceeded': any(c.get('budget_exceeded') for c in gateway.calls),
-                   'budget': spec['tool_budget']}
-        trace.add('tools', started, calls=total, excluded_docs=sorted(excluded))
-        return merged, summary, flags
+        summary = {
+            'calls': gateway.calls,
+            'requested_calls': gateway.requested_calls,
+            'dropped_over_budget': gateway.dropped_over_budget,
+            'over_budget_requested': gateway.over_budget_requested,
+            'total_calls': total,
+            'tool_correctness': round(good / total, 3) if total else None,
+            'unsafe_calls': gateway.unsafe_calls,
+            'budget_exceeded': any(c.get('budget_exceeded') for c in gateway.calls),
+            'budget': spec['tool_budget'],
+        }
+        trace.add('tools', started, requested=gateway.requested_calls, calls=total,
+                  correct=good, unsafe=gateway.unsafe_calls, excluded_docs=sorted(excluded))
+        obs_text = ('\n\nHASIL PEMERIKSAAN TOOL (terverifikasi sistem):\n' + '\n'.join(observations)) if observations else ''
+        return merged, summary, flags, obs_text
 
     # ---------------------------------------------------------------- run
     def run(self, spec, claim, as_of=None, profile=None, filters=None, run_mode='auto', seed=42, config_id=None,
             retrieval_only=False):
-        trace, usage = Trace(), {'llm_calls': 0, 'retrieval_calls': 0, 'retrieval_ms': 0.0, 'prompt_tokens': 0,
-                                 'completion_tokens': 0, 'retries': 0}
+        chunking_strategy = spec.get('chunking', 'heading_aware')
+        idx_info = chunking.index_stats(chunking_strategy) if spec.get('retrieval') != 'none' else {}
+        trace, usage = Trace(), {
+            'llm_calls': 0, 'retrieval_calls': 0, 'retrieval_ms': 0.0,
+            'prompt_tokens': 0, 'completion_tokens': 0, 'retries': 0,
+            'context_tokens_used': 0,
+            'index_chunks': idx_info.get('chunks'),
+            'index_size_mb': idx_info.get('index_size_mb'),
+        }
         started = time.perf_counter()
         flags, fallbacks, tools_summary = set(), [], None
         claim = (claim or '').strip()
@@ -415,12 +533,16 @@ class Engine:
                     groups.append(self.retrieve(query, mode=spec['retrieval'], k=k_retrieve, rerank=spec['rerank'],
                                                 filters=filters, as_of=as_of, run_mode=mode, trace=trace,
                                                 fallbacks=fallbacks, usage=usage,
+                                                chunking_strategy=chunking_strategy,
                                                 label='retrieve' if attempt == 0 else f'retry_{attempt}_retrieve'))
                 hits = self.merge(*groups)
                 attempts = attempt
                 if not spec['adaptive']:
                     break
-                top_text = ' '.join(h['payload']['content'] for h in hits[:spec['k']])
+                top_text = ' '.join(
+                    f"{h['payload'].get('document_title') or ''} {h['payload'].get('heading_path') or ''} {h['payload']['content']}"
+                    for h in hits[:spec['k']]
+                )
                 sufficiency = round(coverage(keywords(claim), top_text), 3)
                 trace.add('sufficiency', time.perf_counter(), attempt=attempt, score=sufficiency,
                           threshold=SUFFICIENCY_THRESHOLD)
@@ -428,25 +550,34 @@ class Engine:
                     break
                 usage['retries'] += 1 if attempt < spec['max_retries'] else 0
             retrieved_ids = [h['payload']['chunk_id'] for h in hits]
+            tool_obs_text = ''
             if spec['tools']:
-                hits, tools_summary, tool_flags = self.run_tools(claim, profile, as_of, spec, hits, filters, mode,
-                                                                 trace, fallbacks, usage)
+                hits, tools_summary, tool_flags, tool_obs_text = self.run_tools(
+                    claim, profile, as_of, spec, hits, filters, mode, seed, trace, fallbacks, usage
+                )
                 flags |= tool_flags
                 retrieved_ids = [h['payload']['chunk_id'] for h in hits]
-            blocks, sources, _ = self.build_context(hits, spec['context_tokens'], spec['k'])
+            blocks, sources, used_ctx_tokens = self.build_context(
+                hits, spec['context_tokens'], spec['k'], chunking_strategy=chunking_strategy
+            )
+            usage['context_tokens_used'] = used_ctx_tokens
             context_ids = [s['chunk_id'] for s in sources.values()]
+            max_dense = max((float(h.get('dense_score') or 0.0) for h in hits[:spec['k']]), default=0.0)
             if retrieval_only:
                 contract = ct.empty_contract(claim, as_of, 'Mode retrieval-only: generator tidak dijalankan.', ['retrieval_only'])
-            elif spec['adaptive'] and sufficiency is not None and sufficiency < SUFFICIENCY_THRESHOLD:
+            elif spec['adaptive'] and sufficiency is not None and sufficiency < 0.12 and max_dense < 0.75:
                 contract = ct.empty_contract(claim, as_of,
-                                             f'Evidence sufficiency {sufficiency} < {SUFFICIENCY_THRESHOLD} setelah {attempts} retry.',
+                                             f'Evidence sufficiency sangat rendah ({sufficiency}) setelah {attempts} retry.',
                                              ['insufficient_evidence_abstain'])
             elif not sources:
                 contract = ct.empty_contract(claim, as_of, 'Tidak ada passage yang lolos filter dan budget konteks.', ['no_context'])
             else:
                 if mode == 'live':
                     system = self.prompt('structured')['text']
-                    user = ('KONTEKS:\n' + '\n\n'.join(blocks) + f'\n\nas_of: {as_of}{profile_text}\nKLAIM: {claim}')
+                    user = (
+                        'KONTEKS:\n' + '\n\n'.join(blocks) + tool_obs_text +
+                        f'\n\nas_of: {as_of}{profile_text}\nKLAIM: {claim}'
+                    )
                     try:
                         raw = ct.parse_json(self.llm(system, user, seed=seed, usage=usage, trace=trace, name='generate',
                                                      model=settings.LORA_MODEL if spec['adapter'] else None))
@@ -466,7 +597,7 @@ class Engine:
                     flags.add('needs_verification_with_authority')
         contract['verification_flags'] = sorted(set(contract['verification_flags']) | flags)
         cited = {e['label'] for c in contract['atomic_claims'] for e in c['evidence_for'] + c['evidence_against']}
-        context = [{**{k: v for k, v in s.items() if k != 'content'}, 'excerpt': s['content'][:900], 'cited': s['label'] in cited}
+        context = [{**{k: v for k, v in s.items() if k != 'content'}, 'excerpt': s['content'][:1600], 'cited': s['label'] in cited}
                    for s in sources.values()]
         return self._result(trace_id, config_id, spec, mode, contract, context, tools_summary, usage, trace, started,
                             fallbacks, retrieved_ids, context_ids)

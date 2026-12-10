@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DOCUMENTS = ROOT / 'extracted/jsonl/corpus_documents.jsonl'
 CHUNKS = ROOT / 'extracted/jsonl/corpus_chunks.jsonl'
-DEFAULT_CSV = ROOT / 'tests/BENCHMARK QUERY NLP - v2.csv'
+DEFAULT_CSV = ROOT / 'tests/BENCHMARK QUERY NLP - fix.csv'
 DEFAULT_OUT = ROOT / 'tests/benchmark_v2.jsonl'
 DEFAULT_QRELS = ROOT / 'tests/qrels_v2.jsonl'
 DEFAULT_REPORT = ROOT / 'outputs/benchmark_v2_mapping_report.json'
@@ -228,23 +228,57 @@ def has_locator(locators):
 
 
 def parse_relevant_final(text):
+    raw_text = re.sub(r'\s+', ' ', str(text or '')).strip()
+    if not raw_text or raw_text == '-':
+        return []
+    # Normalisasi salah ketik umum seperti "PP No. 28 Tahun 220 Ayat 1" -> "PP No. 28 Tahun 2025 Pasal 220 Ayat 1"
+    raw_text = re.sub(r'\b(PP\s*(?:Nomor|No\.?)?\s*28\s*Tahun)\s+220\b', r'\1 2025 Pasal 220', raw_text, flags=re.I)
+
     segments = []
     current = None
-    for chunk in re.split(r';', str(text or '')):
-        chunk = re.sub(r'\s+', ' ', chunk).strip()
-        if not chunk:
+    # Pisahkan antar-klausul/regulasi pada ';', '&', ' / ', atau ' jo '
+    parts = re.split(r'\s*(?:;|&|\s/\s|\bjo\.?\s+)\s*', raw_text, flags=re.I)
+    for part in parts:
+        part = part.strip(' ,.')
+        if not part:
             continue
-        reg = extract_regulation(chunk)
-        if reg:
-            current = reg
-        inherited = reg or (current if has_locator(extract_locators(chunk)) else None)
-        segments.append({
-            'text': chunk,
-            'reg': inherited,
-            'explicit_reg': reg is not None,
-            'province': extract_province(chunk),
-            'locators': extract_locators(chunk),
-        })
+        # Jika satu bagian memuat beberapa regulasi yang dihubungkan dengan 'dan', 'serta', atau ','
+        subparts = [part]
+        if len(extract_all_regulations(part)) > 1:
+            split_subs = re.split(
+                r'(?:,\s*(?:serta\s+)?|\s+(?:dan|serta)\s+)(?=(?:penyesuaian\s+dalam\s+)?'
+                r'(?:Pasal\s+\d+\s+)?(?:PP|Peraturan|UU|Undang|PerBPOM|Kepkaban|Keputusan|POJK|Permenko|PMK|Permendag|Permenaker|Perpres|KMA|PER-|Kepgub)\b)',
+                part,
+                flags=re.I,
+            )
+            if len(split_subs) > 1:
+                subparts = [s.strip(' ,.') for s in split_subs if s.strip(' ,.')]
+
+        for chunk in subparts:
+            regs = extract_all_regulations(chunk)
+            locs = extract_locators(chunk)
+            if len(regs) > 1:
+                for r in regs:
+                    current = r
+                    segments.append({
+                        'text': chunk,
+                        'reg': r,
+                        'explicit_reg': True,
+                        'province': extract_province(chunk),
+                        'locators': locs,
+                    })
+            else:
+                reg = regs[0] if regs else None
+                if reg:
+                    current = reg
+                inherited = reg or (current if has_locator(locs) else None)
+                segments.append({
+                    'text': chunk,
+                    'reg': inherited,
+                    'explicit_reg': reg is not None,
+                    'province': extract_province(chunk),
+                    'locators': locs,
+                })
     return segments
 
 
@@ -582,8 +616,9 @@ def match_locators(doc_chunks, locators, context_keywords=None):
     return matched
 
 
-def _find_title_docs(segment_text, documents):
+def _find_title_docs(segment_text, documents, question='', expected_answer=''):
     norm = _normalize(segment_text)
+    q_norm = _normalize(f'{question} {expected_answer}')
     found = []
     if 'per-30' in norm and 'sikp' in norm:
         found.extend(d for d, item in documents.items() if 'sikp' in _normalize(item.get('original_filename')))
@@ -593,9 +628,37 @@ def _find_title_docs(segment_text, documents):
         found.extend(d for d, item in documents.items() if 'buku-003' in _normalize(item.get('original_filename')))
     if 'sihalal' in norm:
         found.extend(d for d, item in documents.items()
-                     if d == 'DOC-135' or 'sihalal' in _normalize(item.get('original_filename')))
-    if 'pedoman kebijakan penyaluran kur' in norm:
+                     if d in ('DOC-127', 'DOC-135') or 'sihalal' in _normalize(item.get('original_filename')))
+    if 'pedoman kebijakan penyaluran kur' in norm or 'pedoman penyaluran kredit usaha rakyat' in norm:
         found.extend(d for d, item in documents.items() if 'permenko 1 tahun 2026' in _normalize(item.get('original_filename')))
+    if 'kbli' in norm or 'klasifikasi baku lapangan usaha' in norm:
+        found.extend(d for d in ('DOC-261', 'DOC-224', 'DOC-266') if d in documents)
+    if 'ssm ekspor' in norm:
+        found.extend(d for d, item in documents.items() if 'ssm ekspor' in _normalize(item.get('original_filename')))
+    if 'analisis pasar' in norm and 'lada' in norm:
+        found.extend(d for d, item in documents.items() if 'pasar lada' in _normalize(item.get('original_filename')))
+    if 'ska' in norm or 'surat keterangan asal' in norm:
+        found.extend(
+            d for d, item in documents.items()
+            if 'surat keterangan asal' in _normalize(item.get('document_title'))
+            or 'ssm ekspor' in _normalize(item.get('original_filename'))
+        )
+    if 'manual coretax' in norm:
+        if 'kode otorisasi' in q_norm and 'DOC-052' in documents:
+            found.append('DOC-052')
+        else:
+            found.extend(
+                d for d, item in documents.items()
+                if 'manual_coretax' in _normalize(item.get('original_filename'))
+            )
+    if 'uu ppn' in norm or 'uu kup' in norm:
+        if 'DOC-019' in documents:
+            found.append('DOC-019')
+    if 'bpjs ketenagakerjaan' in norm and ('pedoman' in norm or 'iuran' in norm or 'sanksi' in norm):
+        found.extend(
+            d for d, item in documents.items()
+            if 'bpjstk' in _normalize(item.get('original_filename'))
+        )
     return _unique(found)
 
 
@@ -612,28 +675,30 @@ def agreement_label(acid, najma):
 
 
 def map_row(row, documents, chunks, doc_regulations, doc_provinces, reg_primary_docs):
-    expected_docs = parse_sources(row.get('expected_source_ids'))
+    # Kolom expected_source_ids sengaja diabaikan; pemetaan murni mengikuti is_answerable dan relevant_final.
+    is_answerable = str(row.get('is_answerable', 'TRUE')).strip().upper() == 'TRUE'
     relevant_final = re.sub(r'\s+', ' ', str(row.get('relevant_final') or '')).strip()
+    if relevant_final == '-':
+        relevant_final = ''
     topic_norm = _normalize(row.get('topic', ''))
     context_kw = (
-        _keywords(f"{row.get('topic', '')} {row.get('relevant_clause', '')} {relevant_final}")
+        _keywords(f"{row.get('topic', '')} {relevant_final}")
         | TOPIC_KEYWORDS.get(topic_norm, set())
     )
     notes = []
-    gold_docs = list(expected_docs)
+    gold_docs = []
     gold_chunks = set()
     any_match = False
     used_fallback = False
     any_regulation = False
-    had_mismatch_in_expected = False
 
-    if not relevant_final:
+    if not is_answerable or not relevant_final:
         return {
             'gold_docs': [],
             'gold_chunks': [],
             'gold_level': 'out_of_corpus',
             'gold_quality': 'out_of_corpus',
-            'mapping_note': 'relevant_final kosong; jawaban tidak ada di korpus',
+            'mapping_note': 'unanswerable atau relevant_final kosong; jawaban tidak ada di korpus',
         }
 
     for segment in parse_relevant_final(relevant_final):
@@ -644,51 +709,45 @@ def map_row(row, documents, chunks, doc_regulations, doc_provinces, reg_primary_
 
         if reg:
             any_regulation = True
-            exact_gold = [
-                doc for doc in expected_docs
-                if regulation_matches(reg, doc_regulations.get(doc, set()), seg_prov, doc_provinces.get(doc))
-            ]
             twin_docs = [
                 doc for doc in reg_primary_docs.get(reg, ())
                 if not seg_prov or doc_provinces.get(doc) in (None, seg_prov)
             ]
-            if exact_gold:
-                segment_docs = _unique(exact_gold + twin_docs)
+            exact_all = [
+                doc for doc in documents
+                if regulation_matches(reg, doc_regulations.get(doc, set()), seg_prov, doc_provinces.get(doc))
+            ]
+            primary_all = [doc for doc in exact_all if is_regulation_document(documents.get(doc, {}), chunks.get(doc))]
+            resolved = _unique(twin_docs + (primary_all or exact_all))
+            if resolved:
+                segment_docs = resolved
                 any_match = True
             else:
-                fallback = [
-                    doc for doc in expected_docs
+                fallback_all = [
+                    doc for doc in documents
                     if regulation_fallback_matches(reg, doc_regulations.get(doc, set()), seg_prov, doc_provinces.get(doc))
                 ]
-                if len(fallback) == 1:
-                    segment_docs = _unique(fallback + twin_docs)
+                primary_fb = [doc for doc in fallback_all if is_regulation_document(documents.get(doc, {}), chunks.get(doc))]
+                resolved_fb = primary_fb or fallback_all
+                if len(resolved_fb) == 1:
+                    segment_docs = resolved_fb
                     any_match = True
                     used_fallback = True
-                    notes.append(f"regulasi {format_regulation(reg)} tidak persis; fallback ke {fallback[0]}")
+                    notes.append(f"regulasi {format_regulation(reg)} tidak persis; fallback ke {resolved_fb[0]}")
                 else:
-                    exact_all = [
-                        doc for doc in documents
-                        if regulation_matches(reg, doc_regulations.get(doc, set()), seg_prov, doc_provinces.get(doc))
-                    ]
-                    primary_all = [doc for doc in exact_all if is_regulation_document(documents.get(doc, {}), chunks.get(doc))]
-                    resolved = primary_all or exact_all
-                    if resolved:
-                        had_mismatch_in_expected = True
-                        segment_docs = resolved
-                        notes.append(
-                            f"regulasi {format_regulation(reg)} dipetakan ke korpus: {', '.join(sorted(resolved)[:3])}"
-                        )
-                    else:
-                        notes.append(
-                            f"regulasi {format_regulation(reg)} tidak ada di korpus; locator segmen dilewati"
-                        )
-                        segment_docs = []
+                    notes.append(
+                        f"regulasi {format_regulation(reg)} tidak ada di korpus; locator segmen dilewati"
+                    )
+                    segment_docs = []
         else:
-            titled = _find_title_docs(segment['text'], documents)
+            titled = _find_title_docs(
+                segment['text'], documents,
+                question=row.get('query', ''),
+                expected_answer=row.get('expected_answer', ''),
+            )
             if titled:
-                segment_docs = _unique(titled + [d for d in expected_docs if not doc_regulations.get(d)])
-            else:
-                segment_docs = list(expected_docs)
+                segment_docs = titled
+                any_match = True
 
         for doc in segment_docs:
             if doc not in gold_docs:
@@ -698,6 +757,15 @@ def map_row(row, documents, chunks, doc_regulations, doc_provinces, reg_primary_
                 gold_chunks.update(matched)
             elif has_locator(segment['locators']):
                 notes.append(f"locator tidak cocok di {doc}")
+
+    # Pencocokan kode KBLI 5 digit spesifik bila rujukan adalah dokumen KBLI 2020
+    if not gold_chunks and gold_docs and 'kbli' in _normalize(relevant_final):
+        kbli_codes = set(re.findall(r'\bKBLI\s+(\d{5})\b', str(row.get('expected_answer') or ''), re.I))
+        if kbli_codes:
+            for doc in gold_docs:
+                for ch in _filter_penjelasan(chunks.get(doc, [])):
+                    if any(code in str(ch.get('content') or '') for code in kbli_codes):
+                        gold_chunks.add(ch['chunk_id'])
 
     if not gold_chunks and gold_docs:
         tiny_chunks = set()
@@ -714,14 +782,12 @@ def map_row(row, documents, chunks, doc_regulations, doc_provinces, reg_primary_
     else:
         gold_level = 'doc_only'
 
-    if any_match and not had_mismatch_in_expected:
+    if not gold_docs:
+        quality = 'out_of_corpus'
+    elif any_match:
         quality = 'fallback' if used_fallback else 'ok'
-    elif any_match and had_mismatch_in_expected:
-        quality = 'ok'
     elif not any_regulation:
         quality = 'unknown'
-    elif any(is_regulation_document(documents.get(doc, {}), chunks.get(doc)) for doc in expected_docs):
-        quality = 'suspect'
     else:
         quality = 'secondary'
 
@@ -794,6 +860,8 @@ def build_dataset(csv_path=DEFAULT_CSV):
 
     records = []
     for row in rows:
+        raw_rf = re.sub(r'\s+', ' ', str(row.get('relevant_final') or '')).strip()
+        clean_rf = '' if raw_rf == '-' else raw_rf
         mapped = map_row(row, documents, chunks, doc_regs, doc_provs, reg_primary_docs)
         record = {
             'id': row.get('id', '').strip(),
@@ -804,26 +872,18 @@ def build_dataset(csv_path=DEFAULT_CSV):
             'query_type': row.get('query_type', '').strip(),
             'is_answerable': str(row.get('is_answerable', '')).strip().upper() == 'TRUE',
             'expected_answer': row.get('expected_answer', ''),
-            'expected_source_ids': parse_sources(row.get('expected_source_ids')),
-            'relevant_clause': row.get('relevant_clause', ''),
-            'relevant_final': re.sub(r'\s+', ' ', str(row.get('relevant_final') or '')).strip(),
-            'acid': str(row.get('Acid', '')).strip(),
-            'najma': str(row.get('Najma', '')).strip(),
-            'agreement': agreement_label(row.get('Acid'), row.get('Najma')),
-            'keputusan': row.get('Keputusan', ''),
+            'relevant_final': clean_rf,
             **mapped,
         }
         records.append(record)
 
     levels = Counter(record['gold_level'] for record in records)
     qualities = Counter(record['gold_quality'] for record in records)
-    agreements = Counter(record['agreement'] for record in records)
     report = {
         'csv': str(csv_path),
         'total': len(records),
         'gold_level': dict(levels),
         'gold_quality': dict(qualities),
-        'agreement': dict(agreements),
         'is_answerable': dict(Counter('TRUE' if record['is_answerable'] else 'FALSE'
                                       for record in records)),
         'out_of_corpus_ids': [record['id'] for record in records
@@ -831,15 +891,13 @@ def build_dataset(csv_path=DEFAULT_CSV):
         'chunk_rows': [record['id'] for record in records if record['gold_level'] == 'chunk'],
         'doc_only_rows': [record['id'] for record in records if record['gold_level'] == 'doc_only'],
         'suspect_rows': [
-            {'id': record['id'], 'expected_source_ids': record['expected_source_ids'],
-             'gold_docs': record['gold_docs'], 'relevant_final': record['relevant_final'],
-             'note': record['mapping_note']}
+            {'id': record['id'], 'gold_docs': record['gold_docs'],
+             'relevant_final': record['relevant_final'], 'note': record['mapping_note']}
             for record in records if record['gold_quality'] == 'suspect'
         ],
         'secondary_rows': [
-            {'id': record['id'], 'expected_source_ids': record['expected_source_ids'],
-             'gold_docs': record['gold_docs'], 'relevant_final': record['relevant_final'],
-             'note': record['mapping_note']}
+            {'id': record['id'], 'gold_docs': record['gold_docs'],
+             'relevant_final': record['relevant_final'], 'note': record['mapping_note']}
             for record in records if record['gold_quality'] == 'secondary'
         ],
         'unmapped_locator_rows': [
@@ -896,9 +954,9 @@ def main(argv=None):
 
     print(json.dumps({
         'total': report['total'],
+        'is_answerable': report['is_answerable'],
         'gold_level': report['gold_level'],
         'gold_quality': report['gold_quality'],
-        'agreement': report['agreement'],
         'avg_gold_chunks': round(report['avg_gold_chunks'], 2),
         'qrels_entries': len(qrels),
         'dataset': str(args.out),
