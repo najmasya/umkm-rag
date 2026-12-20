@@ -680,7 +680,7 @@ SK No 191968 A
 
 <!-- Page 16 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 - 16f. tidak dibedakan berdasarkan besaran luran
 Peserta; dan/atau
 g. bukan cakupan program lain.
@@ -1267,7 +1267,7 @@ SK No 198490 A
 
 <!-- Page 30 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -30-
 (4) Monitoring dan evaluasi sebagaimana dimaksud pada
 ayat (1) dilaksanakan secara terpadu dan dilakukan

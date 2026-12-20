@@ -61,7 +61,7 @@ Penjelasan :
 , yaitu bagian satu sisi pandang kemasan produk yang terlihat ketika produk dipajang (di-display) dan memuat keterangan yang sangat penting diketahui oleh konsumen.
 1. Nama jenis pangan olahan
 adalah : pernyataan atau keterangan identitas mengenai Pangan Olahan, yang menunjukkan karakteristik spesifik yang sesuai dengan Kategori Pangan.
-Untuk Pangan Olahan yang telah diatur dalam SNI wajib,  nama jenis Pangan Olahan harus sesuai dengan SNI
+Untuk Pangan Olahan yang telah diatur dalam SNI wajib,  nama jenis Pangan Olahan harus sesuai dengan SNI
 Untuk minuman beralkohol yang nama jenisnya tidak tercantum dalam kategori pangan, pada label dicantumkan: ”MINUMAN BERALKOHOL GOLONGAN ....”.
 Jika nama jenis pangan olahan belum ditetapkan dalam kategori pangan, penggunaan nama jenis pangan olahan harus mendapat persetujuan Badan POM
 2. Nama dagang (merek)
@@ -81,15 +81,15 @@ adalah informasi jumlah bahan pangan yang terdapat di dalam kemasan dan dicantum
 Satuan yang digunakan antara lain :
 Padat : miligram (mg), gram (g), kilogram (kg)
 Cair : mililiter (mL) dan liter (L).
-Semi padat :  miligram (mg), gram (g), kilogram (kg), mililiter (ml atau mL), liter (l atau L).
-Selain gramasi, pada berat bersih juga dapat dicantumkan jumlah butir atau biji dan berat per butir atau per biji. Contoh: Berat bersih: 300 g ; Berat bersih: 300 g (isi 20 butir); Berat  bersih: 300 g (10 butir @ 30 g)
+Semi padat :  miligram (mg), gram (g), kilogram (kg), mililiter (ml atau mL), liter (l atau L).
+Selain gramasi, pada berat bersih juga dapat dicantumkan jumlah butir atau biji dan berat per butir atau per biji. Contoh: Berat bersih: 300 g ; Berat bersih: 300 g (isi 20 butir); Berat  bersih: 300 g (10 butir @ 30 g)
 Bobot tuntas
 berlaku untuk pangan padat yang menggunakan medium cair
 dihitung dengan cara pengurangan berat bersih dengan berat medium cair, dan dibuktikan dengan hasil analisa.
-Contoh :  Ikan tuna dalam saus cabai (Berat bersih : 155 g, bobot tuntas : 95 g)
+Contoh :  Ikan tuna dalam saus cabai (Berat bersih : 155 g, bobot tuntas : 95 g)
 4. Alamat produsen atau importir
 yang dicantumkan paling sedikit meliputi : nama kota, kode pos, dan Indonesia
-Untuk pangan yang diproduksi sendiri atau diimpor, dicantumkan  “Diproduksi oleh ... , Diimpor oleh. Contoh : Diproduksi oleh : PT. Segar Pagi, Sukabumi ,12345, Indonesia ; Diimpor oleh : PT. Pangan Selamat, Batam, 98765, Indonesia
+Untuk pangan yang diproduksi sendiri atau diimpor, dicantumkan  “Diproduksi oleh ... , Diimpor oleh. Contoh : Diproduksi oleh : PT. Segar Pagi, Sukabumi ,12345, Indonesia ; Diimpor oleh : PT. Pangan Selamat, Batam, 98765, Indonesia
 Untuk pangan olahan yang diproduksi melalui kontrak, maka dicantumkan nama dan alamat pihak pemberi kontrak dan pihak penerima kontrak, dengan tulisan: “Diproduksi oleh ... untuk ...” , ”Dikemas oleh ...untuk ... ”. Contoh : Diproduksi oleh : PT. Bintang Terang, Surabaya, 67890, Indonesia Untuk : PT. Bulan Gemerlap, Jakarta, 12134, Indonesia
 Untuk pangan olahan yang diproduksi berdasarkan lisensi, dicantumkan : “Diproduksi oleh ... di bawah lisensi …”
 Untuk produsen yang bekerja sama dengan distributor untuk mendistribusikan produknya, maka harus dicantumkan : Diproduksi oleh .... , Didistribusikan oleh…”.
@@ -104,18 +104,18 @@ kurang
 dari atau sama dengan 3 (tiga) bulan, keterangan kedaluwarsa yang dicantumkan meliputi : tanggal, bulan dan tahun.
 Jika masa simpan
 lebih
-dari 3 (tiga) bulan, keterangan kedaluwarsa yang dicantumkan meliputi :  tanggal, bulan dan tahun; atau bulan dan tahun.
+dari 3 (tiga) bulan, keterangan kedaluwarsa yang dicantumkan meliputi :  tanggal, bulan dan tahun; atau bulan dan tahun.
 Pencantuman keterangan kedaluwarsa pada label didahului dengan tulisan : “Baik digunakan sebelum”
 Contoh :
-Baik digunakan sebelum  : 31-12-2022; Baik digunakan sebelum: lihat bagian lain (belakang/samping/atas/bawah) kemasan
+Baik digunakan sebelum  : 31-12-2022; Baik digunakan sebelum: lihat bagian lain (belakang/samping/atas/bawah) kemasan
 7. Nomor PB-UMKU
 (sebelumnya disebut Nomor Izin Edar/NIE)
-adalah nomor yang diberikan bagi Pangan Olahan dalam rangka peredaran Pangan yang tercantum pada PB-UMKU (Perizinan Berusaha Untuk Menunjang Kegiatan Usaha). Nomor PB- UMKU terdiri dari 15 digit angka. Pencantuman Nomor PB-UMKU  pangan olahan produksi dalam negeri diawali dengan tulisan “BPOM RI MD” sedangkan untuk produk impor diawali dengan tulisan “BPOM RI ML” yang diikuti oleh 15 digit angka.
+adalah nomor yang diberikan bagi Pangan Olahan dalam rangka peredaran Pangan yang tercantum pada PB-UMKU (Perizinan Berusaha Untuk Menunjang Kegiatan Usaha). Nomor PB- UMKU terdiri dari 15 digit angka. Pencantuman Nomor PB-UMKU  pangan olahan produksi dalam negeri diawali dengan tulisan “BPOM RI MD” sedangkan untuk produk impor diawali dengan tulisan “BPOM RI ML” yang diikuti oleh 15 digit angka.
 Contoh : BPOM RI MD 238512023004
 001
 Informasi pada Bagian Lain Label
 Informasi pada bagian lain label antara lain
-Daftar bahan yang digunakan/komposisi  dan Pencantuman jumlah bahan baku (QUID)
+Daftar bahan yang digunakan/komposisi  dan Pencantuman jumlah bahan baku (QUID)
 Tanggal dan kode produksi
 Keterangan/petunjuk penyajian/penggunaan
 Keterangan/petunjuk penyimpanan
@@ -126,7 +126,7 @@ Penjelasan :
 1.
 Daftar Bahan yang Digunakan/Komposisi
 adalah daftar bahan yang digunakan meliputi Bahan Baku, BTP dan bahan penolong. Bahan penolong tidak wajib dicantumkan pada daftar bahan/komposisi label.
-Penulisannya didahului dengan tulisan : “daftar bahan”;  “bahan yang digunakan”;  “bahan-bahan”; atau  “komposisi”.
+Penulisannya didahului dengan tulisan : “daftar bahan”;  “bahan yang digunakan”;  “bahan-bahan”; atau  “komposisi”.
 Pencantuman nama bahan disusun secara berurutan dimulai dari bahan yang digunakan paling banyak.
 Nama bahan merupakan nama lazim yang lengkap dan tidak berupa singkatan. Untuk bahan yang bersumber dari hewan atau tanaman harus dicantumkan nama bahan diikuti dengan asal bahan.
 Contoh : lemak sapi, kolagen ikan, krimer nabati, pengemulsi nabati
@@ -144,7 +144,7 @@ Produk nuget isi keju , wajib dicantumkan persentase keju
 Terdapat gambar jeruk, wajib dicantumkan persentase buah jeruk
 Pencantuman komposisi produk bakso sapi : Daging Sapi
 (50%),
-Tepung Terigu,    Bawang Putih, Bawang Merah, Lada, Garam, Gula
+Tepung Terigu,    Bawang Putih, Bawang Merah, Lada, Garam, Gula
 Persentase kandungan bahan pada daftar bahan juga wajib dicantumkan jika pada label tercantum tulisan : “dari (diikuti nama bahan)” dan tulisan “dengan (diikuti nama bahan)”
 Contoh :
 Dibuat dari susu segar, wajib dicantumkan persentase susu
@@ -154,16 +154,16 @@ Dibuat dengan pucuk daun teh, wajib dicantumkan persentase daun teh
 paling sedikit memuat informasi mengenai riwayat produksi Pangan pada kondisi dan waktu tertentu, dapat berupa nomor bets (batch) dan/atau waktu produksi. Tanggal dan kode produksi dapat dicantumkan terpisah dari keterangan pada label dan harus disertai dengan petunjuk tempat pencantuman kode produksi.
 Contoh :
 Kode Produksi : 11 01 14 I (memuat tahun, bulan, tanggal, no batch)
-Kode produksi :  (lihat bagian belakang kemasan)
+Kode produksi :  (lihat bagian belakang kemasan)
 3.
 Keterangan/petunjuk penyajian/penggunaan
-Mencakup informasi tentang cara penyiapan dan saran penyajian untuk pangan olahan yang  memerlukan penyiapan sebelum disajikan atau digunakan. Pencantuman  berupa cara penyiapan seperti dilarutkan dengan air, direbus atau digoreng
+Mencakup informasi tentang cara penyiapan dan saran penyajian untuk pangan olahan yang  memerlukan penyiapan sebelum disajikan atau digunakan. Pencantuman  berupa cara penyiapan seperti dilarutkan dengan air, direbus atau digoreng
 Wajib dicantumkan tulisan “saran penyajian” yang berdekatan dengan gambar sajian, dan dapat disertakan gambar bahan pangan lainnya selama fungsinya lazim dalam penyajian (misalnya sebagai garnish).
 4. Keterangan/petunjuk penyimpanan
 Wajib dicantumkan untuk pangan olahan dengan masa simpan yang dipengaruhi oleh kondisi penyimpanan dan harus disimpan pada kondisi penyimpanan khusus. Untuk pangan yang disimpan beku, cara penyimpanan dicantumkan berdekatan dengan keterangan kedaluwarsa.
 Pangan Olahan yang tidak lazim dikonsumsi untuk satu kali makan atau dimaksudkan untuk lebih dari 1 (satu) saji, wajib mencantumkan keterangan tentang cara penyimpanan setelah kemasan dibuka.
 5. Keterangan 2 (dua) Dimensi (2D Barcode)/QR Code
-Pada Label wajib dicantumkan 2 (dua) dimensi (2D Barcode).  2D barcode dapat dipindai menggunakan aplikasi BPOM Mobile
+Pada Label wajib dicantumkan 2 (dua) dimensi (2D Barcode).  2D barcode dapat dipindai menggunakan aplikasi BPOM Mobile
 Tujuannya : Melindungi masyarakat dari produk yang tidak memenuhi persyaratan, partisipasi aktif masyarakat dalam pengawasan produk, mencegah beredarnya pangan olahan tanpa NIE dan/atau NIE palsu
 Keterangan 2D barcode disiapkan dengan membuat kotak persegi kosong bertuliskan BPOM RI
 Contoh : 2D barcode yang sudah mendapatkan perizinan berusaha
@@ -176,7 +176,7 @@ Pencantuman ING tidak wajib untuk : kopi bubuk, kopi instan, kopi celup, kopi de
 ING dilarang dicantumkan pada label minuman beralkohol
 Tabel ING memiliki beberapa format. Format informasi lanjut tentang ING dapat dilihat pada
 fitur Peraturan- Informasi Nilai Gizi
-Contoh Tabel ING  :
+Contoh Tabel ING  :
 7. Peringatan dan Keterangan
 (Lihat pada penjelasan selanjutnya)
 Label untuk pangan olahan yang dijual B to B
@@ -197,7 +197,7 @@ e. keterangan kedaluwarsa.
 Keterangan pada Label Pangan : Keterangan alergen
 Dicantumkan jika mengandung bahan alergen atau diproduksi menggunakan sarana produksi yang sama dengan Pangan Olahan yang mengandung Alergen
 Bahan alergen : serealia mengandung gluten, yaitu gandum, rye, barley, oats, spelt atau strain hibrida; telur; ikan, krustase (udang, lobster, kepiting), moluska (tiram, kerang, bekicot, atau siput laut); kacang tanah (peanut), kedelai; susu (termasuk laktosa); kacang pohon (tree nuts) termasuk kacang kenari, almond, hazelnut, walnut, kacang pecan, kacang Brazil, kacang pistachio, kacang Macadamia atau kacang Queensland, kacang mede; dan sulfit (dapat berupa belerang dioksida, natrium sulfit, natrium bisulfit, natrium metabisulfit, kalium sulfit, kalium bisulfit, kalium metabisulfit, dan kalsium bisulfit) dengan kandungan paling sedikit 10 mg/kg (sepuluh miligram per kilogram) dihitung sebagai SO2 untuk produk siap konsumsi
-Pengecualian  jika bahan alergen telah mengalami proses pemurnian lebih lanjut meliputi : produk serealia antara lain sirup glukosa (termasuk dekstrosa), maltodekstrin, fruktosa, dan gula alkohol; produk perikanan dapat berupa gelatin, minyak ikan; produk kedelai dapat berupa minyak; lemak kedelai dan
+Pengecualian  jika bahan alergen telah mengalami proses pemurnian lebih lanjut meliputi : produk serealia antara lain sirup glukosa (termasuk dekstrosa), maltodekstrin, fruktosa, dan gula alkohol; produk perikanan dapat berupa gelatin, minyak ikan; produk kedelai dapat berupa minyak; lemak kedelai dan
 lesitin
 ; RRR
 alpha tocopherol; alpha tocopherol; gama tocopherol; alpha tocotrienol
@@ -253,8 +253,8 @@ Penjelasan dapat berupa keterangan yang menjadi pembeda dan pangan Olahan sejeni
 Keterangan pada Label : Keterangan alami, murni, 100%, dengan ... (diikuti nama bahan), dari (diikuti nama bahan), segar, dan asli
 Pernyataan “alami” untuk pangan olahan yang tidak dicampur dan tidak diproses; atau Pangan Olahan yang diproses secara fisika tetapi tidak merubah sifat dan kandungannya
 Pernyataan “murni” atau “100%” untuk Pangan Olahan yang tidak ditambahkan/dicampur dengan bahan lain
-Pernyataan “Dengan (diikuti nama bahan)”  jika bahan tersebut merupakan salah satu bahan baku yang digunakan dalam Pangan Olahan yang bersangkutan.
-Pernyataan “Dari (diikuti nama bahan)”  jika bahan tersebut merupakan salah satu bahan baku utama yang digunakan dalam Pangan Olahan yang bersangkutan (kandungan bahan tersebut minimal 50%)
+Pernyataan “Dengan (diikuti nama bahan)”  jika bahan tersebut merupakan salah satu bahan baku yang digunakan dalam Pangan Olahan yang bersangkutan.
+Pernyataan “Dari (diikuti nama bahan)”  jika bahan tersebut merupakan salah satu bahan baku utama yang digunakan dalam Pangan Olahan yang bersangkutan (kandungan bahan tersebut minimal 50%)
 Pernyataan “segar” tidak boleh digunakan pada Label Pangan yang terbuat dari Pangan Olahan antara atau Pangan Olahan lainnya
 Pernyataan “asli” tidak dapat digunakan untuk Pangan Olahan yang dicampur dengan bahan yang dapat mengaburkan keasliannya, seperti penggunaan perisa.
 Keterangan pada Label : Keterangan Pilihan Lebih Sehat
@@ -262,7 +262,7 @@ Ketentuan tentang logo pilihan lebih sehat diatur dalam Peraturan BPOM 26 Tahun 
 Klik di sini
 )
 Pangan Olahan yang mencantumkan tabel ING dapat mencantumkan logo dengan tulisan “pilihan lebih sehat” pada bagian Label yang paling mudah dilihat dan dibaca.
-Tujuan pencantuman logo pilihan lebih sehat adalah untuk membantu konsumen memilih produk pangan yang lebih sehat apabila dibandingkan dengan produk  sejenis dan dikonsumsi dalam jumlah wajar
+Tujuan pencantuman logo pilihan lebih sehat adalah untuk membantu konsumen memilih produk pangan yang lebih sehat apabila dibandingkan dengan produk  sejenis dan dikonsumsi dalam jumlah wajar
 Pangan Olahan yang akan mencantumkan logo “pilihan lebih sehat” harus memenuhi kriteria profil gizi (nutrient profile) yang ditetapkan untuk setiap jenis Pangan Olahan
 Profil Gizi terdapat pada
 fitur Profil Gizi Untuk Logo Pilihan Lebih Sehat
@@ -273,7 +273,7 @@ Pengawasan Pangan Organik diatur dalam Peraturan Kepada BPOM RI No 1 tahun 2017 
 Klik di sini
 )
 Pangan Olahan Organik adalah makanan atau minuman yang berasal dari pangan organik hasil proses dengan cara atau metode tertentu, dengan atau tanpa bahan tambahan yang diizinkan
-Pangan yang telah memenuhi persyaratan dan data dukung pangan organik  dapat mencantumkan tulisan ”organik” dan logo organik Indonesia pada label.
+Pangan yang telah memenuhi persyaratan dan data dukung pangan organik  dapat mencantumkan tulisan ”organik” dan logo organik Indonesia pada label.
 Tulisan “organik” dicantumkan setelah penulisan nama jenis
 Data dukung pangan organik :
 Pangan Olahan dalam negeri : sertifikat organik dari Lembaga Sertifikasi Organik (LSO) Indonesia
@@ -318,7 +318,7 @@ adalah
 logo yang hak ciptanya dimiliki Kementerian Lingkungan Hidup yang menyatakan bahwa sebuah produk tertentu telah memenuhi aspek lingkungan meliputi perolehan bahan baku atau sumber daya alam, proses produksi, distribusi, penggunaan, dan/atau pembuangan sisa suatu produk.
 Logo ekolabel terdiri dari Logo Ekolabel Indonesia dan Logo Ekolabel Swadeklarasi Indonesia.
 Logo Ekolabel Indonesia
-adalah logo yang diberikan terhadap suatu produk tertentu yang telah disertifikasi oleh Lembaga Sertifikasi Ekolabel (LSE) dan  mendapatkan persetujuan pencantuman Logo Ekolabel dari Menteri Lingkungan Hidup.
+adalah logo yang diberikan terhadap suatu produk tertentu yang telah disertifikasi oleh Lembaga Sertifikasi Ekolabel (LSE) dan  mendapatkan persetujuan pencantuman Logo Ekolabel dari Menteri Lingkungan Hidup.
 Gambar :
 Logo Ekolabel Swadeklarasi Indonesia
 adalah logo ekolabel yang diberikan terhadap suatu produk tertentu berdasarkan hasil verifikasi dari Lembaga Verifikasi Ekolabel dan mendapatkan persetujuan Menteri Lingkungan Hidup berupa Surat Persetujuan Pencantuman Logo Ekolabel Swadeklarasi Indonesia dari Kementrian Lingkungan Hidup dan Kehutanan (KLHK)
@@ -349,8 +349,8 @@ Pangan Olahan yang tidak termasuk Pangan Olahan antara meliputi:
 Pangan Olahan yang lazim dikonsumsi secara langsung;
 Pangan Olahan yang dapat ditambahkan/ dikonsumsi dengan pangan lain yang tidak memerlukan pengolahan lebih lanjut dapat berupa margarin, mentega, gula, garam, krimer, dan santan; atau
 Pangan Olahan yang diolah secara sederhana dengan penambahan air dapat berupa bubuk agar, coklat bubuk, dan mi instan.
-Klaim yang digunakan untuk Pangan Olahan antara adalah  :
-Klaim Kandungan Zat Gizi untuk Pangan Olahan antara yang diwajibkan ditambahkan Zat Gizi tertentu (dalam rangka penanggulangan masalah gizi sesuai dengan ketentuan peraturan perundang-undangan);  dan/atau
+Klaim yang digunakan untuk Pangan Olahan antara adalah  :
+Klaim Kandungan Zat Gizi untuk Pangan Olahan antara yang diwajibkan ditambahkan Zat Gizi tertentu (dalam rangka penanggulangan masalah gizi sesuai dengan ketentuan peraturan perundang-undangan);  dan/atau
 Klaim gluten
 Klaim pada Produk MP-ASI
 Produk MP-ASI hanya dapat mencantumkan :
@@ -370,7 +370,7 @@ Jenis Klaim pada Label Pangan Olahan
 Klaim pada label meliputi :
 a.
 Klaim Gizi/Nongizi.
-Zat gizi/non gizi meliputi : Zat Gizi yang telah ditetapkan dalam ALG,  Zat Gizi lain dan zat non gizi yang telah ditetapkan sesuai dengan ketentuan peraturan perundang-undangan;
+Zat gizi/non gizi meliputi : Zat Gizi yang telah ditetapkan dalam ALG,  Zat Gizi lain dan zat non gizi yang telah ditetapkan sesuai dengan ketentuan peraturan perundang-undangan;
 Klaim kandungan zat gizi/zat Nongizi (
 unduh Klaim Kandungan Zat Gizi Bebas/Rendah dan Klaim Kandungan Zat Gizi Tinggi/Sumber)
 Klaim perbandingan zat gizi/Zat Nongizi (
@@ -427,7 +427,7 @@ Penekanan dalam bentuk tulisan dan/atau gambar terkait kandungan BTP
 Top Five Kesalahan Pada Label Pangan Olahan
 Berikut 5 kesalahan utama yang sering ditemui pada Label Pangan Olahan :
 Informasi Wajib dan Informasi yang dilarang
-:  Informasi Wajib tidak dicantumkan, Informasi yang dilarang dicantumkan
+:  Informasi Wajib tidak dicantumkan, Informasi yang dilarang dicantumkan
 Informasi pada bagian utama label dan bagian lain label
 : Tertukar antara informasi yang harus dicantumkan di bagian utama label dengan informasi yang dicantumkan di bagian lain label
 Komposisi
@@ -443,7 +443,7 @@ mengandung pemanis buatan
 2. Keterangan pada Pangan Olahan
 untuk penderita diabetes dan/atau makanan berkalori rendah yang menggunakan pemanis buatan
 wajib dicantumkan tulisan "Untuk penderita diabetes dan/atau orang yang membutuhkan makanan berkalori rendah”.
-3.  Keterangan pada Pangan Olahan yang
+3.  Keterangan pada Pangan Olahan yang
 menggunakan pemanis buatan aspartam
 , wajib dicantumkan peringatan “Mengandung fenilalanin, tidak cocok untuk penderita fenilketonurik”.
 4. Keterangan pada Pangan Olahan yang

@@ -1,0 +1,42 @@
+{
+  "hardware": {
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "gpu_name": "Tesla T4",
+    "gpu_vram_gb": 14.56,
+    "peak_vram_allocated_gb": 6.89
+  },
+  "hyperparameters": {
+    "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "quantization": "4-bit NF4 double-quant (QLoRA)",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "learning_rate": 0.0002,
+    "epochs": 3,
+    "batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "effective_batch_size": 8,
+    "max_length": 2560,
+    "seed": 42,
+    "trainable_params": 18464768,
+    "all_params": 1562179072,
+    "trainable_pct": 1.182
+  },
+  "dataset": {
+    "train_rows": 252,
+    "val_rows": 58,
+    "checkpoint_selection": "best eval_loss on lora_val.jsonl (never test)"
+  }
+}

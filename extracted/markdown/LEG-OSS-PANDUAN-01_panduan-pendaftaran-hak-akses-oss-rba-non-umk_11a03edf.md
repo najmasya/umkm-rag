@@ -23,19 +23,19 @@ extracted_at: "2026-11-21 11:28:58"
 PANDUAN PENDAFTARAN HAK AKSES OSS RBA
 Adapun untuk melakukan proses pendaftaran hak akses OSS RBA dapat mengikuti
 langkah-langkah sebagai berikut:
-1.​ Kunjungi https://oss.go.id/, klik DAFTAR.
+1. Kunjungi https://oss.go.id/, klik DAFTAR.
 
-2.​ Lengkapi form Verifikasi Data. Pilih Jenis Pelaku Usaha dan masukkan nomor NIK dan Email
+2. Lengkapi form Verifikasi Data. Pilih Jenis Pelaku Usaha dan masukkan nomor NIK dan Email
 Anda. Lalu klik tombol VERIFIKASI.
 
 <!-- Page 2 -->
-3.​ Cek Email Anda dan masukan kode Verifikasi yang Anda terima. Anda juga dapat mengubah
+3. Cek Email Anda dan masukan kode Verifikasi yang Anda terima. Anda juga dapat mengubah
 Email dengan mengklik pada tombol UBAH EMAIL.
 
-4.​ Buat Kata Sandi Anda.
+4. Buat Kata Sandi Anda.
 
 <!-- Page 3 -->
-5.​ Lengkapi Data Profil Pelaku Usaha sesuai dengan KTP Elektronik yang terdaftar di Dukcapil.
+5. Lengkapi Data Profil Pelaku Usaha sesuai dengan KTP Elektronik yang terdaftar di Dukcapil.
 
 <!-- Page 4 -->
 Setelah melengkapi form, baca dan pahami Syarat dan Ketentuan serta Kebijakan Privasi

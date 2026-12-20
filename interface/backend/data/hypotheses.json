@@ -1,0 +1,22 @@
+{
+  "A1": {
+    "text": "Heading-aware dan hierarchical chunking akan menaikkan passage recall dan groundedness dibanding fixed karena pasal/ayat tidak terpotong; biaya: index lebih besar (hierarchical) dan konteks lebih panjang.",
+    "saved_at": "2026-12-04T08:00:34.210854+00:00"
+  },
+  "A2": {
+    "text": "Hybrid > dense dan BM25 pada istilah teknis (NIB, KBLI, SPP-IRT) karena sinyal leksikal dan semantik saling melengkapi; reranking menambah nDCG@10 dengan kenaikan latensi.",
+    "saved_at": "2026-12-04T09:06:30.799184+00:00"
+  },
+  "A4": {
+    "text": "Adapter menaikkan kepatuhan pada kontrak output dan Macro-F1 verdict, tetapi dapat meregresi kasus no-evidence dan menurunkan performa OOD bila data train sempit.",
+    "saved_at": "2026-12-11T08:52:05.699486+00:00"
+  },
+  "A6": {
+    "text": "Adaptive retrieval unggul pada multi-hop dan no-evidence (retry + abstain), setara pada easy, dengan biaya per kualitas lebih tinggi.",
+    "saved_at": "2026-12-12T19:48:41.832558+00:00"
+  },
+  "A5": {
+    "text": "Tool temporal-check meningkatkan temporal accuracy pada slice temporal/conflict; unsafe call rate tetap 0 berkat lapisan otorisasi, dengan biaya latensi tambahan.",
+    "saved_at": "2026-12-14T14:48:34.338829+00:00"
+  }
+}

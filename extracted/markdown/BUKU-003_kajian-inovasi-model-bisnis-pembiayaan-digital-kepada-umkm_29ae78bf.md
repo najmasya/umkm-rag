@@ -598,7 +598,7 @@ Rekomendasi
 Kebijakan Implementasi untuk Model Bisnis Pembiayaan Digital
 166
 7.2.2
-Model Generik Inovasi Pembiayaan Digital UMKM
+Model Generik Inovasi Pembiayaan Digital UMKM
 174
 6.2.3
 Pencairan dan Pembayaran
@@ -3409,7 +3409,7 @@ alternatif yang
 masif
 OJK
 • Risiko
-kredit UMKM
+kredit UMKM
 • Crowdfunding
 Kementerian
 BUMN
@@ -3418,7 +3418,7 @@ PADI
 Kemenperindag
 • Izin formal
 untuk UMKM
-Perlu platform
+Perlu platform
 penyaluran
 dana melalui
 edukasi digital
@@ -3852,7 +3852,7 @@ skala produksi UMKM ini
 Menurut pandangan saya,
 pembiayaan digital dapat
 membantu saya memperluas
-potensi pasar UMKM ini
+potensi pasar UMKM ini
 1,34
 10,70
 13,71
@@ -7780,7 +7780,7 @@ layanan fintech.
 <!-- Page 186 -->
 174
 Kajian Inovasi Model Bisnis Pembiayaan Digital kepada UMKM
-7.2.2. Model Generik Inovasi Pembiayaan Digital UMKM
+7.2.2. Model Generik Inovasi Pembiayaan Digital UMKM
 Gambar berikut merupakan model generik dari Inovasi Pembiayaan Digital dari
 beberapa pihak. Sebagaimana menilik benchmark best practices negara lain,
 maka pada rekomendasi model bisnis pembiayaan digital ini, terdapat suatu
@@ -7961,8 +7961,8 @@ small and medium enterprises. Studies in Business and Economics,
 17(3), 190-203. doi:10.2478/sbe-2022-0055
 Prijadi, R., Wulandari, P., Pinagara, F. A., & Desiana, P. M. (2022). The
 Dynamics of Micro and Small Enterprises (MSE) toward Bankability
-with Coronavirus Pandemic Adjustment. Journal of Open Innovation:
-Technology, Market, and Complexity, 8(4), 193.
+with Coronavirus Pandemic Adjustment. Journal of Open Innovation:
+Technology, Market, and Complexity, 8(4), 193.
 SME Finance Forum. (2022). https://www.smefinanceforum.org/post/usd-2million-funding-for-sme-digital-lender-aspiria-in-mexico
 Stiglitz, J. E., & Weiss, A. (1981). Credit rationing in markets with imperfect
 information. The American economic review, 71(3), 393-410.

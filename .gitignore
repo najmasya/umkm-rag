@@ -12,3 +12,22 @@ __pycache__/
 # Security test outputs
 tests/security/results/*.json
 !tests/security/results/.gitkeep
+
+# Local environment & interface artifacts
+.env
+interface/frontend/node_modules/
+interface/frontend/dist/
+interface/backend/data/logs/
+interface/backend/data/runs/
+interface/backend/smoke.log
+
+# Large LoRA / GGUF binary artifacts (keep JSON logs & loss_curve.png trackable)
+training/artifacts/*.gguf
+training/artifacts/*.zip
+training/artifacts/merged_fp16/
+training/artifacts/checkpoints/
+
+
+# Generated A1 chunking corpora (>100MB, rebuild via python -m src.retrieval.chunking)
+extracted/jsonl/corpus_chunks_fixed.jsonl
+extracted/jsonl/corpus_chunks_hierarchical.jsonl

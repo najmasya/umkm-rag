@@ -1663,7 +1663,7 @@ SPT kertas ditolak PPDDP (untuk SPT OP
 Usahawan KB)
 5.
 SPT Dibatalkan
-SPT yang dihapus oleh WP, atau SPT yang
+SPT yang dihapus oleh WP, atau SPT yang
 dihapus oleh petugas perekam (misalnya karena
 kesalahan input
 Tabel 7 TAMPILAN KOLOM DALAM SPT MASA PPH UNIFIKASI

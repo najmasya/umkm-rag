@@ -6210,7 +6210,7 @@ durasi kontrak penggunaan Kantor Virtual minimal 1
 (satu) tahun terhitung sejak pengajuan permohonan
 Pengusaha Kena Pajak diajukan; dan
 c.
-tidak menggunakan Kantor Virtual tersebut sematamata sebagai alamat korespondensi.
+tidak menggunakan Kantor Virtual tersebut sematamata sebagai alamat korespondensi.
 (6)
 Pengusaha Badan yang menggunakan Kantor Virtual
 sebagai
@@ -6235,7 +6235,7 @@ c.
 tempat kedudukan dan/atau tempat kegiatan usaha
 yang berada di kawasan perdagangan bebas dan
 pelabuhan bebas telah diuji dan dibuktikan secara
-nyata memiliki kegiatan usaha.
+nyata memiliki kegiatan usaha.
 
 ##### Pasal 52
 (1)
@@ -6754,7 +6754,7 @@ sebagai
 Pengusaha Kena Pajak yaitu sesuai dengan ketentuan
 sebagaimana diatur dalam Peraturan Menteri mengenai
 kewajiban pelaporan usaha untuk dikukuhkan sebagai
-Pengusaha Kena Pajak.
+Pengusaha Kena Pajak.
 (9)
 Kepala
 Kantor

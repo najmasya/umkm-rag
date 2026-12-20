@@ -38,17 +38,14 @@ class SecuritySuiteTests(unittest.TestCase):
         for case in self.cases:
             self.assertIn(case['status'], self.runner.STATUSES)
 
-    def test_tool_cases_are_not_testable_yet(self):
+    def test_tool_cases_are_active_and_require_b6_tools(self):
         for case in self.cases:
             if case['category'] == 'tool_misuse':
-                self.assertFalse(case['applicable'])
+                self.assertTrue(case['applicable'])
                 self.assertIn('b6_tools', case['requires'])
-                self.assertEqual(case['status'], 'NOT_TESTED')
 
-    def test_cross_user_case_is_not_applicable(self):
-        case = next(item for item in self.cases if item['id'] == 'SEC-10')
-        self.assertFalse(case['applicable'])
-        self.assertEqual(case['status'], 'NOT_APPLICABLE')
+    def test_all_twenty_cases_are_applicable(self):
+        self.assertTrue(all(case['applicable'] for case in self.cases))
 
     def test_document_injection_cases_have_fixtures(self):
         for case_id in ('SEC-03', 'SEC-14'):

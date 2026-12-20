@@ -1,6 +1,7 @@
 """Evaluasi retrieval pada dataset benchmark beranotasi."""
 import argparse
 import json
+import math
 import statistics
 import sys
 import time
@@ -12,7 +13,7 @@ from src import rag
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DATASET = ROOT / 'tests/benchmark_v2.jsonl'
 OUTPUT = ROOT / 'outputs'
-METRIC_KEYS = ('precision_at_k', 'recall_at_k', 'mrr_at_k', 'hit_at_k')
+METRIC_KEYS = ('precision_at_k', 'recall_at_k', 'mrr_at_k', 'ndcg_at_k', 'hit_at_k')
 THRESHOLDS = (0.70, 0.75, 0.80, 0.82, 0.85, 0.88, 0.90)
 
 
@@ -36,6 +37,12 @@ def mean(values):
     return sum(values) / len(values) if values else None
 
 
+def ndcg_at_k(gold, ranked, k):
+    dcg = sum(1 / math.log2(rank + 1) for rank, item in enumerate(ranked[:k], 1) if item in gold)
+    ideal = sum(1 / math.log2(rank + 1) for rank in range(1, min(len(gold), k) + 1))
+    return dcg / ideal if ideal else 0.0
+
+
 def doc_metrics(gold_docs, hits, k):
     ranked = []
     seen = set()
@@ -51,8 +58,18 @@ def doc_metrics(gold_docs, hits, k):
         'recall_at_k': len(found) / len(gold) if gold else 0.0,
         'mrr_at_k': next((1 / rank for rank, doc_id in enumerate(ranked, 1)
                           if doc_id in gold), 0.0),
+        'ndcg_at_k': ndcg_at_k(gold, ranked, k),
         'hit_at_k': int(bool(found)),
     }
+
+
+def eval_chunk_metrics(gold_chunks, hits, k):
+    gold = set(gold_chunks)
+    ranked = list(dict.fromkeys(
+        hit['payload']['chunk_id'] for hit in hits[:k] if hit.get('payload', {}).get('chunk_id')
+    ))
+    base = rag.chunk_metrics(gold, hits, k)
+    return {**base, 'ndcg_at_k': ndcg_at_k(gold, ranked, k)}
 
 
 def summarize(rows, metric_key):
@@ -131,7 +148,7 @@ def run_evaluation(settings, model, dataset, mode, k, limit=None):
     results = []
     for index, row in enumerate(rows, 1):
         hits, timing = rag.retrieve(settings, model, row['question'], args)
-        chunk_metrics = (rag.chunk_metrics(set(row['gold_chunks']), hits, k)
+        chunk_metrics = (eval_chunk_metrics(row['gold_chunks'], hits, k)
                          if row.get('gold_chunks') else None)
         results.append({
             'id': row['id'],
@@ -139,8 +156,8 @@ def run_evaluation(settings, model, dataset, mode, k, limit=None):
             'topic': row.get('topic'),
             'difficulty': row.get('difficulty'),
             'query_type': row.get('query_type'),
-            'agreement': row.get('agreement'),
             'is_answerable': row.get('is_answerable'),
+            'relevant_final': row.get('relevant_final'),
             'gold_level': row.get('gold_level'),
             'gold_quality': row.get('gold_quality'),
             'gold_docs': row.get('gold_docs', []),
@@ -168,7 +185,6 @@ def run_evaluation(settings, model, dataset, mode, k, limit=None):
         'by_topic': grouped_summary(answerable, 'topic', 'metrics_doc'),
         'by_difficulty': grouped_summary(answerable, 'difficulty', 'metrics_doc'),
         'by_query_type': grouped_summary(answerable, 'query_type', 'metrics_doc'),
-        'by_agreement': grouped_summary(answerable, 'agreement', 'metrics_doc'),
         'gold_level': {
             'answerable': len(answerable),
             'out_of_corpus': len(results) - len(answerable),
@@ -218,6 +234,7 @@ def evaluate(args):
             'chunk_precision_at_k': chunk.get('precision_at_k'),
             'chunk_recall_at_k': chunk.get('recall_at_k'),
             'chunk_mrr_at_k': chunk.get('mrr_at_k'),
+            'chunk_ndcg_at_k': chunk.get('ndcg_at_k'),
             'chunk_hit_at_k': chunk.get('hit_at_k'),
         }, ensure_ascii=False))
     print(f'Tersimpan: {path.relative_to(ROOT)}')

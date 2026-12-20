@@ -311,7 +311,7 @@ dalam Peraturan Pemerintah Pengganti Undang-Undang tentang Cipta Kerja
 menjadi sangat penting dan urgen.
 Untuk itu diperlukan kebijakan dan langkah-langkah strategis Cipta
 Kerja yang memerlukan keterlibatan semua pihak yang terkait, dan
-terhadap hal tersebut perlu men5rusun dan menetapkan Peraturan
+terhadap hal tersebut perlu menyusun dan menetapkan Peraturan
 Pemerintah Pengganti Undang-Undang tentang Cipta Kerja dengan tujuan
 untuk menciptakan kerja yang seluas-luasnya bagi rakyat Indonesia secara
 merata di seluruh wilayah Negara Republik Indonesia dalam rangka
@@ -356,7 +356,7 @@ Sebagai tindak lanjut Putusan Mahkamah Konstitusi Nomor 91/PUUXVIII I 2020 terse
 a. menetapkan Uridang-Undang Nomor 13 Tahun 2022 tentang Perubaharr
 Kedua atas Undang-Undang Nomor 12 Tahun 2OLl tentang
 Pembentukan Peraturan Perundang-undangan, yang telah mengatur
-dan memuat metode omnibus dalanr pen5rusunan Undang-Undang dan
+dan memuat metode omnibus dalanr penyusunan Undang-Undang dan
 telah memperjelas partisipasi masyarakat yang bermakna dalam
 pembentukan peraturarl perundang-undangan. Dengan Undang-Undang Nomor 13 Tahun 2022 tersebut maka peng€iunaan rnetode
 omnibus telah memenuhi cara dan metode yang pasti, baku, dan standar
@@ -397,7 +397,7 @@ Peraturan Perundang-undangan. Dengan perbaikan rumusan ketentuan
 umum (batasan pengertian atau definisi, singkatan atau akronim, dan halhal yang bersifat umum) tersebut malia ketentuan yang ada dalam Undang-Undang sektor yang tidak diubah dalam Peraturan Pemerintah Pengganti
 Undang-Undang tentang Clipta Kerja harrs dibaca dan dimaknai sama
 dengan yang diubah dengan Peraturan Pemerintah Pengganti Undang-Undang tentarrg Cipta Kerja.
-Sebagai tindak lanjut berikutnya, perlu men5rusun Peraturan
+Sebagai tindak lanjut berikutnya, perlu menyusun Peraturan
 Pemerintah Pengganti Undang-Undang tentang Cipta Kerja untuk
 melakukan perbaikan darr penggantian atas Undang-Undang Nomor 11
 Tahun 2020 tentang Cipta Kerja. Ruang lingkup Peraturan Pemerintah
@@ -485,7 +485,7 @@ perekonomran nasronal;
 bahwa untuk menciukung cipta kerja diperlukan
 penyesuaian berbagai aspek" pengaturan !ang- lierkaitan
 denqan kemudahan. pelindunsan. dan oemberdavaan
-kop6rasi dan usaha' mikro, " k6ci1, dah menerigah,
+koperasi dan usaha' mikro, " k6ci1, dah menerigah,
 peningkatan ekosistem investasi, dan percepatan proyek
 strategis nasional, termasuk peningkatair pelihdungAn tlan
 keseJ arrteraan pekerl a;
@@ -913,7 +913,7 @@ Kesesuaian Kegiatan Pemanfaatan Ruang
 dimaksud dalam Pasal 13 huruf a merupakan
 kesesuaian rencana lokasi kegiatan dan/atau usahanya
 dengan RDTR.
-(21 Pemerintah Daerah wajib men5rusun dan menyediakan
+(21 Pemerintah Daerah wajib menyusun dan menyediakan
 RDTR dalam bentuk digital dan sesuai standar.
 (3) Penyediaan RDTR dalam bentuk digital sebagaimana
 dimaksud pada ayat (21 dilakukan sesuai dengan
@@ -946,7 +946,7 @@ REPUBLIK INDONESIA
 -12-
 
 ##### Pasal 15
-(1) Dalam hal Pemerintah Daerah belum men5rusun dan
+(1) Dalam hal Pemerintah Daerah belum menyusun dan
 menyediakan RDTR sebagaimana dimaksud dalam
 Pasal 14 ayat (2), Pelaku Usaha mengajukan
 permohonan persetujuan kesesuaian kegiatan
@@ -1079,7 +1079,7 @@ Rencana Tata Ruang.
 14. Pemanfaatan Ruang adalah upaya untuk
 mewujudkan Struktur Ruang dan Pola Ruang
 sesuai dengan Rencana Tata Ruang melalui
-pen5rusunan dan pelaksanaan program beserta
+penyusunan dan pelaksanaan program beserta
 pembiayaannya.
 15.Pengendalian...
 SK No 176025 A
@@ -1223,7 +1223,7 @@ dengan cara Rencana Tata Ruang Wilayah Nasional
 dijadikan acuan dalam penyusunan Rencana Tata
 Ruang Wilayah provinsi dan kabupaten/kota, dan
 Rencana Tata Ruang Wilayah provinsi menjadi
-acuan bagi pen5rusunan Rencana Tata Ruang
+acuan bagi penyusunan Rencana Tata Ruang
 kabupaten/kota.
 (41 Penataan Ruang Wilayah secara komplementer
 sebagaimana dimaksud pada ayat (2) merupakan
@@ -1276,7 +1276,7 @@ Wilayah
 kabupaten/kota, dan rencana detail Tata
 Ruang;
 c. pembinaan teknis dalam kegiatan
-pen5rusunan Rencana Tata Ruang Wilayah
+penyusunan Rencana Tata Ruang Wilayah
 provinsi, Rencana Tata Ruang Wilayah
 kabupaten/kota, dan rencana detail Tata
 Ruang;
@@ -1305,7 +1305,7 @@ Nasional; dan
 d. Pengendalian Pemanfaatan Ruang Kawasan
 Strategis Nasional.
 (4) Dalam rangka Penyelenggaraan Penataan Ruang,
-Pemerintah Pusat berwenang men5rusun dan
+Pemerintah Pusat berwenang menyusun dan
 menetapkan pedoman bidang Penataan Ruang.
 (5) Dalam...
 SK No 176030A
@@ -1438,7 +1438,7 @@ dan
 b. kedetailan informasi Tata Ruang yang akan
 disajikan serta kesesuaian ketelitian peta
 Rencana Tata Ruang.
-(21 Pen5rusunan kajian lingkungan hidup strategis
+(21 Penyusunan kajian lingkungan hidup strategis
 sebagaimana dimaksud pada ayat (1) huruf a
 dilakukan dalam penJrusunan Rencana Tata
 Ruang.
@@ -1452,7 +1452,7 @@ REPUBUK INDONESIA
 -23-
 (3) Pemenuhan kesesuaian ketelitian peta Rencana
 Tata Ruang sebagaimana dimaksud pada ayat (1)
-huruf b dilakukan melalui pen5rusunan peta
+huruf b dilakukan melalui penyusunan peta
 Rencana Tata Ruang di atas peta dasar.
 (4) Dalam hal peta dasar sebagaimana dimaksud pada
 ayat (3) belum tersedia, penJrusunan Rencana Tata
@@ -1484,7 +1484,7 @@ penutupan hutan untuk setiap pulau, daerah
 aliran sungai, provinsi, kabupatenf kota,
 berdasarkan kondisi biogeofisik, iklim, penduduk,
 dan keadaan sosial ekonomi masyarakat setempat.
-(6) Pen5rusunan Rencana Tata Ruang harus
+(6) Penyusunan Rencana Tata Ruang harus
 memperhatikan keterkaitan antarwilayah,
 antarfungsi Kawasan, dan antarkegiatan Kawasan.
 SK No 176034 A
@@ -1494,7 +1494,7 @@ SK No 176034 A
 REPUBLTK INDONESIA
 -24-
 (7) Ketentuan lebih lanjut mengenai tata cara
-pen5rusunan Rencana Tata Ruang yang berkaitan
+penyusunan Rencana Tata Ruang yang berkaitan
 dengan fungsi pertahanan dan keamanan sebagai
 subsistem Rencana Tata Ruang Wilayah diatur
 dalam Peraturan Pemerintah.
@@ -1564,9 +1564,9 @@ Kegiatan Pemanfaatan Ruang, arahan insentif
 dan disinsentif, serta arahan sanksi.
 (21 Rencana Tata Ruang Wilayah Nasional menjadi
 pedoman untuk:
-a. pen5rusunan rencana pembangunan jangka
+a. penyusunan rencana pembangunan jangka
 panjang nasional;
-b. pen5rusunan rencana pembangunan jangka
+b. penyusunan rencana pembangunan jangka
 menengah nasional;
 c. Pemanfaatan Ruang dan Pengendalian
 Pemanfaatan Ruang di Wilayah nasional;
@@ -1610,7 +1610,7 @@ dengan Peraturan Pemerintah.
 berikut:
 
 ##### Pasal 22
-(1) Pen5rusunan Rencana Tata Ruang Wilayah provinsi
+(1) Penyusunan Rencana Tata Ruang Wilayah provinsi
 mengacu pada:
 a. Rencana Tata Ruang Wilayah Nasional;
 b. pedoman bidang Penataan Ruang; dan
@@ -1668,7 +1668,7 @@ Kegiatan Pemanfaatan Ruang, arahan insentif
 dan disinsentif, serta arahan sanksi.
 (2) Rencana Tata Ruang Wilayah provinsi menjadi
 pedoman untuk:
-a. pen5rusunan rencana pembangunan jangka
+a. penyusunan rencana pembangunan jangka
 panjang daerah;
 SK No 176038 A
 b. penyusunErn
@@ -1676,7 +1676,7 @@ b. penyusunErn
 <!-- Page 38 -->
 PRESIDEN
 BLIK INDONESIA
--28b. pen5rusunan rencana pembangunan jangka
+-28b. penyusunan rencana pembangunan jangka
 menengah daerah;
 c. Pemanfaatan Ruang dan Pengendalian
 Pemanfaatan Ruang dalam Wilayah provinsi;
@@ -1737,7 +1737,7 @@ Pusat.
 berikut:
 
 ##### Pasal 25
-(1) Pen5rusunan Rencana Tata Ruang Wilayah
+(1) Penyusunan Rencana Tata Ruang Wilayah
 kabupaten mengacu pada:
 a. Rencana Tata Ruang Wilayah Nasional dan
 Rencana Tata Ruang Wilayah provinsi;
@@ -1745,7 +1745,7 @@ b. pedoman dan petunjuk pelaksanaan bidang
 Penataan Ruang; dan
 c. rencana pembangunan jangka panjang
 daerah.
-(2) Pen5rusunan Rencana Tata Ruang Wilayah
+(2) Penyusunan Rencana Tata Ruang Wilayah
 kabupaten harus memperhatikan:
 a. perkembangan permasalahan provinsi dan
 hasil pengkajian implikasi Penataan Ruang
@@ -1795,9 +1795,9 @@ Pemanfaatan Ruang, ketentuan insentif dan
 disinsentif, serta arahan sanksi.
 (21 Rencana Tata Ruang Wilayah kabupaten menjadi
 pedoman untuk:
-a. pen5rusunan rencana pembangunan jangka
+a. penyusunan rencana pembangunan jangka
 panjang daerah;
-b. pen5rusunan rencana pembangunan jangka
+b. penyusunan rencana pembangunan jangka
 menengah daerah;
 c. Pemanfaatan Ruang dan Pengendalian
 Pemanfaatan Ruang di Wilayah kabupaten;
@@ -2047,7 +2047,7 @@ melibatkan peran masyarakat.
 (2) Peran masyarakat dalam Penataan Ruang
 sebagaimana dimaksud pada ayat (1) dilakukan
 paling sedikit melalui:
-a. partisipasi dalam pen5rusunan Rencana Tata
+a. partisipasi dalam penyusunan Rencana Tata
 Ruang;
 b. partisipasi dalam Pemanfaatan Ruang; dan
 c. partisipasi dalam Pengendalian Pemanfaatan
@@ -3245,7 +3245,7 @@ dalam Pasal 43 ayat (1) dilakukan secara
 berjenjang dan komplementer.
 (21 Perencanaan ruang Laut yang dilakukan secara
 berjenjang dan komplementer sebagaimana
-dimaksud pada ayat (1) merupakan pen5rusunan
+dimaksud pada ayat (1) merupakan penyusunan
 antara:
 a. rencana tata ruang Laut;
 b. rencana zonasi kawasan antarwilayah,
@@ -4041,7 +4041,7 @@ berikut:
 (1) Dokumen Amdal sebagaimana dimaksud dalam
 Pasal 22 disusun oleh pemrakarsa dengan
 melibatkan masyarakat.
-(21 Pen5rusunan dokumen Amdal dilakukan dengan
+(21 Penyusunan dokumen Amdal dilakukan dengan
 melibatkan masyarakat yang terkena dampak
 langsung terhadap rencana usaha dan/atau
 kegiatan.
@@ -4060,7 +4060,7 @@ Pasal27 .
 REPUBUK INDONESIA
 -81 -
 Pasal27
-Dalam men5rusun dokumen Amdal, pemrakarsa
+Dalam menyusun dokumen Amdal, pemrakarsa
 sebagaimana dimaksud dalam Pasal 26 ayat (1) dapat
 menunjuk pihak lain.
 Ketentuan Pasal 28 diubah sehingga berbunyi sebagai
@@ -4071,7 +4071,7 @@ berikut:
 Pasal 26 ayat (1) dan Pasal 27 wajib memiliki
 sertifikat kompetensi penyusun Amdal.
 (21 Ketentuan mengenai sertifikasi dan
-kompetensi pen5rusun Amdal diatur
+kompetensi penyusun Amdal diatur
 Peraturan Pemerintah.
 kriteria
 dalam
@@ -4083,12 +4083,12 @@ berikut:
 
 ##### Pasal 32
 (1) Pemerintah Pusat dan Pemerintah Daerah
-membantu pen5rusunan Amdal bagi usaha
+membantu penyusunan Amdal bagi usaha
 dan/atau kegiatan usaha mikro dan kecil yang
 berdampak penting terhadap Lingkungan Hidup.
-(21 Bantuan pen5rusunan Amdal sebagaimana
+(21 Bantuan penyusunan Amdal sebagaimana
 dimaksud pada ayat (1) berupa fasilitasi, biaya,
-dan/ atau pen5rusunan Amdal.
+dan/ atau penyusunan Amdal.
 SK No 176092 A
 (3) Penentuan. . .
 
@@ -4692,8 +4692,8 @@ penanggung jawab perbuatan itu untuk
 melakukan pemulihan fungsi Lingkungan
 Hidup dan/atau tindakan lain yang
 diperlukan; atau
-b. men5rusun Amdal tanpa memiliki sertifikat
-kompetensi pen5rusun Amdal sebagaimana
+b. menyusun Amdal tanpa memiliki sertifikat
+kompetensi penyusun Amdal sebagaimana
 dimaksud dalam Pasal 69 ayat (1) huruf i
 dikenai sanksi administratif.
 (3) Setiap Orang yang karena kelalaiannya melakukan
@@ -5348,7 +5348,7 @@ SK No 17612l A
 ##### Pasal 41
 
 <!-- Page 121 -->
-REPUBL|K INDONESTA
+REPUBLIK INDONESTA
 - 111-
 
 ##### Pasal 41
@@ -9393,7 +9393,7 @@ a. melakukan .
 
 <!-- Page 213 -->
 PRESIDEN
-REPUBL|K INDONESTA
+REPUBLIK INDONESTA
 -203a. melakukan penebangan Pohon dalam Kawasan
 Hutan yang tidak sesuai dengan Perizinan
 Berusaha terkait Pemanfaatan Hutan;
@@ -10695,7 +10695,7 @@ pada wilayah yang menjadi kewenangannya;
 c. pembinaan dan pengawasan;
 d. pengelolaan data dan informasi geologi serta
 potensi Panas Bumi pada wilayah provinsi; dan
-e. inventarisasi dan pen5rusunan neraca sumber daya
+e. inventarisasi dan penyusunan neraca sumber daya
 dan cadangan Panas Bumi pada wilayah provinsi.
 Ketentuan Pasal 8 diubah sehingga berbunyi sebagai
 berikut:
@@ -11469,7 +11469,7 @@ dan ditetapkan oleh Pemerintah Pusat.
 (21 Rencana Umum Ketenagalistrikan nasional
 sebagaimana dimaksud pada ayat (1) disusun
 dengan mengikutsertakan Pemerintah Daerah.
-(3) Ketentuan mengenai pedoman pen5rusunan
+(3) Ketentuan mengenai pedoman penyusunan
 Rencana Umum Ketenagalistrikan nasional
 sebagaimana dimaksud pada ayat (1) diatur dalam
 Peraturan Pemerintah.
@@ -11757,7 +11757,7 @@ g.memotong...
 
 <!-- Page 266 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -256g. memotongdanlatau menebang tanaman yang
 menghalanginya.
 (21 Dalam pelaksanaan kegiatan sebagaimana
@@ -12474,7 +12474,7 @@ Pasal 50. . .
 <!-- Page 282 -->
 4
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -272-
 
 ##### Pasal 50
@@ -19280,7 +19280,7 @@ b.sertifikat...
 
 <!-- Page 439 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -429sertifikat Kelaikudaraan standar lanjutan
 (continous aina orthines s certificatel yang diberikan
 untuk Pesawat Udara setelah sertifikat
@@ -19881,7 +19881,7 @@ Badan Usaha Angkutan Udara niaga yang
 melakukan kegiatan pengangkutan barang khusus
 dan/atau barang berbahaya wajib menyediakan
 tempat penyimpanan atau penumpukan serta
-bertanggung jawab terhadap pen5rusunan sistem
+bertanggung jawab terhadap penyusunan sistem
 dan prosedur penanganan barang khusus
 dan/atau berbahaya selama barang tersebut belum
 dimuat ke dalam Pesawat Udara.
@@ -20107,7 +20107,7 @@ SK No 176460A
 77.Ketentuan. . .
 
 <!-- Page 460 -->
-REPUBL|K TNDONESIA
+REPUBLIK TNDONESIA
 -45077. Ketentuan Pasal 253 diubah sehingga berbunyi sebagai
 berikut:
 
@@ -20764,7 +20764,7 @@ q. membuat daftar tenaga medis yang
 melakukan praktik kedokteran atau
 kedokteran gigi dan tenaga kesehatan lainnya;
 r.
-men5rusun dan melaksanakan peraturan
+menyusun dan melaksanakan peraturan
 internal Rumah Sakit;
 s.melindungi...
 SK No 176475 A
@@ -21258,7 +21258,7 @@ SK No 176486 A
 2
 3
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -476Kedaulatan Pangan adalah hak negara dan bangsa
 yang secara mandiri menentukan kebijakan
 Pangan yang menjamin hak atas Pangan bagi
@@ -22134,7 +22134,7 @@ berikut:
 
 ##### Pasal 29
 (1) Pemerintah provinsi berwenang:
-a. men5rusun dan menetapkan rencana induk
+a. menyusun dan menetapkan rencana induk
 pembangunan Kepariwisataan provinsi;
 b. mengoordinasikan
 penyelenggaraan
@@ -22158,7 +22158,7 @@ berikut:
 
 ##### Pasal 30
 (1) Pemerintah kabupaten/kota berwenang:
-a. men5rusun dan menetapkan rencana induk
+a. menyusun dan menetapkan rencana induk
 pembangunan
 Kepariwisataan
 kabupatenlkota;
@@ -22521,7 +22521,7 @@ SK No 171514A
 
 <!-- Page 514 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -50412. Ketentuan Pasal 90 diubah sehingga berbunyi sebagai
 berikut:
 
@@ -23343,7 +23343,7 @@ dimaksud dalam Pasal 20, KKIP mempunyai tugas
 dan wewenang:
 a. merumuskan kebijakan nasional yang bersifat
 strategis di bidang Industri Pertahanan;
-b. men5rusun dan membentuk rencana induk
+b. menyusun dan membentuk rencana induk
 Industri Pertahanan yang berjangka
 menengah dan panjang;
 c. mengoordinasikan pelaksanaan dan
@@ -24239,7 +24239,7 @@ SK No 171554 A
 
 <!-- Page 554 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -544-
 
 ##### Pasal 58
@@ -24702,7 +24702,7 @@ Pemerintah.
 berikut:
 
 ##### Pasal 92
-(1) Pengusaha wajib men5rusun strrrktur dan skala
+(1) Pengusaha wajib menyusun strrrktur dan skala
 Upah di Perusahaan dengan memperhatikan
 kemampuan Perusahaan dan produktivitas.
 (2) Struktur dan skala Upah digunakan sebagai
@@ -25232,7 +25232,7 @@ Pasal 88E ayat (2), Pasal 143, Pasal 156 ayat (1),
 atau Pasal 160 ayat (41 dikenai sanksi pidana
 penjara paling singkat 1 (satu) tahun dan paling
 lama 4 (empat) tahun dan/atau pidana denda
-paling sedikit Rp1OO.OOO.0O0,00 (seratus juta
+paling sedikit Rp100.OOO.0O0,00 (seratus juta
 rupiah) dan paling banyak Rp400.0O0.0OO,00
 (empat ratus juta rupiah).
 SK No 171577 A
@@ -27331,7 +27331,7 @@ SK No 171625 A
 <!-- Page 626 -->
 2
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -6t61 1. Pengambilalihan adalah perbuatan hukum yang
 dilakukan oleh badan hukum atau orang
 perseorangan untuk mengambil alih saham
@@ -27544,7 +27544,7 @@ SK No 171630 A
 
 <!-- Page 631 -->
 PRESIDEN
-REPUBL|K INDONESTA
+REPUBLIK INDONESTA
 -62te.
 harta pailit Perseroan yang telah dinyatakan
 pailit berada dalam keadaan insolvensi
@@ -28067,7 +28067,7 @@ SK No 171,642 A
 
 <!-- Page 643 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -633-
 (2a) Pembayaran atau penyetoran pajak sebagaimana
 dimaksud pada ayat (1), yang dilakukan setelah
@@ -28255,7 +28255,7 @@ SK No 171646 A
 
 <!-- Page 647 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -637 -
 Pasal 17E}
 (1) Direktur Jenderal Pajak setelah melakukan
@@ -28346,7 +28346,7 @@ SK No 171648 A
 6. Ketentuan .
 
 <!-- Page 649 -->
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -6396. Ketentuan Pasal 19 diubah sehingga berbunyi sebagai
 berikut:
 
@@ -29451,7 +29451,7 @@ SK No 171673 A
 
 <!-- Page 674 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -664Pasal 19E}
 Dalam hal Pengadaan Tanah untuk Kepentingan Umum
 yang luasnya kurang dari 5 (lima) hektare dilakukan
@@ -29535,7 +29535,7 @@ SK No 171675 A
 <!-- Page 676 -->
 I
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -666-
 (5) Musyawarah penetapan bentuk Ganti Kerrrgian
 sebagaimana dimaksud pada ayat (4) dilaksanakan
@@ -29889,7 +29889,7 @@ badan hukum yang ditunjuk oleh Pemerintah
 Pusat.
 (21 Hak pengelolaan sebagaimana dimaksud pada ayat (1)
 memberikan kewenangan untuk:
-a. men5rusun rencana peruntukan, penggunaan, dan
+a. menyusun rencana peruntukan, penggunaan, dan
 pemanfaatan tanah sesuai dengan rencana tata
 ruang;
 b. menggunakan dan memanfaatkan seluruh atau
@@ -30762,7 +30762,7 @@ SK No 171705 A
 
 <!-- Page 706 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -69635. Pasal 45 dihapus.
 36. Ketentuan Pasal 47 diubah sehingga berbunyi sebagai
 berikut:
@@ -31520,10 +31520,10 @@ ayat (6), dewan direktur berwenang:
 a. merumuskan dan menetapkan kebijakan lembaga;
 b. melaksanakan kebijakan dan pengurulsan
 operasional lembaga;
-c. men5rusun dan mengusulkan remunerasi dewan
+c. menyusun dan mengusulkan remunerasi dewan
 pengawas dan dewan direktur kepada dewan
 pengawas;
-d. men5rusun dan mengusulkan rencana kerja dan
+d. menyusun dan mengusulkan rencana kerja dan
 anggaran tahunan beserta indikator kinerja utama
 (keA performance indicatofl kepada dewan
 pengawas;
@@ -31533,7 +31533,7 @@ e.men]rusun...
 <!-- Page 724 -->
 PRESIDEN
 REPUEUK TNDONESIA
--7t4e. men5rusun struktur organisasi lembaga dan
+-7t4e. menyusun struktur organisasi lembaga dan
 menyelenggarakan manajemen kepegawaian
 termasuk pengangkatan, pemberhentian, sistem
 penggajian, remunerasi, penghargaan, program
@@ -32118,7 +32118,7 @@ berikut:
 Agar tidak bertentangan dengan ketentuan peraturan
 perrrndang-undangan yang lebih tinggi, asas
 pembentukan peraturan perundang-undangan yang
-baik, asas materi muatan peraturan perrrndangundangan, dan putusan pengadilan, pen5rusunan Perda
+baik, asas materi muatan peraturan perrrndangundangan, dan putusan pengadilan, penyusunan Perda
 dan Perkada berkoordinasi dengan kementerian yang
 membidangi urr.rsan pemerintahan dalam negeri dan
 melibatkan ahli dan/atau instansi vertikal di daerah
@@ -32153,7 +32153,7 @@ ketentuan peraturan perurndang-undangan.
 berikut:
 
 ##### Pasal 260
-(1) Daerah sesuai dengan kewenangannya men5rusun
+(1) Daerah sesuai dengan kewenangannya menyusun
 rencana pembangunan Daerah sebagai satu
 kesatuan dalam sistem
 perencanaan
@@ -32172,7 +32172,7 @@ SK No 171738 A
 <!-- Page 739 -->
 6
 PRESIDEN
-REPUBL|K INDONESTA
+REPUBLIK INDONESTA
 -729Di antara Pasal 292 dan Pasal 293 disisipkan 1 (satu)
 Pasal yakni Pasal 292A sehingga berbunyi sebagai
 berikut:
@@ -32209,7 +32209,7 @@ SK No 171739 A
 
 <!-- Page 740 -->
 FRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -730-
 
 ##### Pasal 350
@@ -32648,7 +32648,7 @@ yang dimuat dalam Peraturan Pemerintah Pengganti Undang-Undang
 tentang Cipta Kerja menjadi sangat penting dan urgen.
 Untuk itu diperlukan kebijakan dan langkah-langkah strategis Cipta
 Kerja yang memerlukan keterlibatan semua pihak yang terkait, dan
-terhadap hal tersebut perlu men5rusun dan menetapkan Peraturan
+terhadap hal tersebut perlu menyusun dan menetapkan Peraturan
 Pemerintah Pengganti Undang-Undang tentang Cipta Kerja dengan tujuan
 untuk menciptakan kerja yang seluas-luasnya bagi ralryat Indonesia secara
 merata di seluruh wilayah Negara Republik Indonesia dalam rangka
@@ -33293,7 +33293,7 @@ Ayat (21
 Rencana Tata Ruang Wilayah Nasional menjadi acuan bagi
 instansi pemerintah tingkat pusat dan daerah serta
 masyarakat untuk mengarahkan lokasi dan memanfaatkan
-Ruang dalam men5rusun program pembangunan yang
+Ruang dalam menyusun program pembangunan yang
 berkaitan dengan Pemanfaatan Ruang.
 Ayat (3)
 Rencana Tata Ruang Wilayah Nasional disusun untuk jangka
@@ -33432,7 +33432,7 @@ usulan program utama, perkiraan pendanaan beserta
 sumbernya, instansi pelaksana, dan waktu pelaksanaan,
 dalam rangka mewujudkan Pemanfaatan Ruang yang
 sesuai dengan Rencana Tata Ruang. Indikasi program
-utama merupakan acuan utama dalam pen5rusunan
+utama merupakan acuan utama dalam penyusunan
 program Pemanfaatan Ruang yang merupakan kunci
 dalam pencapaian tujuan Penataan Ruang, serta acuan
 sektor dalam menJrusun rencana strategis beserta
@@ -33450,7 +33450,7 @@ EUK INDONESIA
 Rencana Tata Ruang Wilayah provinsi menjadi acuan bagi
 instansi Pemerintah Daerah serta masyarakat untuk
 mengarahkan lokasi dan memanfaatkan Ruang dalam
-men5rusun program pembangunan yang berkaitan dengan
+menyusun program pembangunan yang berkaitan dengan
 Pemanfaatan Ruang di daerah yang bersangkutan. Selain itu,
 rencana tersebut menjadi dasar dalam memberikan
 rekomendasi pengarahan Pemanfaatan Ruang.
@@ -34156,7 +34156,7 @@ Ayat(2) ...
 <!-- Page 788 -->
 REPUBUK TNDONESIA
 -4tAyat (2)
-Cukup je1as.
+Cukup jelas.
 Ayat (3)
 Cukup jelas.
 Ayat (4)
@@ -34194,7 +34194,7 @@ Pasal 49A
 Cukup jeias.
 
 ##### Pasal 498
-Cukup je1as.
+Cukup jelas.
 
 ##### Pasal 20
 Angka 1
@@ -34360,7 +34360,7 @@ Angka 3
 
 ##### Pasal 24
 Ayat (1)
-Cukup je1as.
+Cukup jelas.
 Ayat (2)
 Cukup jelas.
 Ayat (3)
@@ -34409,7 +34409,7 @@ Cukup jelas.
 Angka 6
 Pasal2T
 Yang dimaksud dengan "pihak lain"
-pen5rusun Amdal atau konsultan.
+penyusun Amdal atau konsultan.
 antara lain lembaga
 Angka 7
 
@@ -34595,7 +34595,7 @@ SK No 176598A
 Yang . . .
 
 <!-- Page 800 -->
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -53Yang dimaksud dengan "batas tertentu" adalah jika menurut
 penetapan peraturan perundang-undangan ditentukan
 keharusan asuransi bagl usaha dan/ atau kegiatan yang
@@ -34617,7 +34617,7 @@ Angka 37
 Dihapus.
 Angka 38
 Pasal 11 1
-Cukup je1as.
+Cukup jelas.
 Angka 39
 
 ##### Pasal 112
@@ -34831,7 +34831,7 @@ Ayat (l)
 Perencanaan
 Ayat (2)
 pembangunan Bangunan Gedung adalah
-kegiatan pen5rusunan rencana teknis Bangunan Gedung
+kegiatan penyusunan rencana teknis Bangunan Gedung
 sesuai dengan fungsi dan persyaratan teknis yang ditetapkan,
 sebagai pedoman dalam pelaksanaan dan pengawasan
 pembangunan.
@@ -35160,7 +35160,7 @@ Cukup jelas.
 Angka 6
 
 ##### Pasal 14
-Cukup je1as.
+Cukup jelas.
 SK No 176613 A
 Angka7...
 
@@ -37289,7 +37289,7 @@ Angka 2
 ##### Pasal 4
 Ayat (1)
 Ayat (2)
-Cukup je1as.
+Cukup jelas.
 Ayat (3)
 Cukup jelas.
 Angka 3
@@ -37665,7 +37665,7 @@ Cukup jelas.
 Angka 16
 
 ##### Pasal 24
-Cukup je1as.
+Cukup jelas.
 Angka 17
 
 ##### Pasal 25
@@ -38018,7 +38018,7 @@ Cukup jelas.
 Ayat (2)
 Cukup jelas.
 Ayat (3)
-Cukup je1as.
+Cukup jelas.
 Ayat (4)
 Huruf a
 Cukup jelas.
@@ -38478,7 +38478,7 @@ LPH bersifat mandiri.
 Huruf c
 Cukup jelas.
 Ayat (2)
-Cukup je1as.
+Cukup jelas.
 Angka 5
 
 ##### Pasal 10
@@ -39873,7 +39873,7 @@ Cukup jelas.
 Angka 19
 
 ##### Pasal 191
-Cukup je1as.
+Cukup jelas.
 SK No l7l857A
 Angka 2O. . .
 
@@ -41314,7 +41314,7 @@ SK No 171894A
 Angka6...
 
 <!-- Page 975 -->
-REPUBL|K INDONESTA
+REPUBLIK INDONESTA
 -224Angka 6
 
 ##### Pasal 182
@@ -42566,7 +42566,7 @@ Cukup jelas.
 Angka 8
 
 ##### Pasal 67
-Cukup je1as.
+Cukup jelas.
 Angka 9
 
 ##### Pasal 68
@@ -42856,7 +42856,7 @@ Ayat (2)
 Cukup jelas.
 Ayat (3)
 Huruf a
-Cukup je1as.
+Cukup jelas.
 Huruf b
 Cukup jelas.
 Huruf c
@@ -43861,7 +43861,7 @@ SK No 171960A
 
 <!-- Page 1041 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -294Huruf d
 Cukup jelas.
 Huruf e
@@ -44288,7 +44288,7 @@ Huruf e .
 
 <!-- Page 1052 -->
 PRESIDEN
-REPUBL|K TNDONESIA
+REPUBLIK TNDONESIA
 -305Huruf e
 Cukup jelas.
 Huruf f
@@ -44421,7 +44421,7 @@ orang yang cakap melakukan perbuatan hukum
 sebagaimana diatur dalam Kitab Undang-Undang
 Hukum Perdata.
 Ayat (2)
-Cukup je1as.
+Cukup jelas.
 Pasal 153F
 Cukup jelas.
 Pasal 153G
@@ -45133,7 +45133,7 @@ SK No 171991A
 
 <!-- Page 1072 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -325Pengusaha Kena Pajak A melakukan penyerahan
 Barang Kena Pajak kepada pengusaha B pada tanggal
 2,7,9,lO, 12,20,26,28,29, dan 30 September 2023.
@@ -45363,7 +45363,7 @@ Ayat (3a)
 Ayat (4)
 Cukup jelas.
 Cukup jelas.
-Cukup je1as.
+Cukup jelas.
 Angka 3
 Pasal 13A
 Dihapus.
@@ -46537,7 +46537,7 @@ SK No 176653 A
 
 <!-- Page 1107 -->
 PRESIDEN
-REPUBL|K tN
+REPUBLIK tN
 -360iTFEJE
 Contoh pelayanan non perizinan antara lain pajak,
 kepabeanan, cukai, lalu lintas barang, dan
@@ -46844,7 +46844,7 @@ SK No 176561 A
 Cukup jelas.
 
 <!-- Page 1115 -->
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -368Ayat (a)
 Yang dimaksud dengan "ketentuan peraturan perundangundangan", misalnya: peralihan hak milik atas saham
 dilakukan dengan Akta Jual Beli atau Akta Hibah atas saham,
@@ -47156,7 +47156,7 @@ Ayat(3)...
 
 <!-- Page 1123 -->
 PRESTDEN
-REPUBL|K TNDONESTA
+REPUBLIK TNDONESTA
 -376Ayat (3)
 Cukup jelas.
 Ayat (a)

@@ -27,7 +27,7 @@ Optimalisasi Pemanfaatan TI – DPNP 2025
 <!-- Page 3 -->
 DAFTAR
 ISI
-Sambutan oleh Kepala Eksekutif Pengawas Perbankan OJK
+Sambutan oleh Kepala Eksekutif Pengawas Perbankan OJK
 V
 Sambutan oleh Kepala Departemen Pengaturan dan
 Pengembangan Perbankan OJK
@@ -44,16 +44,16 @@ C. Metodologi Penyusunan Panduan
 
 ## BAB II
 Gambaran Umum Kondisi Perekonomian,
-UMKM dan Industri Bank Perekonomian Rakyat
+UMKM dan Industri Bank Perekonomian Rakyat
 
 A. Kondisi Perekonomian Indonesia
 13
 
-B. Kondisi Usaha Mikro Kecil Menengah Indonesia
+B. Kondisi Usaha Mikro Kecil Menengah Indonesia
 17
 
 C. Perkembangan Kinerja Penyaluran Kredit UMKM
-di Industri BPR
+di Industri BPR
 20
 
 D. Pemetaan Penerapan Teknologi Informasi BPR
@@ -61,12 +61,12 @@ D. Pemetaan Penerapan Teknologi Informasi BPR
 
 ## BAB III
 Optimalisasi Penyaluran Kredit Kepada Usaha Mikro
-Kecil di Industri Bank Perekonomian Rakyat
+Kecil di Industri Bank Perekonomian Rakyat
 
 A. Kegiatan Penyaluran Kredit BPR
 31
 
-B. Strategi Penyaluran Kredit BPR - Triangle Kredit
+B. Strategi Penyaluran Kredit BPR - Triangle Kredit
 36
 
 C. Strategi Penerbitan Produk dan Layanan BPR
@@ -81,7 +81,7 @@ E. Strategi Pengelolaan Kinerja Kredit BPR
 
 ## BAB VI
 Potensi Penyaluran Kredit Program Kepada Usaha
-Mikro Kecil di Industri Bank Perekonomian Rakyat
+Mikro Kecil di Industri Bank Perekonomian Rakyat
 
 A. Overview Kredit Usaha Rakyat
 55
@@ -90,13 +90,13 @@ B. Kebijakan Penyaluran Kredit Usaha Rakyat
 58
 
 C. Persiapan untuk Menjadi Penyalur Kredit
-Usaha Rakyat
+Usaha Rakyat
 63
 
 D. Proses Penyaluran Kredit Usaha Rakyat
 67
 
-E. Lesson Learned Pengelolaan Kredit Program BPR
+E. Lesson Learned Pengelolaan Kredit Program BPR
 72
 
 ## BAB V
@@ -104,7 +104,7 @@ Peningkatan Awareness dan Optimalisasi Pemanfaatan
 Teknologi Informasi oleh Bank Perekonomian Rakyat
 
 A. Kebijakan OJK Terkait Penyelenggaraan
-Teknologi Informasi
+Teknologi Informasi
 81
 
 B. Kebijakan Otoritas Lain Terkait Penyelenggaran
@@ -116,7 +116,7 @@ Informasi BPR
 89
 
 D. Model Bisnis Layanan Digital BPR dan Potensi
-Ke Depan
+Ke Depan
 93
 
 E. Lesson Learned Penyelenggaraan Teknologi Informasi
@@ -139,7 +139,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 V
 Assalamu’alaikum warahmatullahi wabarakatuh, Salam
 Sejahtera bagi kita semua, Syalom, Om Swastyastu, Namo
-Buddhaya, Salam Kebajikan.
+Buddhaya, Salam Kebajikan.
 Puji syukur kita panjatkan ke hadirat Tuhan Yang Maha
 Esa, karena dengan rahmat-Nya, buku “Panduan bagi Bank
 Perekonomian Rakyat dalam rangka Penguatan Pengelolaan
@@ -206,10 +206,10 @@ dalam penyusunan panduan ini. Semoga panduan ini dapat memberikan
 manfaat nyata dan menjadi bagian dari upaya berkelanjutan untuk
 mewujudkan industri BPR yang sehat, kuat, dan berdaya saing.
 Wassalaamu’alaikum warahmatullahi wabarakatuh, Om Shanti Shanti
-Shanti Om, Namo Buddhaya, Salam Kebajikan.
+Shanti Om, Namo Buddhaya, Salam Kebajikan.
 Dian Ediana Rae
 Kepala Eksekutif Pengawas Perbankan merangkap
-Anggota Dewan Komisioner Otoritas Jasa Keuangan
+Anggota Dewan Komisioner Otoritas Jasa Keuangan
 
 <!-- Page 7 -->
 Sambutan oleh Kepala
@@ -284,7 +284,7 @@ kepada pengusaha UMK serta mengoptimalkan pemanfaatan
 TI untuk mendukung efisiensi, kepatuhan, dan daya saing di
 era digital.
 Wassalaamu’alaikum warahmatullahi wabarakatuh,
-Om Shanti Shanti Shanti Om, Namo Buddhaya,
+Om Shanti Shanti Shanti Om, Namo Buddhaya,
 Salam Kebajikan.
 Indah Iramadhini
 Kepala Departemen Pengaturan dan
@@ -393,7 +393,7 @@ Pemanfaatan TI. Panduan ini diharapkan dapat menjadi referensi dan sumber
 informasi bagi BPR terkait pengelolaan bisnisnya untuk dapat mendorong
 peningkatan dan penguatan daya saing melalui:
 Optimalisasi penyaluran dan
-mitigasi risiko dari kredit
+mitigasi risiko dari kredit
 Peningkatan awareness dan optimalisasi
 pemanfaatan TI di Industri BPR
 1
@@ -421,7 +421,7 @@ Provinsi Jawa Timur pada 14 dan 15 Oktober 2025 dengan narasumber
 berasal dari:
 
 a. Deutsche Sparkassenstiftung Für Internationale
-Kooperation (DSIK);
+Kooperation (DSIK);
 
 b. Kementeriaan Koordinator Bidang Perekonomian; serta
 
@@ -438,7 +438,7 @@ dengan Pengawas terkait serta pelaksanaan site visit dan in-depth interview.
 Gambaran Umum
 Kondisi Perekonomian,
 UMKM dan Industri
-Bank Perekonomian Rakyat
+Bank Perekonomian Rakyat
 PANDUAN BAGI BPR DALAM RANGKA PENGUATAN PENGELOLAAN KREDIT KEPADA UMK
 DAN OPTIMALISASI PEMANFAATAN TI – DPNP 2025
 
@@ -476,7 +476,7 @@ Net Ekspor
 Konsumsi
 Pemerintah
 Konsumsi
-Rumah Tangga
+Rumah Tangga
 PMTB
 2019
 2020
@@ -501,14 +501,14 @@ Q4
 Pertumbuhan Ekonomi (yoy)
 Proyeksi Pertumbuhan Ekonomi (WEO)
 Menurut
-Lapangan Usaha (yoy)
+Lapangan Usaha (yoy)
 Menurut
 Pengeluaran (yoy)
 Sumber: Badan Pusat Statistik
 Q3 2025
 Q3 2025
 Kondisi perekonomian berdampak
-terhadap penurunan Tingkat Pengangguran
+terhadap penurunan Tingkat Pengangguran
 Terbuka dan Kemiskinan, namun Tingkat
 Setengah Pengangguran meningkat.
 
@@ -562,7 +562,7 @@ Indeks Keyakinan Konsumen (IKK)
 0,23%
 September 2025
 Pertumbuhan Kredit
-UMKM Perbankan (yoy)
+UMKM Perbankan (yoy)
 58%
 Pelaku UMKM
 Responden menyatakan
@@ -582,7 +582,7 @@ Penguatan Industri BPR sejalan dengan kinerja yang tetap tumbuh
 Industri BPR memiliki proporsi kredit ke UMKM yang signifikan
 posisi September 2025
 Kredit
-Non UMKM
+Non UMKM
 Kredit
 UMKM
 Perkembangan Jumlah
@@ -591,7 +591,7 @@ Total Aset
 Kredit
 Dana Pihak Ketiga
 Perkembangan Jumlah BPR
-Berdasarkan Modal Inti
+Berdasarkan Modal Inti
 Modal Inti < Rp15 Miliar
 Modal Inti > Rp50 Miliar
 Modal Inti Rp15 s.d 50 Miliar
@@ -822,7 +822,7 @@ Developing Economy
 4.0
 4.0
 Emerging and
-Developing Asia
+Developing Asia
 6.1
 5.3
 5.1
@@ -844,7 +844,7 @@ Gambaran Umum Kondisi Perekonomian, UMKM dan Industri Bank Perekonomian Rakyat 1
 Panduan bagi BPR dalam rangka Penguatan Pengelolaan Kredit kepada UMK
 dan Optimalisasi Pemanfaatan TI – DPNP 2025
 ekonomi Indonesia sepanjang tahun 2025, menunjukkan kinerja positif
-dengan pertumbuhan sebesar 5,04% (yoy) pada triwulan 3 tahun 2025.
+dengan pertumbuhan sebesar 5,04% (yoy) pada triwulan 3 tahun 2025.
 Pertumbuhan tersebut ditopang oleh beberapa hal, dan dapat dilihat
 dari dua sisi. Pada sisi pengeluaran, pertumbuhan ekonomi ditopang oleh
 tingkat konsumsi rumah tangga, net ekspor dan peningkatan investasi
@@ -872,7 +872,7 @@ Q3
 -2,19%
 Sumber Pertumbuhan Ekonomi Indonesia
 Triwulan III - 2025
-Berdasarkan Lapangan Usaha (yoy)
+Berdasarkan Lapangan Usaha (yoy)
 Berdasarkan Pengeluaran (yoy)
 5,04%
 5,12%
@@ -926,7 +926,7 @@ Konsumsi Pemerintah
 Lainnya
 PMTB
 Konsumsi
-Rumah Tangga
+Rumah Tangga
 
 <!-- Page 23 -->
 
@@ -954,7 +954,7 @@ Jawa
 56,68%
 5,17%
 Kontribusi dan Pertumbuhan PDRB
-Menurut Pulau (persen), Triwulan III - 2025
+Menurut Pulau (persen), Triwulan III - 2025
 Sumber: Badan Pusat Statistik, 2025
 Sumatera
 22,42%
@@ -999,16 +999,16 @@ dirilis secara bulanan oleh Bank Indonesia dalam Survei Penjualan Eceran.
 Secara umum, terjadi peningkatan IPR sejak tahun 2017 hingga tahun
 2024, meskipun sempat terkontraksi pada tahun 2020 yang disebabkan
 oleh pandemi Covid-19. Namun, selama tahun 2025 angka IPR memiliki
-trend penurunan.
+trend penurunan.
 Tingkat Kemiskinan Indonesia
 Indeks Penjualan Rill (IPR)
 Indeks Keyakinan Konsumen (IKK)
 Tingkat Pengangguran di Indonesia
 Sumber: Bank Indonesia,
-Survei Penjualan Eceran, 2025
+Survei Penjualan Eceran, 2025
 Sumber: Badan Pusat Statistik, 2025
 Sumber: Bank Indonesia,
-Survei Konsumen, 2025
+Survei Konsumen, 2025
 Tingkat Pengangguran Terbuka
 Tingkat Setengah Pengangguran
 Jumlah Penduduk Miskin (Jt Jiwa)
@@ -1149,13 +1149,13 @@ Modal Usaha
 Sampai dengan
 Rp2 M
 Lebih dari Rp1 M
-s.d Rp5 M
+s.d Rp5 M
 Lebih dari Rp2 M
-s.d Rp15 M
+s.d Rp15 M
 Lebih dari Rp5 M
-s.d Rp10 M
+s.d Rp10 M
 Lebih dari Rp15
-M s.d Rp50 M
+M s.d Rp50 M
 
 <!-- Page 26 -->
 
@@ -1167,7 +1167,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 54.423.290 Unit
 MIKRO
 Kontribusi
-terhadap PDB
+terhadap PDB
 Serapan Tenaga Kerja
 KECIL
 MENENGAH
@@ -1191,9 +1191,9 @@ Sumber: Badan Pusat Statistik, [Agustus, 2024]
 (Rp 8.573 Triliun)
 97%
 117 Juta
-Tenaga Kerja
+Tenaga Kerja
 Hasil Polling Kondisi Usaha Pelaku UMKM
-Pasca Covid-19
+Pasca Covid-19
 ±56,14 Juta
 Unit UMKM
 58%
@@ -1214,13 +1214,13 @@ sebelum Covid-19
 Sudah bisa
 menambah
 tenaga kerja lepas
-(dibayar dengan
+(dibayar dengan
 upah per output)
 Sudah bisa
 menambah
 tenaga kerja lepas
 (dibayar dengan
-gaji bulanan)
+gaji bulanan)
 Sumber: UMKMIndonesia.id, 2025
 
 <!-- Page 27 -->
@@ -1513,11 +1513,11 @@ Kredit BPR
 19,90%
 Kredit BPR
 48,05%
-DPK BPR
+DPK BPR
 31,50%
-DPK BPR
+DPK BPR
 20,45%
-DPK BPR
+DPK BPR
 889 BPR
 (67,04%)
 
@@ -1693,23 +1693,23 @@ Menengah
 Kecil
 Mikro
 Jumlah rekening
-±28,48 Ribu (2,4%)
+±28,48 Ribu (2,4%)
 Baki Debet
-Rp22,20 Triliun (29,19%)
+Rp22,20 Triliun (29,19%)
 Jumlah rekening
-±207,79 Ribu (17,7%)
+±207,79 Ribu (17,7%)
 Baki Debet
-Rp25,95 Triliun (34,1%)
+Rp25,95 Triliun (34,1%)
 Jumlah rekening
-±939,23 Ribu (79,9%)
+±939,23 Ribu (79,9%)
 Baki Debet
-Rp27,90 Triliun (36,7%)
+Rp27,90 Triliun (36,7%)
 
-Perdagangan Besar dan Eceran
+Perdagangan Besar dan Eceran
 Konstruksi
 Real Estate, Usaha
 Persewaan dan
-Jasa Perusahaan
+Jasa Perusahaan
 Jasa Kemasyarakatan,
 Sosial Budaya, hiburan dan
 Perorangan lainnya
@@ -1862,19 +1862,19 @@ ELECTRONIC
 DATA CAPTURE
 37 BPR
 (2,76%)
-telah memiliki ATM
+telah memiliki ATM
 Jumlah ATM:
-493 UNIT
+493 UNIT
 memiliki izin sebagai Penyedia Jasa Pembayaran
 Kategori Izin 1 yang aktif
 78,95% diantaranya merupakan BPR dengan
-modal inti >Rp50 Miliar
+modal inti >Rp50 Miliar
 19 BPR
 272 BPR
 (20,31%)
-telah memiliki EDC
+telah memiliki EDC
 Jumlah EDC:
-1.868 UNIT
+1.868 UNIT
 Sumber: Bank Indonesia, posisi 7 Juli 2025
 
 <!-- Page 36 -->
@@ -1918,7 +1918,7 @@ dan anti virus)
 Sebanyak 93% BPR responden telah
 memiliki media sosial, namun hanya
 38% diantaranya yang memanfaatkan
-secara interaktif.
+secara interaktif.
 Sebanyak 31,61% BPR responden telah
 memiliki program security awareness bagi
 nasabah maupun internal BPR
@@ -2067,7 +2067,7 @@ Informasi Perkreditan).
 d. Penetapan biaya terkait Pembiayaan kepada UMKM yang dibebankan
 secara wajar, melalui kewajiban untuk evaluasi untuk biaya
 terkait Pembiayaan UMKM (a.l. suku bunga, biaya admin, provisi,
-atau asuransi).
+atau asuransi).
 
 e. Bentuk kemudahan lainnya, seperti bentuk kemudahan yang
 diselenggarakan atau diinisiasi oleh otoritas dan/atau pemerintah.
@@ -2078,7 +2078,7 @@ Rakyat
 (KUR),
 Kredit/Pembiayaan
 Melawan
-Retenir  (K/ PMR).
+Retenir  (K/ PMR).
 
 <!-- Page 42 -->
 34
@@ -2090,11 +2090,11 @@ Optimalisasi Penyaluran Kredit Kepada Usaha Mikro Kecil di Industri Bank Perekon
 Beberapa hal yang perlu dilakukan BPR terkait
 implementasi POJK UMKM:
 Penyusunan rencana penyaluran
-UMKM pada RBB
+UMKM pada RBB
 Evaluasi kewajaran biaya kredit 1
-kali dalam 3 bulan
+kali dalam 3 bulan
 Melakukan kegiatan literasi keuangan berupa edukasi keuangan kepada
-debitur UMKM
+debitur UMKM
 Memiliki unit atau fungsi khusus
 terkait kredit kepada UMKM (dapat
 dirangkap dan sesuai kompleksitas
@@ -2102,10 +2102,10 @@ usaha)
 Menetapkan risk appetite dan risk
 tolerance BPR dalam memberikan
 kemudahan akses kredit
-kepada UMKM
+kepada UMKM
 Menetapkan tugas dan tanggung
 jawab Pengurus terkait
-pembiayaa UMKM
+pembiayaa UMKM
 Pengembangan kompetensi SDM
 BPR
 Menyusun kebijakan dan prosedur
@@ -2114,7 +2114,7 @@ kepada UMKM sesuai POJK UMKM
 Memberikan kemudahan akses
 kredit kepada UMKM, dapat berupa
 kebijakan, penetapan proses, dan
-biaya wajar
+biaya wajar
 
 <!-- Page 43 -->
 35
@@ -2140,7 +2140,7 @@ Tata Kelola dan
 Manajemen Risiko
 Pengembangan
 Kapasitas
-SDM BPR
+SDM BPR
 Literasi
 Debitur
 Enabler
@@ -2158,7 +2158,7 @@ Penyaluran
 Kewajiban penyusunan
 rencana penyaluran
 pembiayaan UMKM
-dalam rencana bisnis
+dalam rencana bisnis
 Dapat menyederhanaan
 persyaratan penyaluran
 pembiayaan UMKM
@@ -2173,7 +2173,7 @@ pembiayaan UMKM
 b. Kewajiban evaluasi atas
 kewajaran penetapan biaya
 kredit ke UMKM min.
-1 kali dalam 3 bulan
+1 kali dalam 3 bulan
 Analisis kelayakan mengacu
 pada ketentuan yang berlaku
 dengan dapat memberikan
@@ -2185,12 +2185,12 @@ b. Percepatan proses bisnis
 penyaluran pembiayaan
 Ketentuan terkait:
 • POJK No 15/POJK.03/2021
-tentang RBB BPR/S
+tentang RBB BPR/S
 • SEOJK No 28/SEOJK.03/2021
-tentang RBB BPR/S
+tentang RBB BPR/S
 Contoh:
 Persyaratan kepada debitur UMKM yang
-lebih mudah dibandingkan debitur korporasi
+lebih mudah dibandingkan debitur korporasi
 Ketentuan terkait:
 POJK Nomor 1 Tahun 2024 tentang Kualitas
 Aset Produktif dan Pembentukan Penyisihan
@@ -2207,13 +2207,13 @@ Penghapusan Aset Produktif BPR
 Contoh:
 Relaksasi atas riwayat kredit calon debitur
 yang disebabkan oleh keterlambatan annual
-fee kartu kredit
+fee kartu kredit
 Contoh:
 • Penyederhanaan jenjang
-persetujuan kredit
+persetujuan kredit
 • Pemanfataan pemeringkat kredit alternatif
 (a.l LPIP) dalam mendukung analisis
-calon debitur
+calon debitur
 
 <!-- Page 44 -->
 36
@@ -2245,7 +2245,7 @@ struktur biaya dana yang relatif mahal, sehingga masih relatif sulit untuk
 dapat memberikan kredit dengan suku bunga rendah. Mempertimbangkan
 kondisi tersebut, industri BPR dapat menawarkan produk kredit dengan
 menonjolkan fitur dan layanan yang kompetitif, dengan gambaran
-sebagai berikut:
+sebagai berikut:
 PRICING
 PRICING
 SERVICE
@@ -2267,7 +2267,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 ## BAB III
 Optimalisasi Penyaluran Kredit Kepada Usaha Mikro Kecil di Industri Bank Perekonomian Rakyat
 2 Faktor yang Dapat Diutamakan BPR
-dalam Merumuskan Produk Kredit
+dalam Merumuskan Produk Kredit
 C.
 Strategi Penerbitan
 Produk Kredit dan Layanan
@@ -2287,7 +2287,7 @@ Fitur Produk (Feature)
 Menurunkan biaya berupa biaya selain
 bunga yang dibebankan kepada debitur,
 seperti biaya administrasi, biaya provisi
-dan biaya lainnya
+dan biaya lainnya
 Penyaluran kredit dengan mindset bahwa
 angsuran dibayar oleh cash flow usaha,
 bukan agunan tambahan. Namun, agunan
@@ -2296,7 +2296,7 @@ penting untuk menjaga komitmen debitur
 dan mengurangi moral hazard.
 Memberikan insentif kepada debitur dengan
 kinerja pembayaran angsuran yang baik,
-insentif dapat diberikan secara tahunan.
+insentif dapat diberikan secara tahunan.
 Contoh: memberikan reward kepada debitur
 yang membayar cicilan secara tepat dalam
 periode 12 bulan berturut-turut.
@@ -2305,7 +2305,7 @@ memangkas durasi pemrosesan kredit,
 seperti proses analisis kredit sesuai
 dengan jenis usaha
 Menjaga hubungan baik dengan
-seluruh debitur.
+seluruh debitur.
 Contoh: memberikan survei kepuasan dan
 saran terhadap pelayanan setelah proses
 penyaluran kredit
@@ -2354,7 +2354,7 @@ kesejahteraan masyarakat dan peranan setiap sektor
 ekonomi suatu wilayah. Informasi tersebut dapat
 mendukung BPR menciptakan produk yang lebih
 tepat sasaran dan mampu mendorong pertumbuhan
-ekonomi wilayah.
+ekonomi wilayah.
 BPR dapat mengembangkan produk atau skema
 kredit yang berorientasi pada kebutuhan masyarakat
 di wilayah sekitar agar produk yang ditawarkan lebih
@@ -2367,7 +2367,7 @@ implementasi produk.
 Sumber data referensi terkait
 1. Badan Pusat Statistik
 2. Badan Meteorologi, Klimatologi,
-dan Geofisika
+dan Geofisika
 3. Pemerintah Daerah
 Sumber data referensi terkait
 1. Badan Pusat Statistik
@@ -2377,12 +2377,12 @@ Sumber data referensi terkait
 2. Survei kepada nasabah/ masyarakat
 Contoh bentuk kolaborasi
 • Pemberian pelatihan pengembangan
-usaha debitur
+usaha debitur
 • Perpanjangan tangan BPR untuk
-menjaga risiko kredit
+menjaga risiko kredit
 • Pelaksana proyek dalam kredit skema
-khusus (a.l kredit sanitasi)
-Contoh pihak terkait yang dapat dilakukan kerja sama
+khusus (a.l kredit sanitasi)
+Contoh pihak terkait yang dapat dilakukan kerja sama
 • Organisasi nirlaba
 • Lembaga pemerintahan
 • Lembaga keuangan lainnya
@@ -2447,7 +2447,7 @@ dari lokasi BPR hingga batas maksimal yang dapat disesuaikan dengan
 penilaian BPR. Namun, mempertimbangkan efekifitas manajemen
 waktu dan pemantauan calon debitur/debitur oleh Account Officer,
 maka batas maksimal tersebut pada umumnya ditetapkan sekitar
-20 Km dari lokasi BPR.
+20 Km dari lokasi BPR.
 
 2. Penyusunan Marketing Tools
 
@@ -2478,7 +2478,7 @@ Digitasi
 Data yang dihimpun harus diubah dari bentuk fisik atau
 analog (seperti dokumen kertas, foto atau rekaman audio)
 menjadi format digital yang dapat dibaca dan diporses
-oleh komputer.
+oleh komputer.
 Perencanaan dan
 Pengaturan
 Mendokumentasikan marketing plan untuk setiap tim
@@ -2528,17 +2528,17 @@ Penentuan Target
 • Spread Margin : 3%
 • Hari efektif/bulan : 22 hari
 • 75% hari kerja efektif untuk
-pelaksanaan realisasi : 16 hari
+pelaksanaan realisasi : 16 hari
 • SLA Kredit : 3 hari
 Jika rata-rata debitur di BPR
-mengambil kredit Rp35 Juta/ Debitur
+mengambil kredit Rp35 Juta/ Debitur
 Total pencapaian AO
 5 Debitur x Rp35 Juta = Rp175 Juta/bulan
 Untuk mencapai BEP, 1 AO harus mencapai
-target penjualan Rp170 Juta/ bulan
+target penjualan Rp170 Juta/ bulan
 Untuk mencapai BEP, AO dapat melakukan
 penjualan kredit kepada 5 debitur dengan
-rata- rata plafond per debitur Rp35 Juta
+rata- rata plafond per debitur Rp35 Juta
 Contoh Capaian Target Non-Penjualan atas Upaya
 Capaian Target Penjualan
 
@@ -2603,7 +2603,7 @@ membangun kepercayaan, literasi keuangan dan menciptakan hubungan
 yang solid antara BPR dan nasabah.
 STEP
 Strategi Marketing Kepada Masyarakat
-atau Calon Debitur BPR
+atau Calon Debitur BPR
 2
 Melaksanakan roadshow atau kegiatan
 dengan tema khusus secara reguler
@@ -2661,7 +2661,7 @@ Pendalaman Analisis Calon Debitur
 Mengutamakan analisis
 informasi atas calon debitur
 Mengoptimalkan pemanfaatan data untuk
-mendukung pengelolaan tunggakan
+mendukung pengelolaan tunggakan
 Analisis Mendalam
 Sesuai Segmen
 Usaha Debitur
@@ -2673,9 +2673,9 @@ Internal BPR
 Analisis Usaha
 Kecil/Menengah
 Analisis
-Non Keuangan
+Non Keuangan
 Analisis
-Usaha Mikro
+Usaha Mikro
 Analisis
 Keuangan
 1
@@ -2785,7 +2785,7 @@ dan berkelanjutan
 mentor dari internal BPR
 • Pelatihan teknis dan
 non-teknis (a.l mengenai
-etika dsb)
+etika dsb)
 Tersedianya career path bagi
 AO, dapat berupa jenjang
 karir berdasarkan kelolaan
@@ -2804,7 +2804,7 @@ Dukungan Kelembagaan
 • Capaian target penjualan
 dan pengelolaan NPL
 sebagai indikator
-pemberian insentif
+pemberian insentif
 • Insentif diberikan secara
 tahunan agar kinerja yang
 diberikan lebih optimal
@@ -2813,7 +2813,7 @@ dua arah antara pegawai
 dan pimpinan yang dapat
 membahas mengenai
 improvement dan rasionalisasi
-penetapan target
+penetapan target
 • Adanya deskripsi
 pekerjaan, alur proses
 kerja dan penetapan
@@ -2884,7 +2884,7 @@ Economy
 Penting
 Penting
 Kondisi internal dan pribadi
-calon debitur
+calon debitur
 Contoh: kondisi rumah tangga,
 tempat tinggal, tempat usaha
 Kondisi eksternal yang dapat
@@ -2901,7 +2901,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 Optimalisasi Penyaluran Kredit Kepada Usaha Mikro Kecil di Industri Bank Perekonomian Rakyat
 Dalam melakukan analisis kelayakan calon debitur, berdasarkan pengalaman
 dari BPR Wiradhana Putramas, BPR harus melakukan pendekatan pada
-2  aspek yaitu aspek keuangan dan non-keuangan, agar informasi yang
+2  aspek yaitu aspek keuangan dan non-keuangan, agar informasi yang
 diterima lebih komprehensif.
 
 1.
@@ -2991,14 +2991,14 @@ Risiko tinggi (belum stabil)
 Aspek
 Kredit Usaha Mikro
 Kredit Usaha Kecil
-atau Menengah
+atau Menengah
 Proyeksi
 Tidak menggunakan proyeksi,
 melainkan kondisi keuangan
 saat ini
 Proyeksi menggunakan
 data historis minimal
-2 tahun terakhir.
+2 tahun terakhir.
 Tujuan Kredit
 Tujuan disampaikan secara
 detail (a.l rincian stok barang
@@ -3010,7 +3010,7 @@ penggunaan kredit tersebut
 (contoh: alasan melakukan
 renovasi toko)
 Modal Usaha
-(self financing)
+(self financing)
 Min 30%
 Harus memiliki self financing
 dengan bobot disesuaikan
@@ -3019,7 +3019,7 @@ usaha debitur
 Verifikasi data
 Melakukan cross check data yang disampaikan calon debitur
 terhadap kondisi riil yang didukung oleh dokumen pendukung
-(a.l menghitung uang kas, menghitung stok gudang)
+(a.l menghitung uang kas, menghitung stok gudang)
 Angsuran
 Maks angsuran:
 50% dari kas tersedia
@@ -3052,7 +3052,7 @@ Tracking Tools
 Aspek
 Kredit Usaha Mikro
 Kredit Usaha Kecil
-atau Menengah
+atau Menengah
 Neraca
 Hanya neraca usaha (tidak
 menghitung aset yang tidak
@@ -3064,11 +3064,11 @@ Rasio Hutang
 terhadap Agunan
 ≥50%
 Disesuaikan dengan penilaian
-usaha debitur oleh BPR
+usaha debitur oleh BPR
 Laporan Keuangan
 Wajar dan sesuai kondisi rill
 Uang Pribadi
-dan Usaha
+dan Usaha
 Tidak dipisahkan antara
 keuangan pribadi dan usaha
 (laba rugi dan arus kas)
@@ -3238,8 +3238,8 @@ Lainnya
 ## BAB IV
 Potensi Penyaluran
 Kredit Program
-Kepada UMK di Industri
-Bank Perekonomian Rakyat
+Kepada UMK di Industri
+Bank Perekonomian Rakyat
 PANDUAN BAGI BPR DALAM RANGKA PENGUATAN PENGELOLAAN KREDIT
 KEPADA UMK DAN OPTIMALISASI PEMANFAATAN TI – DPNP 2025
 
@@ -3282,7 +3282,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 
 ## BAB VI
 Potensi Penyaluran Kredit Program Kepada Usaha Mikro Kecil
-Di Industri Bank Perekonomian Rakyat
+Di Industri Bank Perekonomian Rakyat
 KUR disalurkan oleh Bank Umum, BPR, LKNB, dan Koperasi Simpan Pinjam
 yang terdaftar sebagai lembaga penyalur KUR dengan total sebanyak 44
 penyalur aktif. Penyaluran KUR sebagian besar berasal dari kontribusi
@@ -3376,7 +3376,7 @@ d.
 UMKM di wilayah perbatasan dengan negara lain
 e.
 UMKM pensiunan PNS, TNI, Polri atau yang memasuki masa
-persiapan pensiun
+persiapan pensiun
 f.
 UMKM bukan PNS, TNI, dan Polri
 g.
@@ -3401,7 +3401,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 
 ## BAB VI
 Potensi Penyaluran Kredit Program Kepada Usaha Mikro Kecil
-Di Industri Bank Perekonomian Rakyat
+Di Industri Bank Perekonomian Rakyat
 B.
 Kebijakan Penyaluran
 Kredit Usaha Rakyat
@@ -3415,7 +3415,7 @@ dan Permenko Nomor 7 Tahun 2025. Dalam ketentuan tersebut, terdapat
 Khusus, dan Pekerja Migran Indonesia (PMI). Kebijakan mengenai skema
 penyaluran KUR tersebut dapat mengalami perubahan/amandemen sesuai
 dengan keputusan Komite Kebijakan Pembiayaan UMKM yang dilaksanakan
-secara berkala.
+secara berkala.
 KUR Mikro
 KUR Super Mikro
 • Plafon kredit s.d. Rp10 juta
@@ -3521,7 +3521,7 @@ Ketenagakerjaan.
 Persyaratan tambahan untuk penerima:
 • Berkelompok dan memiliki mitra usaha
 • KUR dengan plafon>Rp100 juta wajib
-menjadi peserta BPJS Ketenagakerjaan
+menjadi peserta BPJS Ketenagakerjaan
 Suku bunga 6% p.a. dan berlaku
 suku bunga berulang naik
 berjenjang.
@@ -3567,7 +3567,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 
 ## BAB VI
 Potensi Penyaluran Kredit Program Kepada Usaha Mikro Kecil
-Di Industri Bank Perekonomian Rakyat
+Di Industri Bank Perekonomian Rakyat
 Selain 5 (lima) skema KUR regular tersebut, Pemerintah juga meluncurkan
 skema program kredit lainnya, seperti Kredit Usaha Alsintan (Alat dan Mesin
 Pertanian), Kredit Industri Padat Karya, dan Kredit Program Perumahan, baik
@@ -3666,7 +3666,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 
 ## BAB VI
 Potensi Penyaluran Kredit Program Kepada Usaha Mikro Kecil
-Di Industri Bank Perekonomian Rakyat
+Di Industri Bank Perekonomian Rakyat
 Kredit Program Perumahan (KPP) merupakan salah satu pengembangan
 skema pembiayaan untuk mendukung program strategis nasional dalam
 rangka mewujudkan Asta Cita, khususnya untuk sektor perumahan.
@@ -3771,7 +3771,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 
 ## BAB VI
 Potensi Penyaluran Kredit Program Kepada Usaha Mikro Kecil
-Di Industri Bank Perekonomian Rakyat
+Di Industri Bank Perekonomian Rakyat
 Untuk memenuhi persyaratan “Sehat dan Berkinerja Baik”, lembaga
 keuangan termasuk BPR perlu mengajukan permohonan kepada
 Otoritas Jasa Keuangan untuk selanjutnya dapat dinyatakan sebagai
@@ -3882,7 +3882,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 
 ## BAB VI
 Potensi Penyaluran Kredit Program Kepada Usaha Mikro Kecil
-Di Industri Bank Perekonomian Rakyat
+Di Industri Bank Perekonomian Rakyat
 Tata cara lebih lanjut mengenai pengajuan hak akses SIKP secara host
 to host dapat mengacu pada Lampiran Peraturan Menteri Keuangan RI
 nomor 12 Tahun 2024 tentang Pedoman Penggunaan Sistem Informasi
@@ -3986,7 +3986,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 
 ## BAB VI
 Potensi Penyaluran Kredit Program Kepada Usaha Mikro Kecil
-Di Industri Bank Perekonomian Rakyat
+Di Industri Bank Perekonomian Rakyat
 Subsidi bunga/margin dalam kredit program dibayarkan oleh Pemerintah
 kepada Penyalur yang besarannya telah ditetapkan sesuai dengan
 masing-masing program/skema kredit program, termasuk KUR.
@@ -4064,7 +4064,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 
 ## BAB VI
 Potensi Penyaluran Kredit Program Kepada Usaha Mikro Kecil
-Di Industri Bank Perekonomian Rakyat
+Di Industri Bank Perekonomian Rakyat
 Untuk memastikan penyaluran KUR berjalan sesuai dengan peraturan
 yang berlaku, Komite Kebijakan Pembiayaan UMKM melakukan
 pengawasan terhadap penyaluran KUR, antara lain melalui Forum
@@ -4151,7 +4151,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 
 ## BAB VI
 Potensi Penyaluran Kredit Program Kepada Usaha Mikro Kecil
-Di Industri Bank Perekonomian Rakyat
+Di Industri Bank Perekonomian Rakyat
 E.
 Lessons Learned
 Pengelolaan Kredit Program
@@ -4221,7 +4221,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 
 ## BAB VI
 Potensi Penyaluran Kredit Program Kepada Usaha Mikro Kecil
-Di Industri Bank Perekonomian Rakyat
+Di Industri Bank Perekonomian Rakyat
 Berdasarkan pengalaman sebagai Penyalur KUR sejak tahun 2022, BPR
 Indra Candra menilai bahwa terdapat 6 (enam) aspek utama yang perlu
 dipersiapkan oleh BPR sebelum menjadi penyalur KUR, yaitu:
@@ -4312,7 +4312,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 
 ## BAB VI
 Potensi Penyaluran Kredit Program Kepada Usaha Mikro Kecil
-Di Industri Bank Perekonomian Rakyat
+Di Industri Bank Perekonomian Rakyat
 Debitur KUR BPR Indra Candra
 Berdasarkan demografinya, debitur KUR BPR Indra Candra
 didominasi oleh pengusaha UMKM dengan jenis kelamin Perempuan
@@ -4403,7 +4403,7 @@ dan Optimalisasi Pemanfaatan TI – DPNP 2025
 
 ## BAB VI
 Potensi Penyaluran Kredit Program Kepada Usaha Mikro Kecil
-Di Industri Bank Perekonomian Rakyat
+Di Industri Bank Perekonomian Rakyat
 Infrastruktur TI menjadi salah satu komponen kritikal dalam pelaksanaan
 penyaluran KUR. Hal ini dikarenakan bank penyalur wajib memiliki sistem
 dan infrastruktur yang mampu terhubung dengan Sistem Informasi
@@ -4460,7 +4460,7 @@ Subsidi Krusial
 Peningkatan Awareness dan
 Optimalisasi Pemanfaatan
 Teknologi Informasi oleh
-Bank Perekonomian Rakyat
+Bank Perekonomian Rakyat
 PANDUAN BAGI BPR DALAM RANGKA PENGUATAN PENGELOLAAN KREDIT
 KEPADA UMK DAN OPTIMALISASI PEMANFAATAN TI – DPNP 2025
 
@@ -4896,7 +4896,7 @@ Peraturan Badan Siber dan
 Sandi Negara No 10 Tahun
 2023 tentang Pengukuran
 Tingkat Kematangan
-Keamanan Siber
+Keamanan Siber
 Peraturan Presiden No 82 tahun
 2022 tentang Perlindungan
 Infrastruktur Informasi Vital

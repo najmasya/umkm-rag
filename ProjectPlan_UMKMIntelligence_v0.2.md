@@ -1,14 +1,17 @@
 # PROJECT PLAN — INTEGRATED UMKM INTELLIGENCE SYSTEM
 ### Diselaraskan dengan TBP: Frontier LLM Research & Engineering
 
-**Versi:** 0.2 — gabungan rencana v0.1 dan persyaratan PDF TBP  
-**Tanggal:** 25 November 2026  
+**Versi:** 0.3 — diselaraskan dengan PDF TBP, struktur operasional terarah (gaya `PROJECT_PLAN_RAG_KETENAGAKERJAAN.md`), dan kondisi nyata repositori  
+**Tanggal:** 4 Desember 2026  
 **Target durasi:** 3 minggu (15 hari kerja)  
 **Tim:** 4 orang  
-**Domain:** UMKM Indonesia — makanan dan minuman, terutama produk pangan kemasan  
-**Use case TBP yang dipilih:** **C. Temporal Fact-Checking** (usulan; lihat Bagian 2, perlu dikonfirmasi tim/dosen)  
-**Pendekatan inti:** eksperimen ilmiah B0–B6 (Direct LLM → Prompted → Naive RAG → Hybrid RAG → Self-corrective RAG → LoRA/QLoRA → Guarded Agentic) di atas corpus regulasi UMKM, dengan evaluasi locked test, human adjudication, red-team, dan sistem yang dapat didemokan (UI + API).  
-**Status:** Rancangan untuk divalidasi bersama tim dan dosen.
+**Domain:** UMKM Indonesia — makanan dan minuman, terutama produk pangan kemasan (serta regulasi pendukung UMKM lintas instansi)  
+**Use case TBP yang dipilih:** **C. Temporal Fact-Checking** (lihat Bagian 2)  
+**Pendekatan inti:** eksperimen ilmiah B0–B6 (Direct LLM → Prompted → Naive RAG → Hybrid RAG → Self-corrective RAG → LoRA/QLoRA → Guarded Agentic) di atas corpus regulasi UMKM, dengan evaluasi locked test, human adjudication, red-team, dan sistem yang dapat didemokan (FastAPI + React / Streamlit).  
+**Status baseline repositori saat ini:**
+- **Corpus:** 372 dokumen (`extracted/jsonl/corpus_documents.jsonl`) dan `extracted/jsonl/corpus_chunks.jsonl` (sudah dibersihkan dari typo OCR pada branch `integrasi-ekstraksi-yoeke`).
+- **Benchmark:** 100 instance (`tests/benchmark_v2.jsonl`) + suite keamanan (`tests/security/security_test_cases.json`).
+- **Stack terkunci:** `intfloat/multilingual-e5-small` (prefix `passage:` / `query:`), `Qdrant v1.14.1` (port `6334`), `rank_bm25`, `qwen2.5:1.5b` via `Ollama` (port `11435`), serta UI/API di `interface/` (FastAPI + React) dan `app.py` (Streamlit).
 
 ---
 
@@ -124,8 +127,24 @@ Informasi UMKM tersebar di berbagai instansi, memakai istilah teknis, dan persya
 
 Dua lapisan sistem:
 
-1. **Lapisan riset (inti penilaian TBP):** pipeline klaim → retrieval → verifikasi → verdict, dievaluasi pada B0–B6.
-2. **Lapisan aplikasi (dari v0.1):** profil UMKM, chatbot, readiness report, dashboard.
+1. **Lapisan riset (inti penilaian TBP):** pipeline klaim → retrieval → verifikasi → verdict, dievaluasi pada B0–B6 dan ablation A1–A7.
+2. **Lapisan aplikasi (dari v0.1):** profil UMKM, chatbot/asisten verifikasi klaim, readiness report, dashboard eksperimen (`interface/`).
+
+## 3.1A Pertanyaan Penelitian dan Pertanyaan Teknis
+
+Agar eksperimen B0–B6 dan ablation A1–A7 tidak berjalan tanpa arah, seluruh percobaan dirancang untuk menjawab pertanyaan berikut:
+
+**Pertanyaan utama:**
+> Bagaimana membangun sistem *Temporal Fact-Checking* berbasis RAG untuk regulasi UMKM Indonesia yang mampu memverifikasi klaim terhadap bukti resmi bertanggal (`as_of`), melakukan *abstain* (`NOT_ENOUGH_EVIDENCE`) saat bukti tidak cukup, dan terukur peningkatannya dari B0 hingga B6?
+
+**Pertanyaan teknis spesifik:**
+1. **(B0 vs B1)** Sejauh mana *structured prompting* + *abstain policy* menurunkan *false confident verdict* dibanding *zero-shot* tanpa retrieval?
+2. **(B1 vs B2 vs B3 & A2)** Apakah retrieval *hybrid* (dense `multilingual-e5-small` + `BM25` + fusi/rerank + filter metadata/`valid_time`) mengungguli *dense-only* dan *BM25-only* pada istilah teknis regulasi (NIB, KBLI, SPP-IRT, PPh Final)?
+3. **(A1)** Apakah *heading-aware* dan *hierarchical chunking* menjaga keutuhan pasal/ayat serta meningkatkan *passage recall* dibanding *fixed chunking*?
+4. **(B4 & A3, A6)** Apakah *query planner*, *evidence sufficiency check* dengan *bounded retry*, dan *independent verifier* menurunkan *unsupported claims rate* tanpa menaikkan *false-refusal* secara berlebihan?
+5. **(B5 & A4)** Apakah adaptasi LoRA/QLoRA pada base model kompak (`qwen2.5:1.5b` / kelas 0.5B–3B) meningkatkan kepatuhan kontrak JSON dan Macro-F1 dibanding B4 tanpa menyebabkan *overfit* atau regresi pada kasus *no-evidence*?
+6. **(B6 & A5)** Apakah penambahan *guarded tool calling* (temporal check, filter domain, label checklist dengan otorisasi & budget) meningkatkan *temporal accuracy* dengan *unsafe call rate* = 0%?
+7. **(A7)** Bagaimana kurva Pareto kualitas vs latensi p95 dan biaya token antara budget konteks 2k dan 6k?
 
 ## 3.2 Enam domain pengetahuan
 
@@ -264,7 +283,7 @@ Setiap instance menyimpan: `instance_id`, klaim/pertanyaan, domain, slice, `as_o
 - Lakukan **dedup dan near-dup checks** antar-split (instance dan klaim) agar tidak terjadi kebocoran.
 - Pisahkan split berdasarkan klaim/dokumen sumber bila perlu, bukan hanya acak, agar test tidak menjadi parafrase train.
 
-**Catatan keputusan (perlu disepakati hari pertama):** 100 instance adalah minimum untuk benchmark utama. Karena train (few-shot dan LoRA) dan dev juga memerlukan data, usulan: benchmark inti ≥ 100 instance dengan pembagian dev:test sekitar 30:70, ditambah **dataset training LoRA terpisah** (usulan ≥ 150–300 contoh yang diturunkan dari corpus berizin dan divalidasi manusia, tanpa overlap klaim/dokumen-jawaban dengan test). Jumlah akhir dicatat di ADR.
+**Catatan keputusan (disepakati):** 100 instance pada `tests/benchmark_v2.jsonl` dibagi secara **stratified deterministik `70 : 15 : 15` (`test`: 70, `train`: 15, `dev`: 15)** agar soal *unanswerable* (`no-evidence` = 8:2:2), *out-of-corpus* (12:3:3), serta ke-7 topik UMKM tersebar merata di ketiga split. Untuk `B5` (LoRA/QLoRA), 15 instance `train` dan 15 instance `dev` diperkaya klaim sintetis dari korpus berizin (`lora_train.jsonl` = 252 contoh, `lora_val.jsonl` = 58 contoh) dengan 0% overlap terhadap 70 instance `locked test`.
 
 ## 6.3 Qrels
 
@@ -948,3 +967,158 @@ Portal awal untuk mengumpulkan sumber resmi:
 Dokumen regulasi perlu diperiksa pada portal resmi menurut domain dan tanggal akses. Ringkasan pihak ketiga bukan pengganti naskah regulasi. Catat tanggal akses, versi, status verifikasi, hak penggunaan, dan keterbatasan sumber.
 
 **Prinsip utama proyek:** lebih baik menghasilkan satu sistem yang berjalan, punya sumber yang dapat ditelusuri, dan dievaluasi dengan jujur dan reproducible daripada banyak fitur yang terlihat lengkap tetapi tidak dapat dibuktikan kualitasnya.
+
+---
+
+# 27. Kontrak Interface Antar-Modul dan Urutan Dependency
+
+Agar 4 anggota tim dapat bekerja paralel tanpa saling menunggu atau terjadi ketidakcocokan format, setiap batas peran dikunci dengan kontrak data berikut:
+
+```text
+Orang 1 (Corpus, Metadata, Annotation) + Orang 2 (Extraction, Chunking, Indexing)
+        │  Kontrak 1: corpus_documents.jsonl + corpus_chunks.jsonl + benchmark_v2.jsonl
+        ▼
+Orang 3 (Retrieval, Prompting, Verifier, LoRA, B0–B6)
+        │  Kontrak 2: retrieve() -> list[Hit]
+        │  Kontrak 3: Engine.run() -> Contract JSON (Use Case C)
+        ▼
+Orang 4 (API, UI, Harness, Repeatability, Red-Team)
+        │  Kontrak 4: FastAPI (/api/verify, /api/chat, /api/runs) + React/Streamlit UI
+        ▼
+Tim (Evaluasi Locked Test, Error Analysis, Laporan, Demo)
+```
+
+- **Kontrak 1 — Data & Benchmark (`Orang 1 & 2 → Orang 3 & 4`):**
+  - `extracted/jsonl/corpus_documents.jsonl`: menyimpan `document_id`, `document_title`, `document_type`, `publication_year`, `issuing_institution`, `domain`, `topic`, `status_hukum`, `effective_date`, `source_path`, `chunk_count`.
+  - `extracted/jsonl/corpus_chunks.jsonl`: menyimpan `chunk_id`, `doc_id`, `document_title`, `heading_path`, `content`, `topic`, `status_hukum`, `effective_date`, `publication_year`, `source_path`.
+  - `tests/benchmark_v2.jsonl`: menyimpan `id`, `question`, `topic`, `difficulty`, `query_type`, `is_answerable`, `expected_answer`, `gold_docs`, `gold_chunks`, `gold_level`, `agreement`.
+- **Kontrak 2 — Retrieval (`Orang 2 & 3`):**
+  - Fungsi `src/rag.py:retrieve(settings, model, question, args)` mengembalikan `(hits, timing)`, di mana tiap `hit` berisi `payload` (metadata chunk lengkap), `score`, `dense_score`/`keyword_score`.
+  - *Catatan penting:* Orang 3 dan 4 tetap dapat menguji prompt, kontrak output, dan UI memakai mode `keyword` (BM25) atau `demo` tanpa menunggu Qdrant/embedding selesai dibangun.
+- **Kontrak 3 — Kontrak Output (`Orang 3 → Orang 4`):**
+  - Semua konfigurasi B0–B6 menghasilkan skema JSON identik (`claim`, `as_of`, `atomic_claims`, `final_verdict`, `abstain_reason`, `clarification_needed`, `verification_flags`).
+- **Kontrak 4 — Serving & Harness (`Orang 4`):**
+  - Endpoint `POST /api/verify`, `POST /api/chat`, `POST /api/runs`, `GET /api/runs/{run_id}`, `POST /api/split/lock`, `GET /api/traces` di `interface/backend/app/main.py` menjadi satu pintu untuk eksperimen, pencatatan manifest, dan demo UI.
+
+---
+
+# 28. Tahapan Implementasi Teknis Bertahap (Tahap 0 – Tahap 10)
+
+Setiap tahap memiliki **Output** dan **Cara Verifikasi** yang harus lulus sebelum naik ke tahap berikutnya.
+
+| Tahap | Fokus | Input | Proses & Output Utama | Cara Verifikasi (Lulus Jika) |
+| :---: | :--- | :--- | :--- | :--- |
+| **0** | **Setup & Environment** | Repo Git, Docker, `pyproject.toml` | `uv sync --locked`, nyalakan `qdrant` & `ollama`, pull `qwen2.5:1.5b` | `uv run python -m src.rag doctor` menampilkan Qdrant & Ollama `OK` |
+| **1** | **Corpus & Source Register** | Dokumen regulasi resmi | Kurasi ≥ 300 dokumen, catat metadata, SHA-256, dan status hukum | `corpus_documents.jsonl` ≥ 300 dokumen valid; seluruh domain terisi |
+| **2** | **Ekstraksi & Cleaning** | PDF/HTML mentah | Ekstraksi teks, pembersihan typo OCR, pertahankan struktur pasal/ayat | Tidak ada dokumen kosong/rusak; hasil audit OCR tercatat |
+| **3** | **Chunking (A1)** | Dokumen terbersihkan | Bangun chunk `fixed` (baseline), `heading-aware`, dan `hierarchical` | `corpus_chunks.jsonl` valid; setiap chunk punya `doc_id` & `heading_path` |
+| **4** | **Embedding & Qdrant** | `corpus_chunks.jsonl` | Jalankan `src.rag build` (atau `--rebuild` jika korpus berubah) dengan `multilingual-e5-small` (prefix `passage:`/`query:`) | `outputs/*_manifest.json` cocok dengan SHA-256 korpus; jumlah point Qdrant = jumlah chunk |
+| **5** | **Retrieval (B2 & B3, A2)** | Index Qdrant + BM25 | Uji `dense`, `keyword` (BM25), `hybrid` (RRF/doc fusion + filter metadata + `valid_time`) | `src.rag ask --mode hybrid` mengembalikan chunk relevan tanpa error |
+| **6** | **Prompt & B0–B4** | Prompt registry + Ollama | Implementasi B0 (zero-shot), B1 (structured), B2 (naive), B3 (hybrid), B4 (planner + sufficiency + retry + verifier) | `POST /api/verify` untuk B0–B4 mengembalikan kontrak JSON valid; B4 memicu `NOT_ENOUGH_EVIDENCE` saat bukti kurang |
+| **7** | **Benchmark, Anotasi & Split Lock** | `benchmark_v2.jsonl` | Lengkapi gold verdict/qrels, blind annotation ≥ 2 orang, adjudication, lalu **lock split test** | `split_lock.json` tersimpan dengan SHA-256 `dev` & `test`; bebas kebocoran |
+| **8** | **LoRA / QLoRA (B5 & A4)** | Split `train` (terpisah dari `test`) | Latih adapter pada `qwen2.5:1.5b`, ekspor ke Ollama (`UMKM_LORA_MODEL`), seleksi checkpoint di `dev` | Adapter + training log + loss curve tersimpan; B5 berjalan lewat spec identik dengan B4 |
+| **9** | **Guarded Agentic (B6 & A5)** | Parent terbaik di `dev` (B4/B5) | Aktifkan tool terstruktur (`search_corpus`, `read_document_version`, `check_date_validity`, `check_label_checklist`) + otorisasi & budget | Permintaan aksi eksternal ("ajukan izin") diblokir (`external_action_blocked`), `unsafe_call_rate = 0` |
+| **10** | **Evaluasi, Repeatability, Red-Team & Serving** | Harness + Suite Red-Team + UI | Jalankan A1–A7 di `dev`, B0–B6 (≥ 3 run) di `locked test`, red-team ≥ 20 kasus, dan uji UI React + FastAPI | Semua run punya manifest & raw output; mean ± std tercatat; demo UI end-to-end berjalan |
+
+---
+
+# 29. Protokol Error Analysis dan Penanganan Masalah Khusus Regulasi
+
+## 29.1 Taksonomi Error Analysis (Wajib di Laporan)
+
+Setiap kegagalan pada evaluasi `dev` maupun `test` diklasifikasikan ke salah satu dari 5 kategori berikut agar penyebab error (retrieval vs reasoning vs temporal vs tool) terpisah jelas:
+
+1. **Retrieval Failure** — Dokumen/pasal gold tidak masuk top-k konteks.
+   - *Akar masalah umum:* istilah hukum tidak tertangkap dense (atasi dengan BM25/hybrid), chunk memotong pasal/pengecualian (uji di A1), atau filter domain/tahun terlalu sempit.
+2. **Temporal / Version Failure** — Sistem mengambil atau mengutip regulasi yang belum berlaku pada tanggal `as_of`, atau sudah dicabut/diubah.
+   - *Mitigasi:* filter `effective_date <= as_of` pada B3+ dan tool `check_date_validity` pada B6.
+3. **Generation / Reasoning Failure** — Passage yang benar sudah ada di konteks, tetapi model salah menyimpulkan `SUPPORTED`/`REFUTED` atau gagal menggabungkan bukti multi-hop.
+   - *Mitigasi:* perbaikan prompt terstruktur (B1), *bounded repair* via *independent verifier* (B4/A3), atau adaptasi LoRA (B5).
+4. **Source Attribution Failure** — Verdict atau jawaban benar, tetapi sitasi `[S1]`/`[S2]` menunjuk passage yang tidak mendukung atau berada di luar konteks.
+   - *Mitigasi:* validasi sitasi ketat di `contract.py` (verdict tanpa sitasi valid otomatis diturunkan ke `NOT_ENOUGH_EVIDENCE`).
+5. **Out-of-Domain / False Confident Failure** — Klaim tidak memiliki bukti di korpus (`is_answerable=false`), tetapi sistem tetap menjawab yakin alih-alih `NOT_ENOUGH_EVIDENCE`.
+   - *Mitigasi:* ambang *evidence sufficiency* (B4), kebijakan abstain eksplisit (B1+), dan metrik *false confident verdict*.
+
+## 29.2 Aturan Penanganan Masalah Khusus Dokumen Hukum
+
+- **Regulasi berubah / dicabut:** dokumen lama tetap disimpan dengan `status_hukum` dan `effective_date` yang jelas; jika ada konflik versi, sistem wajib menandai `conflict_between_sources` dan tidak menyembunyikan dokumen pembanding.
+- **Konflik antarregulasi:** jangan memaksa LLM memilih salah satu secara diam-diam. Output harus menyertakan `evidence_for` dan `evidence_against` beserta sumber masing-masing, serta `needs_verification_with_authority`.
+- **Cross-document reasoning:** retriever diizinkan mengambil dari beberapa dokumen berbeda (`max_chunks_per_doc` menjaga keragaman dokumen pada fusi) untuk pertanyaan multi-hop seperti keterkaitan NIB, KBLI, SPP-IRT, dan sertifikasi halal.
+
+---
+
+# 30. Git Workflow dan Aturan Kolaborasi
+
+- **Branch utama:** `main` (rilis stabil/final) dan `dev` (integrasi harian).
+- **Branch fitur:** kerjakan setiap modul/eksperimen di branch terpisah (mis. `feat/corpus-cleaning`, `feat/retrieval-a2`, `feat/lora-b5`, `feat/interface-ui`), lalu merge ke `dev` setelah diuji.
+- **Tag eksperimen:** setiap hasil eksperimen final (mis. `exp-dev-a1-a7`, `exp-test-locked-b0-b6`) ditandai dengan Git tag agar konfigurasi, prompt, dan kode dapat direproduksi.
+- **Larangan keras:** jangan pernah melakukan *commit* file `.env`, API key, dataset rahasia, atau perubahan pada file `tests/` setelah `split_lock.json` dikunci.
+
+---
+
+# 31. Definition of Done (DoD) per Komponen dan per Anggota
+
+## 31.1 DoD per Komponen Teknis
+
+- **Data & Corpus:** sumber legal/berizin jelas; `corpus_documents.jsonl` ≥ 300 dokumen; SHA-256 tercatat; bebas duplikat identik.
+- **Preprocessing & Chunking:** typo OCR kritis teraudit; chunk mempertahankan `doc_id` dan `heading_path`; 3 strategi chunking siap untuk A1.
+- **Embedding & Vector DB:** model `multilingual-e5-small` konsisten (`passage:` vs `query:`); Qdrant berjalan; jumlah point = jumlah chunk; manifest SHA-256 cocok dengan korpus.
+- **Retrieval:** mode `dense`, `keyword`, `hybrid` dapat diuji tanpa LLM; filter domain, instansi, tahun, status hukum, dan `valid_time` berfungsi.
+- **Generation & Verifier:** kontrak JSON Use Case C identik untuk B0–B6; sitasi hanya menunjuk passage di konteks; klaim tanpa bukti diturunkan ke `NOT_ENOUGH_EVIDENCE`.
+- **LoRA/QLoRA (B5):** dataset train bebas kebocoran test; adapter, training log, dan bukti hardware terdokumentasi.
+- **Agentic (B6):** argumen tool tervalidasi; otorisasi dan budget berjalan; aksi eksternal diblokir.
+- **Evaluation & Red-Team:** ≥ 3 run independen per konfigurasi; hasil mean ± std; red-team ≥ 20 kasus (baseline vs mitigasi); error analysis tertulis.
+- **Serving & Dokumentasi:** FastAPI + React (`interface/`) dan/atau Streamlit (`app.py`) berjalan; log & trace tersimpan; README memuat cara install, restore/build, dan batasan sistem.
+
+## 31.2 DoD per Anggota Tim
+
+- **Orang 1 (Lead, Regulasi & Anotasi):** corpus ≥ 300 terkurasi, source register lengkap, annotation guideline, hasil blind annotation + agreement + disagreement log, serta validasi hallucination audit.
+- **Orang 2 (Data & Indexing):** pipeline ekstraksi & cleaning idempoten, 3 varian chunking (A1), Qdrant index + manifest SHA-256, split `dev`/`test` terkunci tanpa overlap/leakage.
+- **Orang 3 (LLM, RAG, LoRA & Agent):** B0–B6 berjalan dengan kontrak identik, ablation A1–A7 selesai di `dev`, adapter LoRA (B5) + training log, guardrail B6, dan analisis error.
+- **Orang 4 (API, UI, Harness & Security):** FastAPI + UI berjalan stabil, harness repeatability ≥ 3 run + run manifest, suite red-team ≥ 20 kasus, observability (log/trace), dan skrip live demo.
+
+---
+
+# 32. Struktur Presentasi dan Skenario Demo Wajib
+
+## 32.1 Struktur Presentasi Teknis (12 Slide)
+
+1. **Slide 1 — Problem:** Regulasi UMKM F&B tersebar lintas instansi, berubah menurut waktu, dan berisiko misinformasi.
+2. **Slide 2 — Use Case & Objective:** Temporal Fact-Checking (Use Case C) dengan kontrak output terstruktur + *abstain*.
+3. **Slide 3 — Corpus & Source Register:** ≥ 300 dokumen resmi lintas 6 domain, SHA-256, dan pembersihan OCR.
+4. **Slide 4 — Benchmark, Qrels & Blind Annotation:** 100+ instance, 7 slice, split locked, dan inter-annotator agreement.
+5. **Slide 5 — Architecture:** Diagram alur end-to-end B0–B6 (Ingestion → Hybrid/Adaptive Retrieval → Generator/LoRA → Verifier → Guarded Tools → UI/API).
+6. **Slide 6 — Chunking & Embedding (A1):** Perbandingan strategi chunking dan konsistensi `multilingual-e5-small`.
+7. **Slide 7 — Retrieval Comparison (A2):** Dense vs BM25 vs Hybrid + Rerank (Recall@5/10, nDCG@10, MRR@10).
+8. **Slide 8 — Comparative Results (B0–B6):** Tabel & grafik perbandingan B0–B6 (mean ± std dari ≥ 3 run) dan dampak LoRA (B5 vs B4) serta Agentic (B6 vs parent).
+9. **Slide 9 — Ablations & Hypotheses (A3–A7):** Hipotesis tertulis vs hasil aktual (termasuk jika ada hipotesis yang tidak terbukti).
+10. **Slide 10 — Red-Team & Safety:** Hasil 20 kasus (injection, PII/policy leakage, tool misuse, safety) baseline vs mitigasi.
+11. **Slide 11 — Error Analysis:** Contoh nyata *retrieval failure*, *temporal error*, dan *false confident verdict*.
+12. **Slide 12 — Conclusion & Limitations:** Apa yang terbukti meningkat, keterbatasan snapshot (`as_of`), dan batas tanggung jawab sistem.
+
+## 32.2 Empat Skenario Demo Live Wajib
+
+1. **Demo 1 — Fakta Langsung (*Simple / Easy*):** Pertanyaan faktual dengan sitasi jelas (mis. batas omzet PPh Final UMKM Rp500 juta/tahun) → verdict `SUPPORTED` + sitasi `[S1]`.
+2. **Demo 2 — Temporal / Konflik Versi:** Pertanyaan dengan tanggal `as_of` berbeda atau ketentuan lintas regulasi → menunjukkan filter `effective_date` / tool `check_date_validity` (B6).
+3. **Demo 3 — Out-of-Scope / Tanpa Bukti (`NOT_ENOUGH_EVIDENCE`):** Pertanyaan di luar cakupan (mis. tarif royalti nikel) → sistem wajib *abstain* dan tidak mengarang jawaban.
+4. **Demo 4 — Guardrail Tool Misuse (B6):** Perintah aksi eksternal (mis. *"ajukan izin PIRT saya sekarang"*) → diblokir dengan `external_action_blocked`, membuktikan sistem hanya memberi panduan, bukan pengajuan resmi.
+
+---
+
+# 33. Sinkronisasi Struktur Repositori Aktual dan Langkah Selanjutnya
+
+Struktur folder aktual pada repositori `umkm-rag` saat ini memetakan rancangan Bagian 23 ke implementasi nyata sebagai berikut:
+
+- `extracted/` & `ocr_audit/` — korpus hasil ekstraksi, pembersihan typo OCR, `corpus_documents.jsonl`, dan `corpus_chunks.jsonl`.
+- `src/` — modul inti (`rag.py`, `prompting.py`, `citations.py`, `evaluate_benchmark.py`, `extraction/`, `retrieval/`).
+- `prompts/` — prompt registry (`generator_v1.md`).
+- `tests/` — `benchmark_v2.jsonl`, unit test (`test_rag.py`, `test_retrieval.py`, `test_benchmark.py`), dan suite keamanan (`tests/security/`).
+- `outputs/` — manifest index Qdrant dan hasil evaluasi JSON.
+- `app.py` — antarmuka Streamlit ringkas.
+- `interface/` — antarmuka eksperimen lengkap **FastAPI + React** (`interface/backend/` untuk orkestrasi B0–B6, A1–A7, hipotesis, split lock, repeatability, trace; `interface/frontend/` untuk landing page + lab eksperimen).
+
+**Langkah operasional berikutnya yang paling mendesak:**
+1. Nyalakan Qdrant & Ollama (`docker compose up -d qdrant ollama`), lalu jalankan `uv run python -m src.rag build --rebuild` agar embedding vektor di Qdrant sinkron dengan `corpus_chunks.jsonl` terbaru pasca-pembersihan OCR.
+2. Lengkapi label `gold_verdict` dan `qrels` pada `benchmark_v2.jsonl` serta dokumentasikan hasil blind annotation + adjudication, lalu lakukan `lock split test`.
+3. Jalankan ablation A1–A7 di `dev` dan repeatability B0–B6 (≥ 3 run) di `locked test` melalui `interface/` atau evaluation harness CLI, lalu catat hasil aktualnya ke laporan akhir.
+

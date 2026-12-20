@@ -14,7 +14,7 @@
     "candidate_multiplier": 10,
     "candidate_min": 100,
     "doc_aggregation": "sum2",
-    "max_chunks_per_doc": 1,
+    "max_chunks_per_doc": 3,
     "primary_doc_boost": 1.1,
     "rrf_k": 60,
     "dense_weight": 1.0,

@@ -1,0 +1,9 @@
+{
+  "collection": "umkm_chunks_multilingual-e5-small",
+  "embedding": "intfloat/multilingual-e5-small",
+  "chunks": 23756,
+  "embedding_dimension": 384,
+  "long_chunks": 8809,
+  "corpus_sha256": "e6900de56b43c7eeee0c7fb3da25bd8c1a2d328214b776254bc21301fc9b68c8",
+  "index_seconds": 14185.93
+}

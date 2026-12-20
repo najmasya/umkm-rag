@@ -89,7 +89,7 @@ Perpajakan, dan ketentuan Pasal 25 ayat (6) Undang-Undang Nomor 7 Tahun 1983 ten
 sebagaimana telah beberapa kali diubah terakhir dengan
 Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan
 Peraturan Pemerintah Pengganti Undang-Undang Nomor
-2 Tahun 2022 tentang Cipta Kerja menjadi  Undang-Undang, perlu menetapkan Peraturan Direktur Jenderal
+2 Tahun 2022 tentang Cipta Kerja menjadi  Undang-Undang, perlu menetapkan Peraturan Direktur Jenderal
 Pajak tentang Ketentuan Pelaporan Pajak Penghasilan,
 Pajak Pertambahan Nilai, Pajak Penjualan atas Barang
 Mewah, dan Bea Meterai dalam Rangka Pelaksanaan
@@ -1760,7 +1760,7 @@ ketentuan
 peraturan
 perundang-undangan
 di
-bidang perpajakan.
+bidang perpajakan.
 
 #### Paragraf 2
 Bentuk dan Tata Cara Pembuatan Bukti Pemotongan Pajak
@@ -8478,7 +8478,7 @@ Surat
 Pemberitahuan
 Tahunan
 Pajak
-Penghasilan Wajib Pajak orang pribadi; dan
+Penghasilan Wajib Pajak orang pribadi; dan
 b.
 lampiran
 Surat
@@ -8547,7 +8547,7 @@ Lampiran
 Daftar
 Penyusutan
 dan
-Amortisasi Fiskal;  dan
+Amortisasi Fiskal;  dan
 g)
 Lampiran 3D - Rincian Biaya Tertentu;
 4.
@@ -8855,7 +8855,7 @@ Lampiran 13A - Daftar Fasilitas Penanaman
 Modal;
 20.
 Lampiran 13B - Daftar Tambahan Pengurangan
-Penghasilan Bruto;
+Penghasilan Bruto;
 21.
 Lampiran 13C - Daftar Fasilitas Pengurangan
 Pajak Penghasilan Badan; dan
@@ -9113,7 +9113,7 @@ Modal;
 - 75 -
 20.
 Lampiran 13B - Daftar Tambahan Pengurangan
-Penghasilan Bruto;
+Penghasilan Bruto;
 21.
 Lampiran 13C - Daftar Fasilitas Pengurangan
 Pajak Penghasilan Badan; dan
@@ -9362,7 +9362,7 @@ Lampiran 13A - Daftar Fasilitas Penanaman
 Modal;
 20.
 Lampiran 13B - Daftar Tambahan Pengurangan
-Penghasilan Bruto;
+Penghasilan Bruto;
 21.
 Lampiran 13C - Daftar Fasilitas Pengurangan
 Pajak Penghasilan Badan;
@@ -9652,7 +9652,7 @@ Lampiran 13A - Daftar Fasilitas Penanaman
 Modal;
 20.
 Lampiran 13B - Daftar Tambahan Pengurangan
-Penghasilan Bruto;
+Penghasilan Bruto;
 21.
 Lampiran 13C - Daftar Fasilitas Pengurangan
 Pajak Penghasilan Badan;
@@ -13046,7 +13046,7 @@ Peraturan
 Direktur
 Jenderal
 Pajak
-Nomor PER-17/PJ/2021 tentang Bentuk dan Tata
+Nomor PER-17/PJ/2021 tentang Bentuk dan Tata
 Cara
 Pembuatan
 Bukti
@@ -13065,7 +13065,7 @@ Peraturan
 Direktur
 Jenderal
 Pajak
-Nomor PER17/PJ/2021
+Nomor PER17/PJ/2021
 tentang
 Bentuk
 dan
@@ -13085,7 +13085,7 @@ Pemerintah
 dilaksanakan
 sesuai
 dengan ketentuan Peraturan Direktur Jenderal Pajak
-Nomor PER-2/PJ/2024 tentang Bentuk dan Tata
+Nomor PER-2/PJ/2024 tentang Bentuk dan Tata
 Cara
 Pembuatan
 Bukti
@@ -13213,7 +13213,7 @@ Peraturan
 Direktur
 Jenderal
 Pajak
-Nomor PER-17/PJ/2021 tentang Bentuk dan Tata
+Nomor PER-17/PJ/2021 tentang Bentuk dan Tata
 Cara
 Pembuatan
 Bukti
@@ -13235,7 +13235,7 @@ Pemotongan
 dan/atau
 Pemungutan Pajak, serta Bentuk, Isi, Tata Cara
 Pengisian, dan Penyampaian Surat Pemberitahuan
-Masa Bagi Instansi Pemerintah; dan
+Masa Bagi Instansi Pemerintah; dan
 2.
 selain
 Instansi
@@ -13843,7 +13843,7 @@ Jenderal
 Pajak
 Nomor
 PER29/PJ/2015 tentang Bentuk, Isi, dan Tata Cara
-Pengisian serta Penyampaian Surat Pemberitahuan
+Pengisian serta Penyampaian Surat Pemberitahuan
 Masa Pajak Pertambahan Nilai (SPT Masa PPN);
 2.
 Peraturan
@@ -14165,7 +14165,7 @@ dan
 pengolahan
 Surat
 Pemberitahuan Masa Bea Meterai sebagaimana diatur dalam
-Peraturan Direktur Jenderal ini.
+Peraturan Direktur Jenderal ini.
 
 ##### Pasal 142
 Pada saat Peraturan Direktur Jenderal ini mulai berlaku,
@@ -14483,7 +14483,7 @@ Jenderal
 Pajak
 Nomor
 PER29/PJ/2015 tentang Bentuk, Isi, dan Tata Cara
-Pengisian serta Penyampaian Surat Pemberitahuan
+Pengisian serta Penyampaian Surat Pemberitahuan
 Masa Pajak Pertambahan Nilai (SPT Masa PPN);
 14.
 Peraturan
@@ -14663,7 +14663,7 @@ Keputusan
 Direktur
 Jenderal
 Pajak
-Nomor KEP50/PJ/1996 tentang Penunjukan Wajib Pajak Orang
+Nomor KEP50/PJ/1996 tentang Penunjukan Wajib Pajak Orang
 Pribadi Dalam Negeri Tertentu sebagai Pemotong
 Pajak Penghasilan atas Penghasilan dari Persewaan
 Tanah dan/atau Bangunan; dan
@@ -14672,7 +14672,7 @@ Keputusan
 Direktur
 Jenderal
 Pajak
-Nomor KEP537/PJ./2000
+Nomor KEP537/PJ./2000
 tentang
 Penghitungan
 Besarnya
