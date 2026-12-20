@@ -512,7 +512,11 @@ class Engine:
             contract = ct.empty_contract(claim, as_of, 'Mode retrieval-only: konfigurasi tanpa retrieval.', ['retrieval_only'])
         elif spec['retrieval'] == 'none':
             if mode == 'live':
-                system = self.prompt('direct' if spec['prompt'] == 'zero' else 'structured')['text']
+                prompt_key = (
+                    'direct' if spec['prompt'] == 'zero'
+                    else ('structured_fewshot' if spec['prompt'] == 'structured_fewshot' else 'structured')
+                )
+                system = self.prompt(prompt_key)['text']
                 raw = ct.parse_json(self.llm(system, f'as_of: {as_of}{profile_text}\nKLAIM: {claim}', seed=seed,
                                              usage=usage, trace=trace, name='generate',
                                              model=settings.LORA_MODEL if spec['adapter'] else None))

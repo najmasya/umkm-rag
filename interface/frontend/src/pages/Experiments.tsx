@@ -10,6 +10,7 @@ export default function Experiments() {
   const [catalog, setCatalog] = useState<Catalog | null>(null)
   const [sel, setSel] = useState<string>('B3')
   const [parent, setParent] = useState<'B4' | 'B5'>('B4')
+  const [b1Prompt, setB1Prompt] = useState<'structured' | 'structured_fewshot'>('structured')
   const [opts, setOpts] = useRunOpts()
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
@@ -24,7 +25,10 @@ export default function Experiments() {
     try {
       let last = ''
       for (const id of ids) {
-        const m = await api.startRun({ kind: 'config', ref: id, parent: id === 'B6' ? parent : null, ...opts })
+        const m = await api.startRun({
+          kind: 'config', ref: id, parent: id === 'B6' ? parent : null,
+          overrides: id === 'B1' ? { prompt: b1Prompt } : {}, ...opts,
+        })
         last = m.run_id
       }
       nav(ids.length === 1 ? `/app/runs/${last}` : '/app/runs')
@@ -67,8 +71,20 @@ export default function Experiments() {
             <dt>Pembeda</dt><dd>{cfg.differs}</dd>
             <dt>Yang diukur</dt><dd>{cfg.measures}</dd>
             <dt>Parent pembanding</dt><dd>{cfg.id === 'B6' ? `${parent} (dipilih dari dev)` : cfg.parent ?? '— (baseline)'}</dd>
-            <dt>Spec efektif</dt><dd><SpecFlags spec={cfg.id === 'B6' && parent === 'B5' ? { ...cfg.spec, adapter: true } : cfg.spec} /></dd>
+            <dt>Spec efektif</dt><dd><SpecFlags spec={
+              cfg.id === 'B6' && parent === 'B5'
+                ? { ...cfg.spec, adapter: true }
+                : (cfg.id === 'B1' ? { ...cfg.spec, prompt: b1Prompt } : cfg.spec)
+            } /></dd>
           </dl>
+          {cfg.id === 'B1' && (
+            <label className="field">Prompt B1
+              <select value={b1Prompt} onChange={(e) => setB1Prompt(e.target.value as 'structured' | 'structured_fewshot')}>
+                <option value="structured">Prompt 1 — Structured (1-shot default)</option>
+                <option value="structured_fewshot">Prompt 2 — Few-shot (3 contoh train)</option>
+              </select>
+            </label>
+          )}
           {cfg.id === 'B6' && (
             <label className="field">Parent B6 (pilih berdasarkan dev)
               <select value={parent} onChange={(e) => setParent(e.target.value as any)}><option value="B4">B4</option><option value="B5">B5 (LoRA)</option></select>

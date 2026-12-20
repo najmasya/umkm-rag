@@ -24,6 +24,7 @@ export default function Assistant() {
   const [catalog, setCatalog] = useState<Catalog | null>(null)
   const [configId, setConfigId] = useState('B3')
   const [parent, setParent] = useState<'B4' | 'B5'>('B4')
+  const [b1Prompt, setB1Prompt] = useState<'structured' | 'structured_fewshot'>('structured')
   const [asOf, setAsOf] = useState(new Date().toISOString().slice(0, 10))
   const [runMode, setRunMode] = useState<'live' | 'demo'>('live')
   const [domain, setDomain] = useState('')
@@ -48,8 +49,9 @@ export default function Assistant() {
     setBusy(true)
     try {
       const res = await api.chat({
-        claim, as_of: asOf, config_id: configId, parent: configId === 'B6' ? parent : null, run_mode: runMode,
-        profile: profileOn ? profile : null, filters: domain ? { domain } : null,
+        claim, as_of: asOf, config_id: configId, parent: configId === 'B6' ? parent : null,
+        overrides: configId === 'B1' ? { prompt: b1Prompt } : {},
+        run_mode: runMode, profile: profileOn ? profile : null, filters: domain ? { domain } : null,
       })
       setMsgs((m) => [...m, { role: 'ai', text: res.reply, result: res.result }])
       setActive(res.result)
@@ -142,7 +144,15 @@ export default function Assistant() {
                 {catalog?.configs.map((c) => <option key={c.id} value={c.id}>{c.id} — {c.name}</option>)}
               </select>
             </label>
-            {cfg && <><div className="small muted">{cfg.summary}</div><SpecFlags spec={cfg.spec} />{cfg.issues.map((i) => <Banner key={i} tone="warn">{i}</Banner>)}</>}
+            {cfg && <><div className="small muted">{cfg.summary}</div><SpecFlags spec={cfg.id === 'B1' ? { ...cfg.spec, prompt: b1Prompt } : cfg.spec} />{cfg.issues.map((i) => <Banner key={i} tone="warn">{i}</Banner>)}</>}
+            {configId === 'B1' && (
+              <label className="field">Prompt B1
+                <select value={b1Prompt} onChange={(e) => setB1Prompt(e.target.value as 'structured' | 'structured_fewshot')}>
+                  <option value="structured">Prompt 1 — Structured (1-shot default)</option>
+                  <option value="structured_fewshot">Prompt 2 — Few-shot (3 contoh train)</option>
+                </select>
+              </label>
+            )}
             {configId === 'B6' && (
               <label className="field">Parent B6
                 <select value={parent} onChange={(e) => setParent(e.target.value as 'B4' | 'B5')}><option value="B4">B4</option><option value="B5">B5 (LoRA)</option></select>
