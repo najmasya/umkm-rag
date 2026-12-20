@@ -4428,7 +4428,7 @@ untuk
 pembentukan
 atau
 pelaksanaan
-perJanJ1an.
+perjanjian.
 201. Penjual Aset Kripto adalah orang pribadi a tau Badan
 yang melakukan
 penjualan
@@ -6204,7 +6204,7 @@ dokumen dalam bentuk kertas.
 Direktur
 Jenderal
 Pajak
-meng1nm
+mengirim
 keputusan
 sebagaimana
 dimaksud
@@ -6270,7 +6270,7 @@ melalui
 faksimile
 dengan
 bukti
-peng1nman
+pengiriman
 faksimile; atau
 c.
 melalui pos, jasa ekspedisi, a tau jasa kurir dengan
@@ -6285,7 +6285,7 @@ pada
 ayat ( 1) menggunakan
 standar Waktu Indonesia Barat.
 (4) Tanggal
-peng1nman
+pengiriman
 keputusan
 dan
 Dokumen
@@ -6316,7 +6316,7 @@ Pajak clan tanggal keputusan
 clan
 Dokumen Elektronik diterima oleh Wajib Pajak.
 (5) Tanggal
-peng1nman
+pengiriman
 keputusan
 clan
 Dokumen
@@ -6344,7 +6344,7 @@ disampaikan
 secara langsung;
 b.
 bukti
-peng1nman
+pengiriman
 faksimile,
 dalam
 hal
@@ -8307,7 +8307,7 @@ dari Wajib Pajak
 orang
 pribadi
 yang meninggalkan
-war1san.
+warisan.
 (6) Wakil
 sebagaimana
 dimaksud
@@ -35935,7 +35935,7 @@ Wilayah Kerja harus
 dilakukan
 penjualan
 dan/ atau
-peng1nman
+pengiriman
 sesuai
 dengan
 peraturan
@@ -35944,7 +35944,7 @@ dan/ atau Kontrak Kerja Sama.
 (2)
 Penjualan
 dan/ atau
-peng1nman
+pengiriman
 minyak
 bumi
 dan/ atau gas bumi sebagaimana
@@ -36228,7 +36228,7 @@ administrasi.
 Hasil
 penjualan
 dan/ atau
-peng1nman
+pengiriman
 Lifting
 sebagaimana
 dimaksud
@@ -38573,7 +38573,7 @@ d.
 pengusaha
 jasa
 maklon
-meng1nm Barang
+mengirim Barang
 Kena
 Pajak yang merupakan
 hasil pekerjaannya
@@ -45598,7 +45598,7 @@ penyediaan
 dan/ atau
 pengelolaan
 media
-peny1mpanan
+penyimpanan
 Aset
 Kripto.
 
@@ -61418,7 +61418,7 @@ Tahun Pajak sampai dengan Tahun Pajak 2024;
 penerbitan,
 penandatanganan,
 dan
-peng1nman
+pengiriman
 keputusan
 berbentuk
 elektronik yang diterbitkan
@@ -61705,7 +61705,7 @@ Menteri ini mulai berlaku.
 Ketentuan
 mengenai
 penerbitan,
-peng1nman,
+pengiriman,
 dan
 pelimpahan
 kewenangan
@@ -66465,7 +66465,7 @@ nomor
 ( 10);
 c.
 bahwa berdasarkan pertimbangan sebagaimana c:limaksud
-da1am huruf a dan huruf b, perlu menetapkan Keputusan
+dalam huruf a dan huruf b, perlu menetapkan Keputusan
 Direktur Jenderal Pajak tentang Perpanjangan Jangka Waktu
 Pelunasan Pajak Bagi Wajib Pajak Usaha Kecil/Wajib Pajak di
 daerah tertentu*);
@@ -76171,14 +76171,14 @@ dengan
 bulan
 terjadinya
 perubahan
-perJanJ1an
+perjanjian
 pengikatan jual beli.
 Diisi
 dengan
 tahun
 terjadinya
 perubahan
-perJanJ1an
+perjanjian
 pengikatan jual beli.
 Diisi dengan nomor urut.
 Diisi dengan nomor surat perjanjian
@@ -76792,7 +76792,7 @@ Pengalihan
 Partisipasi
 Interes dari Menteri ESDM
 Tanggal
-perJanJ1an
+perjanjian
 pengalihan
 Partisipasi
 Interes
@@ -93447,7 +93447,7 @@ dirinci dalam Catatan 2 Bab ini.
 yang
 digunakan
 untuk
-pengis1an
+pengisian
 atau
 pengisian
 ulang

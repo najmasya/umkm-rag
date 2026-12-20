@@ -4160,7 +4160,7 @@ penyerapan tenaga kerja (97,1%), dan ekspor (14,4%). Oleh karenanya, Bank
 Indonesia berupaya terus meningkatkan peran UMKM dalam perekonomian
 yang diselaraskan dengan bidang tugas, visi, misi, dan program strategisnya.
 Salah satu yang menjadi fokus adalah meningkatkan akses keuangan UMKM
-untuk mendukung stabilitas sistem keuangan.​
+untuk mendukung stabilitas sistem keuangan.
 Sejalan dengan hal tersebut, Bank Indonesia mengeluarkan Peraturan Bank
 Indonesia Nomor 23/13/PBI/2021 sebagaimana diubah dengan Peraturan
 Nomor 24/3/PBI/2022 Tentang Rasio Pembiayaan Inklusif Makroprudensial

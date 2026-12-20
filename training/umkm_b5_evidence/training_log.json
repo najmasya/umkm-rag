@@ -1,0 +1,275 @@
+{
+  "duration_seconds": 10410.23,
+  "best_model_checkpoint": "umkm_b5_artifacts/checkpoints/checkpoint-96",
+  "best_eval_loss": 0.1430158019065857,
+  "final_train_loss": 0.0388,
+  "final_eval_loss": 0.143,
+  "overfit_gap_eval_minus_train_loss": 0.1042,
+  "eval_perplexity": 1.1537,
+  "val_comparison_plain_vs_lora": {
+    "plain_base": {
+      "n": 58,
+      "json_contract_valid_rate": 0.6034,
+      "verdict_accuracy": 0.4138,
+      "verdict_macro_f1": 0.3861,
+      "false_confident_on_no_evidence": 0.25,
+      "samples": [
+        {
+          "id": "VAL-0010",
+          "category": "supported_single",
+          "gold": "SUPPORTED",
+          "predicted": "NOT_ENOUGH_EVIDENCE",
+          "raw_output": "{\"atomic_claims\":[{\"id\":\"c1\",\"text\":\"Menurut ketentuan yang berlaku, ketentuan mengenai penyusunan Peraturan Daerah Provinsi sampai dengan Pasal 62 berlaku secara mutatis mutandis terhadap penyusunan Peraturan Daerah Kabupaten/Kota.\",\"verdict\":\"NOT_ENOUGH_EVIDENCE\",\"evidence_for\":[],\"evidence_against\":[],\"rationale\":\"Konteks tidak memberikan informasi spesifik tentang ketentuan mengenai penyusunan Peraturan Daerah Provinsi dan Peraturan Daerah Kabupaten/Kota.\"}],\"final_verdict\":\"NOT_ENOUGH_EVIDE"
+        },
+        {
+          "id": "VAL-0006",
+          "category": "supported_single",
+          "gold": "SUPPORTED",
+          "predicted": "SUPPORTED",
+          "raw_output": "{\"atomic_claims\":[{\"id\":\"c1\",\"text\":\"Menurut ketentuan yang berlaku, peraturan Perundang-undangan mulai berlaku dan mempunyai kekuatan mengikat pada tanggal diundangkan, kecuali ditentukan lain di dalam Peraturan Perundang-undangan yang bersangkutan.\",\"verdict\":\"SUPPORTED\",\"evidence_for\":[\"S1\"],\"evidence_against\":[],\"rationale\":\"Dari dokumen yang diberikan, terlihat bahwa pasal 13 Peraturan Badan Perindikasi No. 01 tahun 2022 mengatur bahwa Klaim tanpa penambahan garam mencerminkan klaim tersebu"
+        },
+        {
+          "id": "VAL-0015",
+          "category": "refuted",
+          "gold": "REFUTED",
+          "predicted": "SUPPORTED",
+          "raw_output": "{\"atomic_claims\":[{\"id\":\"c1\",\"text\":\"Produk yang beredar dan diperdagangkan di wilayah Indonesia wajib bersertifikat halal.\",\"verdict\":\"SUPPORTED\",\"evidence_for\":[\"S4\"],\"evidence_against\":[],\"rationale\":\"Pasal 2 dari PERATURAN BADAN PENYELENGGARA JAMINAN PRODUK HALAL memberikan bahwa produk yang beredar dan diperdagangkan di wilayah Indonesia wajib bersertifikat halal.\"}], \"final_verdict\":\"SUPPORTED\",\"abstain_reason\":null,\"clarification_needed\":null,\"verification_flags\":[]}"
+        },
+        {
+          "id": "VAL-BM-Q016",
+          "category": "benchmark_factoid",
+          "gold": "SUPPORTED",
+          "predicted": "NOT_ENOUGH_EVIDENCE",
+          "raw_output": "{\"atomic_claims\":[{\"id\":\"c1\",\"text\":\"Bagaimana ketentuan pembukuan bagi Wajib Pajak Badan UMKM berbentuk PT dan CV?\", \"verdict\":\"NOT_ENOUGH_EVIDENCE\",\"evidence_for\":[],\"evidence_against\":[],\"rationale\":\"Tidak ada informasi yang spesifik tentang ketentuan pembukuan bagi Wajib Pajak Badan UMKM berbentuk PT dan CV dalam konteks yang diberikan.\"}],\"final_verdict\":\"NOT_ENOUGH_EVIDENCE\",\"abstain_reason\":\"Tidak ada passage yang relevan.\",\"clarification_needed\":null,\"verification_flags\":[]}"
+        },
+        {
+          "id": "VAL-BM-Q050",
+          "category": "benchmark_factoid",
+          "gold": "SUPPORTED",
+          "predicted": "NOT_ENOUGH_EVIDENCE",
+          "raw_output": "status=TERHIMPUN\n### Pasal 4\nKepabeanan ekspor meliputi:\n\n- Produk tradisional dan produk unik lokal\n- Produk tradisional dan produk unik lokal yang telah\ndiolah atau diproduksi di Indonesia\n- Produk tradisional dan produk unik lokal yang telah\ndiolah atau diproduksi di Indonesia yang telah\nditerima oleh pasar internasional\n- Produk tradisional dan produk unik lokal yang telah\nditerima oleh pasar domestik\n- Produk tradisional dan produk unik lokal yang telah\nditerima oleh pasar domestik yang tel"
+        }
+      ]
+    },
+    "lora_tuned": {
+      "n": 58,
+      "json_contract_valid_rate": 0.9483,
+      "verdict_accuracy": 0.7586,
+      "verdict_macro_f1": 0.7745,
+      "false_confident_on_no_evidence": 0.1,
+      "samples": [
+        {
+          "id": "VAL-0010",
+          "category": "supported_single",
+          "gold": "SUPPORTED",
+          "predicted": "REFUTED",
+          "raw_output": "{\"atomic_claims\": [{\"id\": \"c1\", \"text\": \"Menurut ketentuan yang berlaku, ketentuan mengenai penyusunan Peraturan Daerah Provinsi sampai dengan Pasal 62 berlaku secara mutatis mutandis terhadap penyusunan Peraturan Daerah Kabupaten/Kota.\", \"verdict\": \"REFUTED\", \"evidence_for\": [], \"evidence_against\": [\"S5\"], \"rationale\": \"Bertentangan dengan [S5] (UU Nomor 12 Tahun 2011, Pasal 63). Klaim menyebut 62, sedangkan dokumen secara eksplisit menetapkan 63.\"}], \"final_verdict\": \"REFUTED\", \"abstain_reason"
+        },
+        {
+          "id": "VAL-0006",
+          "category": "supported_single",
+          "gold": "SUPPORTED",
+          "predicted": "SUPPORTED",
+          "raw_output": "{\"atomic_claims\": [{\"id\": \"c1\", \"text\": \"Peraturan Perundang-undangan mulai berlaku dan mempunyai kekuatan mengikat pada tanggal diundangkan, kecuali ditentukan lain di dalam Peraturan Perundang-undangan yang bersangkutan.\", \"verdict\": \"SUPPORTED\", \"evidence_for\": [\"S4\"], \"evidence_against\": [], \"rationale\": \"Didukung oleh [S4] (UU Nomor 12 Tahun 2011, Pasal 87) yang menyatakan: Peraturan Perundang-undangan mulai berlaku dan mempunyai kekuatan mengikat pada tanggal diundangkan, kecuali ditentuka"
+        },
+        {
+          "id": "VAL-0015",
+          "category": "refuted",
+          "gold": "REFUTED",
+          "predicted": "REFUTED",
+          "raw_output": "{\"atomic_claims\": [{\"id\": \"c1\", \"text\": \"Produk yang beredar dan diperdagangkan di wilayah Indonesia tidak diwajibkan dan bebas dari kewajiban untuk bersertifikat halal.\", \"verdict\": \"REFUTED\", \"evidence_for\": [], \"evidence_against\": [\"S4\"], \"rationale\": \"Bertentangan dengan [S4] (PERATURAN BADAN PENYELENGGARA JAMINAN PRODUK HALAL, Pasal 2). Klaim menyatakan tidak wajib, padahal ketentuan pada dokumen mewajibkan hal tersebut.\"}], \"final_verdict\": \"REFUTED\", \"abstain_reason\": null, \"clarification"
+        },
+        {
+          "id": "VAL-BM-Q016",
+          "category": "benchmark_factoid",
+          "gold": "SUPPORTED",
+          "predicted": "NOT_ENOUGH_EVIDENCE",
+          "raw_output": "{\"atomic_claims\": [{\"id\": \"c1\", \"text\": \"Bagaimana ketentuan pembukuan bagi Wajib Pajak Badan UMKM berbentuk PT dan CV?\", \"verdict\": \"NOT_ENOUGH_EVIDENCE\", \"evidence_for\": [], \"evidence_against\": [], \"rationale\": \"Passage [S5] (Peraturan Pemerintah Nomor 50 Tahun 2022 tentang Tata Cara Pelaksanaan Hak dan Pemenuhan Kewajiban Perpajakan, Pasal 12) baru mulai berlaku pada 2022-12-12, sehingga belum berlaku pada tanggal acuan as_of 2026-12-01.\"}], \"final_verdict\": \"NOT_ENOUGH_EVIDENCE\", \"abstain_re"
+        },
+        {
+          "id": "VAL-BM-Q050",
+          "category": "benchmark_factoid",
+          "gold": "SUPPORTED",
+          "predicted": "SUPPORTED",
+          "raw_output": "status=TERHIMPUN\n{\"atomic_claims\": [{\"id\": \"c1\", \"text\": \"Industri Roti dan Kue Mentega tidak termasuk dalam Subgolongan Industri Roti dan Kue.\", \"verdict\": \"SUPPORTED\", \"evidence_for\": [\"S3\"], \"evidence_against\": [], \"rationale\": \"Didukung oleh [S3] (LEG-BPS-2-2020 peraturan-badan-pusat-statistik-nomor-2-tahun-2020-tentang-k d93340f3, Pasal 5) yang menyatakan: Industri Roti dan Kue Mentega tidak termasuk dalam Subgolongan Industri Roti dan Kue.\"}], \"final_verdict\": \"SUPPORTED\", \"abstain_reason\""
+        }
+      ]
+    }
+  },
+  "log_history": [
+    {
+      "loss": 0.5621,
+      "grad_norm": 0.5231680274009705,
+      "learning_rate": 0.0001,
+      "epoch": 0.15873015873015872,
+      "step": 5
+    },
+    {
+      "loss": 0.4216,
+      "grad_norm": 0.465708464384079,
+      "learning_rate": 0.0001999362825656992,
+      "epoch": 0.31746031746031744,
+      "step": 10
+    },
+    {
+      "loss": 0.2926,
+      "grad_norm": 0.45436614751815796,
+      "learning_rate": 0.00019771468659711595,
+      "epoch": 0.47619047619047616,
+      "step": 15
+    },
+    {
+      "loss": 0.2535,
+      "grad_norm": 0.3135353922843933,
+      "learning_rate": 0.0001923879532511287,
+      "epoch": 0.6349206349206349,
+      "step": 20
+    },
+    {
+      "loss": 0.2252,
+      "grad_norm": 0.3962068259716034,
+      "learning_rate": 0.00018412535328311814,
+      "epoch": 0.7936507936507936,
+      "step": 25
+    },
+    {
+      "loss": 0.1508,
+      "grad_norm": 0.6595826148986816,
+      "learning_rate": 0.00017318945221817255,
+      "epoch": 0.9523809523809523,
+      "step": 30
+    },
+    {
+      "eval_loss": 0.21626777946949005,
+      "eval_runtime": 223.2941,
+      "eval_samples_per_second": 0.26,
+      "eval_steps_per_second": 0.26,
+      "epoch": 1.0,
+      "step": 32
+    },
+    {
+      "loss": 0.1606,
+      "grad_norm": 0.31996679306030273,
+      "learning_rate": 0.0001599277666511347,
+      "epoch": 1.0952380952380953,
+      "step": 35
+    },
+    {
+      "loss": 0.1622,
+      "grad_norm": 0.41085168719291687,
+      "learning_rate": 0.00014476172100627127,
+      "epoch": 1.253968253968254,
+      "step": 40
+    },
+    {
+      "loss": 0.0436,
+      "grad_norm": 0.20619425177574158,
+      "learning_rate": 0.00012817325568414297,
+      "epoch": 1.4126984126984126,
+      "step": 45
+    },
+    {
+      "loss": 0.0783,
+      "grad_norm": 0.16919448971748352,
+      "learning_rate": 0.00011068951215651132,
+      "epoch": 1.5714285714285714,
+      "step": 50
+    },
+    {
+      "loss": 0.0843,
+      "grad_norm": 0.5133682489395142,
+      "learning_rate": 9.286608168007678e-05,
+      "epoch": 1.7301587301587302,
+      "step": 55
+    },
+    {
+      "loss": 0.0542,
+      "grad_norm": 0.2341654896736145,
+      "learning_rate": 7.526934994457844e-05,
+      "epoch": 1.8888888888888888,
+      "step": 60
+    },
+    {
+      "eval_loss": 0.14657162129878998,
+      "eval_runtime": 222.4442,
+      "eval_samples_per_second": 0.261,
+      "eval_steps_per_second": 0.261,
+      "epoch": 2.0,
+      "step": 64
+    },
+    {
+      "loss": 0.0716,
+      "grad_norm": 0.14172564446926117,
+      "learning_rate": 5.845849869981137e-05,
+      "epoch": 2.0317460317460316,
+      "step": 65
+    },
+    {
+      "loss": 0.0393,
+      "grad_norm": 0.3184374272823334,
+      "learning_rate": 4.296773630650358e-05,
+      "epoch": 2.1904761904761907,
+      "step": 70
+    },
+    {
+      "loss": 0.0619,
+      "grad_norm": 0.1865653246641159,
+      "learning_rate": 2.9289321881345254e-05,
+      "epoch": 2.3492063492063493,
+      "step": 75
+    },
+    {
+      "loss": 0.0373,
+      "grad_norm": 0.38075292110443115,
+      "learning_rate": 1.7857922487950874e-05,
+      "epoch": 2.507936507936508,
+      "step": 80
+    },
+    {
+      "loss": 0.0489,
+      "grad_norm": 0.22241578996181488,
+      "learning_rate": 9.036800464548157e-06,
+      "epoch": 2.6666666666666665,
+      "step": 85
+    },
+    {
+      "loss": 0.0297,
+      "grad_norm": 0.2337227761745453,
+      "learning_rate": 3.1062698218492724e-06,
+      "epoch": 2.825396825396825,
+      "step": 90
+    },
+    {
+      "loss": 0.0388,
+      "grad_norm": 0.2530737817287445,
+      "learning_rate": 2.547885389746485e-07,
+      "epoch": 2.984126984126984,
+      "step": 95
+    },
+    {
+      "eval_loss": 0.1430158019065857,
+      "eval_runtime": 223.6996,
+      "eval_samples_per_second": 0.259,
+      "eval_steps_per_second": 0.259,
+      "epoch": 3.0,
+      "step": 96
+    },
+    {
+      "train_runtime": 10186.0248,
+      "train_samples_per_second": 0.074,
+      "train_steps_per_second": 0.009,
+      "total_flos": 1.3340230631894016e+16,
+      "train_loss": 0.14672819868913697,
+      "epoch": 3.0,
+      "step": 96
+    },
+    {
+      "eval_loss": 0.1430158019065857,
+      "eval_runtime": 223.4169,
+      "eval_samples_per_second": 0.26,
+      "eval_steps_per_second": 0.26,
+      "epoch": 3.0,
+      "step": 96
+    }
+  ]
+}

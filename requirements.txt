@@ -1,33 +1,4 @@
-# Core application
-streamlit>=1.40,<2.0
-python-dotenv>=1.0,<2.0
-pydantic>=2.8,<3.0
-pydantic-settings>=2.5,<3.0
-
-# LLM client (default provider; can be replaced by the team)
-openai>=1.50,<3.0
-
-# Document ingestion and processing
-PyMuPDF>=1.24,<2.0
-pdfplumber>=0.11,<1.0
-beautifulsoup4>=4.12,<5.0
-requests>=2.32,<3.0
-lxml>=5.3,<7.0
-
-# Embeddings and vector retrieval
-sentence-transformers>=3.2,<6.0
-chromadb>=0.5,<2.0
-
-# Keyword / hybrid retrieval
-rank-bm25>=0.2,<1.0
-
-# Data and persistence
-pandas>=2.2,<4.0
-SQLAlchemy>=2.0,<3.0
-PyYAML>=6.0,<7.0
-
-# Evaluation and development
-scikit-learn>=1.5,<2.0
-jupyter>=1.1,<2.0
-pytest>=8.3,<10.0
-ruff>=0.7,<1.0
+rank-bm25>=0.2.2
+sentence-transformers>=3.4,<6
+transformers>=4.48,<5
+streamlit>=1.40,<2

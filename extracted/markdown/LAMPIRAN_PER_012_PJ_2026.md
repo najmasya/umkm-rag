@@ -39096,7 +39096,7 @@ Pembiayaan Syariah
 Utang Pajak
 Penyertaan
 Surat Berharga yang Diterbitkan
-Cadangan kerugian penurunan nilai aset keuangan
+Cadangan kerugian penurunan nilai aset keuangan
 Pinjaman yang Diterima
 Aset Tak Berwujud
 Setoran Jaminan
@@ -52179,7 +52179,7 @@ Pembiayaan Syariah
 Utang Pajak
 Penyertaan
 Surat Berharga yang Diterbitkan
-Cadangan kerugian penurunan nilai aset keuangan
+Cadangan kerugian penurunan nilai aset keuangan
 Pinjaman yang Diterima
 Aset Tak Berwujud
 Setoran Jaminan
@@ -65748,7 +65748,7 @@ Pembiayaan Syariah
 Utang Pajak
 Penyertaan
 Surat Berharga yang Diterbitkan
-Cadangan kerugian penurunan nilai aset keuangan
+Cadangan kerugian penurunan nilai aset keuangan
 Pinjaman yang Diterima
 Aset Tak Berwujud
 Setoran Jaminan
@@ -80935,7 +80935,7 @@ Pembiayaan Syariah
 Utang Pajak
 Penyertaan
 Surat Berharga yang Diterbitkan
-Cadangan kerugian penurunan nilai aset keuangan
+Cadangan kerugian penurunan nilai aset keuangan
 Pinjaman yang Diterima
 Aset Tak Berwujud
 Setoran Jaminan

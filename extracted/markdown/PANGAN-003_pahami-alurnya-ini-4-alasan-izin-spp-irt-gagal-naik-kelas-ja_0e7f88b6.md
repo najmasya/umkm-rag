@@ -33,7 +33,7 @@ Balai Besar/Balai POM
 Dilihat
 221 kali
 ##
-DENPASAR – Bagi para pelaku Usaha Mikro, Kecil, dan Menengah (UMKM) pangan olahan, peningkatan skala pasar sering kali menuntut transisi perizinan dari Sertifikat Produksi Pangan Industri Rumah Tangga (SPP-IRT) menjadi izin edar BPOM MD. Namun, proses migrasi ini kerap menemui kendala di lapangan. Mari mengenal empat faktor  yang menyebabkan pengajuan izin edar BPOM MD dari jalur PIRT mengalami kegagalan.
+DENPASAR – Bagi para pelaku Usaha Mikro, Kecil, dan Menengah (UMKM) pangan olahan, peningkatan skala pasar sering kali menuntut transisi perizinan dari Sertifikat Produksi Pangan Industri Rumah Tangga (SPP-IRT) menjadi izin edar BPOM MD. Namun, proses migrasi ini kerap menemui kendala di lapangan. Mari mengenal empat faktor  yang menyebabkan pengajuan izin edar BPOM MD dari jalur PIRT mengalami kegagalan.
 Melalui pemahaman poin-poin krusial berikut, para pelaku usaha diharapkan dapat melakukan evaluasi mandiri demi kelancaran proses standardisasi produk:
 ### 1. Fasilitas dan Tempat Produksi Belum Memenuhi Standar CPPOB
 Salah satu pemicu utama kegagalan terletak pada kondisi ruang produksi yang belum selaras dengan pedoman Cara Produksi Pangan Olahan yang Baik (CPPOB). Mayoritas pelaku usaha mikro masih memanfaatkan dapur rumah tangga sebagai tempat pengolahan utama.

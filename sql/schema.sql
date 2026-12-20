@@ -1,2 +1,0 @@
--- Definisi tabel: documents, document_chunks, umkm_profiles,
--- benchmark_questions, evaluation_runs.

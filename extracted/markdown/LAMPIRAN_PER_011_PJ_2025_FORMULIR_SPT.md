@@ -37649,7 +37649,7 @@ Pembiayaan Syariah
 Utang Pajak
 Penyertaan
 Surat Berharga yang Diterbitkan
-Cadangan kerugian penurunan nilai aset keuangan
+Cadangan kerugian penurunan nilai aset keuangan
 Pinjaman yang Diterima
 Aset Tak Berwujud
 Setoran Jaminan
@@ -49711,7 +49711,7 @@ Pembiayaan Syariah
 Utang Pajak
 Penyertaan
 Surat Berharga yang Diterbitkan
-Cadangan kerugian penurunan nilai aset keuangan
+Cadangan kerugian penurunan nilai aset keuangan
 Pinjaman yang Diterima
 Aset Tak Berwujud
 Setoran Jaminan
@@ -62462,7 +62462,7 @@ Pembiayaan Syariah
 Utang Pajak
 Penyertaan
 Surat Berharga yang Diterbitkan
-Cadangan kerugian penurunan nilai aset keuangan
+Cadangan kerugian penurunan nilai aset keuangan
 Pinjaman yang Diterima
 Aset Tak Berwujud
 Setoran Jaminan
@@ -76689,7 +76689,7 @@ Pembiayaan Syariah
 Utang Pajak
 Penyertaan
 Surat Berharga yang Diterbitkan
-Cadangan kerugian penurunan nilai aset keuangan
+Cadangan kerugian penurunan nilai aset keuangan
 Pinjaman yang Diterima
 Aset Tak Berwujud
 Setoran Jaminan
@@ -91020,15 +91020,15 @@ Wajib Pajak/Wakil/Kuasa **)
 b. Petunjuk Pengisian Surat Permohonan Pengurangan Besarnya Angsuran
 Pajak Penghasilan Pasal 25
 Nomor (1)
-:  diisi dengan nomor surat Wajib Pajak yang mengajukan
+:  diisi dengan nomor surat Wajib Pajak yang mengajukan
 permohonan.
 Nomor (2)
-:  diisi dengan jumlah dokumen yang dilampirkan dalam
+:  diisi dengan jumlah dokumen yang dilampirkan dalam
 surat permohonan.
 Nomor (3)
 : diisi dengan nama KPP tempat Wajib Pajak terdaftar.
 Nomor (4)
-:  diisi
+:  diisi
 dengan
 nama
 Wajib
@@ -91036,7 +91036,7 @@ Pajak/Wakil/Kuasa
 yang
 mengajukan permohonan.
 Nomor (5)
-:  diisi
+:  diisi
 dengan
 NPWP
 Wajib
@@ -91044,7 +91044,7 @@ Pajak/Wakil/Kuasa
 yang
 mengajukan permohonan.
 Nomor (6)
-:  diisi dengan jabatan Wakil yang mengajukan permohonan.
+:  diisi dengan jabatan Wakil yang mengajukan permohonan.
 Nomor (7)
 : diisi dengan nama Wajib Pajak.
 Nomor (8)
@@ -91056,26 +91056,26 @@ Nomor (10)
 Nomor (11)
 : diisi dengan Tahun Pajak.
 Nomor (12)
-:  diisi dengan perkiraan PPh yang akan terutang s.d. akhir
+:  diisi dengan perkiraan PPh yang akan terutang s.d. akhir
 tahun berjalan.
 Nomor (13)
-:  diisi dengan PPh terutang yang menjadi dasar penghitungan
+:  diisi dengan PPh terutang yang menjadi dasar penghitungan
 besarnya Angsuran PPh Pasal 25.
 Nomor (14)
-:  diisi dengan persentase PPh yang akan terutang.
+:  diisi dengan persentase PPh yang akan terutang.
 Nomor (15)
-:  diisi dengan nilai Angsuran PPh Pasal 25 untuk bulanbulan tersisa (berdasarkan penghitungan atas angka 12)
+:  diisi dengan nilai Angsuran PPh Pasal 25 untuk bulanbulan tersisa (berdasarkan penghitungan atas angka 12)
 yang terutang menurut Wajib Pajak.
 Nomor (16)
-:  diisi dengan tanda (√) apabila menyampaikan perhitungan
+:  diisi dengan tanda (√) apabila menyampaikan perhitungan
 besarnya Pajak Penghasilan yang akan terutang.
 Nomor (17)
-:  diisi dengan tanda (√) apabila menyampaikan dokumen
+:  diisi dengan tanda (√) apabila menyampaikan dokumen
 pendukung lainnya.
 Nomor (18)
-:  diisi dengan tempat dan tanggal diajukannya permohonan.
+:  diisi dengan tempat dan tanggal diajukannya permohonan.
 Nomor (19)
-:  diisi
+:  diisi
 dengan
 nama
 dan
@@ -91189,7 +91189,7 @@ KEPALA KANTOR PELAYANAN PAJAK
 b. Petunjuk Pengisian Surat Keputusan Angsuran Pajak Penghasilan Pasal 25
 
 Nomor (1)
-:  diisi dengan nama KPP tempat Wajib Pajak terdaftar.
+:  diisi dengan nama KPP tempat Wajib Pajak terdaftar.
 Nomor (2)
 : diisi dengan nomor keputusan.
 Nomor (3)
@@ -91202,10 +91202,10 @@ Nomor (6)
 : diisi dengan nomor surat permohonan yang disampaikan
 Wajib Pajak.
 Nomor (7)
-:  diisi dengan tanggal surat permohonan yang disampaikan
+:  diisi dengan tanggal surat permohonan yang disampaikan
 Wajib Pajak.
 Nomor (8)
-:  diisi dengan tanggal surat permohonan diterima.
+:  diisi dengan tanggal surat permohonan diterima.
 Nomor (9)
 : diisi dengan Peraturan Direktur Jenderal Pajak ini.
 Nomor (10)
@@ -91223,18 +91223,18 @@ Nomor (14)
 : diisi dengan Tahun Pajak mulai berlakunya Angsuran
 Pajak Penghasilan Pasal 25.
 Nomor (15)
-:  diisi dengan Masa Pajak berakhirnya Angsuran Pajak
+:  diisi dengan Masa Pajak berakhirnya Angsuran Pajak
 Penghasilan Pasal 25.
 Nomor (16)
-:  diisi dengan Tahun Pajak berakhirnya Angsuran Pajak
+:  diisi dengan Tahun Pajak berakhirnya Angsuran Pajak
 Penghasilan Pasal 25.
 Nomor (17)
-:  diisi dengan jabatan pihak lain yang diberikan keputusan
+:  diisi dengan jabatan pihak lain yang diberikan keputusan
 ini.
 Nomor (18)
-:  diisi dengan tempat diterbitkannya surat keputusan.
+:  diisi dengan tempat diterbitkannya surat keputusan.
 Nomor (19)
-:  diisi dengan tanggal diterbitkannya surat keputusan.
+:  diisi dengan tanggal diterbitkannya surat keputusan.
 Nomor (20)
 : diisi dengan nama dan tanda tangan elektronik kepala KPP.
 

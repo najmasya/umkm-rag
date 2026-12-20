@@ -1,0 +1,214 @@
+{
+  "csv": "D:\\KULIAH\\SEMESTER 5\\NLP\\ProjekNLP\\umkm-rag\\tests\\BENCHMARK QUERY NLP - fix.csv",
+  "total": 100,
+  "gold_level": {
+    "chunk": 72,
+    "doc_only": 10,
+    "out_of_corpus": 18
+  },
+  "gold_quality": {
+    "ok": 82,
+    "out_of_corpus": 18
+  },
+  "is_answerable": {
+    "TRUE": 82,
+    "FALSE": 18
+  },
+  "out_of_corpus_ids": [
+    "Q009",
+    "Q011",
+    "Q015",
+    "Q020",
+    "Q022",
+    "Q031",
+    "Q089",
+    "Q090",
+    "Q091",
+    "Q092",
+    "Q093",
+    "Q094",
+    "Q095",
+    "Q096",
+    "Q097",
+    "Q098",
+    "Q099",
+    "Q100"
+  ],
+  "chunk_rows": [
+    "Q001",
+    "Q002",
+    "Q003",
+    "Q004",
+    "Q005",
+    "Q006",
+    "Q007",
+    "Q008",
+    "Q012",
+    "Q013",
+    "Q014",
+    "Q016",
+    "Q017",
+    "Q018",
+    "Q019",
+    "Q021",
+    "Q023",
+    "Q024",
+    "Q026",
+    "Q027",
+    "Q028",
+    "Q029",
+    "Q030",
+    "Q032",
+    "Q033",
+    "Q034",
+    "Q035",
+    "Q036",
+    "Q039",
+    "Q040",
+    "Q041",
+    "Q042",
+    "Q044",
+    "Q045",
+    "Q046",
+    "Q047",
+    "Q048",
+    "Q049",
+    "Q050",
+    "Q051",
+    "Q052",
+    "Q053",
+    "Q054",
+    "Q055",
+    "Q056",
+    "Q057",
+    "Q058",
+    "Q059",
+    "Q060",
+    "Q062",
+    "Q063",
+    "Q064",
+    "Q065",
+    "Q066",
+    "Q067",
+    "Q068",
+    "Q070",
+    "Q071",
+    "Q072",
+    "Q073",
+    "Q074",
+    "Q075",
+    "Q076",
+    "Q077",
+    "Q078",
+    "Q079",
+    "Q080",
+    "Q081",
+    "Q082",
+    "Q086",
+    "Q088",
+    "Q069"
+  ],
+  "doc_only_rows": [
+    "Q010",
+    "Q025",
+    "Q037",
+    "Q038",
+    "Q043",
+    "Q061",
+    "Q083",
+    "Q084",
+    "Q085",
+    "Q087"
+  ],
+  "suspect_rows": [],
+  "secondary_rows": [],
+  "unmapped_locator_rows": [
+    {
+      "id": "Q010",
+      "gold_docs": [
+        "DOC-052",
+        "DOC-030"
+      ],
+      "relevant_final": "Buku Manual Coretax DJP & PER-8/PJ/2025",
+      "note": ""
+    },
+    {
+      "id": "Q025",
+      "gold_docs": [
+        "DOC-185",
+        "DOC-184",
+        "DOC-021",
+        "DOC-144"
+      ],
+      "relevant_final": "UU No. 40 Tahun 2004, UU No. 24 Tahun 2011, serta penyesuaian dalam UU No. 6 Tahun 2023 tentang Cipta Kerja",
+      "note": ""
+    },
+    {
+      "id": "Q037",
+      "gold_docs": [
+        "DOC-093"
+      ],
+      "relevant_final": "PerBPOM No. 10 Tahun 2026",
+      "note": ""
+    },
+    {
+      "id": "Q038",
+      "gold_docs": [
+        "DOC-087"
+      ],
+      "relevant_final": "PerBPOM No. 1 Tahun 2022 tentang Pedoman Klaim pada Label dan Iklan Pangan",
+      "note": ""
+    },
+    {
+      "id": "Q043",
+      "gold_docs": [
+        "DOC-088"
+      ],
+      "relevant_final": "PerBPOM No. 3 Tahun 2026 tentang Batas Maksimal Cemaran Mikroba",
+      "note": ""
+    },
+    {
+      "id": "Q061",
+      "gold_docs": [
+        "DOC-141"
+      ],
+      "relevant_final": "Kepkaban BPJPH No. 146 Tahun 2025",
+      "note": ""
+    },
+    {
+      "id": "Q083",
+      "gold_docs": [
+        "DOC-111"
+      ],
+      "relevant_final": "User Manual Modul SSm Ekspor LNSW Bab I",
+      "note": "locator tidak cocok di DOC-111"
+    },
+    {
+      "id": "Q084",
+      "gold_docs": [
+        "DOC-110"
+      ],
+      "relevant_final": "Analisis Pasar Ekspor Lada KBRI Tokyo",
+      "note": ""
+    },
+    {
+      "id": "Q085",
+      "gold_docs": [
+        "DOC-019",
+        "DOC-018"
+      ],
+      "relevant_final": "UU PPN jo PP No. 50 Tahun 2022",
+      "note": ""
+    },
+    {
+      "id": "Q087",
+      "gold_docs": [
+        "DOC-111",
+        "DOC-120"
+      ],
+      "relevant_final": "Panduan Pemanfaatan SKA LNSW",
+      "note": ""
+    }
+  ],
+  "avg_gold_chunks": 4.22
+}

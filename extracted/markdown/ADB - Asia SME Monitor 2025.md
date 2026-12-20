@@ -48,22 +48,22 @@ ISBN 978-92-9277-511-7 (print); 978-92-9277-512-4 (PDF); 978-92-9277-513-1 (e-bo
 Publication Stock No. SGP250456-2
 DOI: http://dx.doi.org/10.22617/SGP250456-2
 The views expressed in this publication are those of the authors and do not necessarily reflect the views and policies
-of the Asian Development Bank (ADB) or its Board of Governors or the governments they represent.
+of the Asian Development Bank (ADB) or its Board of Governors or the governments they represent.
 ADB does not guarantee the accuracy of the data included in this publication and accepts no responsibility for any
 consequence of their use. The mention of specific companies or products of manufacturers does not imply that they
 are endorsed or recommended by ADB in preference to others of a similar nature that are not mentioned.
-By making any designation of or reference to a particular territory or geographic area in this document, ADB does not
+By making any designation of or reference to a particular territory or geographic area in this document, ADB does not
 intend to make any judgments as to the legal or other status of any territory or area.
 This publication is available under the Creative Commons Attribution 3.0 IGO license (CC BY 3.0 IGO)
 https://creativecommons.org/licenses/by/3.0/igo/. By using the content of this publication, you agree to be bound
-by the terms of this license. For attribution, translations, adaptations, and permissions, please read the provisions
-and terms of use at https://www.adb.org/terms-use#openaccess.
+by the terms of this license. For attribution, translations, adaptations, and permissions, please read the provisions
+and terms of use at https://www.adb.org/terms-use#openaccess.
 This CC license does not apply to non-ADB copyright materials in this publication. If the material is attributed
-to another source, please contact the copyright owner or publisher of that source for permission to reproduce it.
+to another source, please contact the copyright owner or publisher of that source for permission to reproduce it.
 ADB cannot be held liable for any claims that arise as a result of your use of the material.
 Please contact pubsmarketing@adb.org if you have questions or comments with respect to content, or if you wish
-to obtain copyright permission for your intended use that does not fall within these terms, or for permission to use
-the ADB logo.
+to obtain copyright permission for your intended use that does not fall within these terms, or for permission to use
+the ADB logo.
 Corrigenda to ADB publications may be found at http://www.adb.org/publications/corrigenda.
 Notes:
 In this publication, “$” refers to United States dollars, “₱” refers to pesos, “€” refers to euros, “₹” refers to Indian rupees,
@@ -956,7 +956,7 @@ Country
 Data Contributors
 Armenia
 Armenia Stock Exchange; Central Bank of Armenia; Statistical Committee of the Republic
-of Armenia.
+of Armenia.
 Azerbaijan
 Baku Stock Exchange; Central Bank of the Republic of Azerbaijan; Small and Medium
 Business Development Agency under the Ministry of Economy of the Republic of
@@ -982,7 +982,7 @@ Uzbekistan
 Agency for Innovative Development under the Ministry of Higher Education, Science
 and Innovations; The Central Bank of the Republic of Uzbekistan; Entrepreneurship
 Development Company; Ministry of Economy and Finance; Ministry of Digital Technologies;
-National Agency for Perspective Projects; National Statistics Committee of the Republic of
+National Agency for Perspective Projects; National Statistics Committee of the Republic of
 Uzbekistan; Republican Stock Exchange “Toshkent.”
 South Asia
 Country
@@ -1017,7 +1017,7 @@ Data Contributors
 Brunei
 Darussalam
 Brunei Darussalam Central Bank; Department of Economic Planning and Statistics;
-Brunei Economic Development Board; Darussalam Enterprise; Ministry of Energy,
+Brunei Economic Development Board; Darussalam Enterprise; Ministry of Energy,
 Manpower, and Industry; Ministry of Finance and Economy; Bank Usahawan (SME Bank).
 Cambodia
 Cambodia Securities Exchange; Ministry of Economy and Finance; Small and Medium
@@ -1060,7 +1060,7 @@ Fiji
 Fiji Bureau of Statistics; Investment Fiji; MSME Fiji under the Ministry of Trade,
 Co-operatives, Micro, Small, and Medium Enterprises, and Communications; Reserve
 Bank of Fiji; South Pacific Stock Exchange; Ministry of Rural and Maritime Development;
-Fiji Development Bank.
+Fiji Development Bank.
 Papua New
 Guinea
 Small and Medium Enterprise Corporation; Bank of Papua New Guinea; Credit Guarantee
@@ -1826,7 +1826,7 @@ economic conditions. For the Pacific, MSME credit shares were down in Fiji and S
 tourism receipts given the tourism post-pandemic rebound. By contrast, economic growth in PNG and Solomon
 Islands helped boost MSME credit availability.
 By sector, an average of 53% of MSME loans went to those in services, based on available data until 2024.
-It was followed by manufacturing (16% of MSME loans) and agriculture (11%). Most Southeast Asian countries
+It was followed by manufacturing (16% of MSME loans) and agriculture (11%). Most Southeast Asian countries
 experienced a similar pattern. Meanwhile, in South Asia, around 40% of MSME loans went to manufacturing.
 Overall, a large share of MSME loans went to agriculture-based MSMEs in countries such as Tajikistan, Solomon
 Islands, and the Kyrgyz Republic.
@@ -2118,7 +2118,7 @@ show Kazakhstan MSMEs grew by a slower 3.5%, and the workforce increased 2.2%, a
 employees to total workers rose slightly to 48.0% in 2024 from 47.6% in 2023. The number of Uzbekistan MSMEs
 contracted by 14.1% in 2024, although employees increased by 2.5%, mainly from greater agricultural demand.
 Heightened global economic uncertainty and the long-standing regional turbulence are likely affecting MSME
-survivability across the Caucasus and Central Asia.
+survivability across the Caucasus and Central Asia.
 8
 Armenia MSMEs grew by 7.8% in number with workers expanding by 10.3%; Azerbaijan by 6.2% and 5.6% respectively; and Georgia by
 9.3% and 4.8%.
@@ -2224,7 +2224,7 @@ to 1.1 million. The number of large enterprises in both countries grew, suggesti
 with robust growth in 2024. In the Philippines, the number of MSMEs fell by 0.4% to 1.2 million, with the workforce
 down by 1.8% to 6.3 million—but those in large enterprises dropped as well. Singapore’s MSME growth slowed to
 3.0% (350,000 firms), with employees up by 3.2%, the total accounting for 69.6% of the workforce. In Thailand,
-MSMEs grew by 0.9% (3.3 million firms), with employment up by 3.8%, covering 68.8% of all workers. In Viet Nam,
+MSMEs grew by 0.9% (3.3 million firms), with employment up by 3.8%, covering 68.8% of all workers. In Viet Nam,
 the number of MSMEs and employment grew consistently in 2019–2023, with slowing but robust growth in the
 number of MSMEs (up 6.0%) and employees (4.4% increase) in 2023. However, the share of MSME employees
 to the total remained small at 37.1%, suggesting more room for job creation among Viet Nam’s MSMEs. Data from
@@ -2252,7 +2252,7 @@ services—such as trade, accommodation, and food services—with 73% operating 
 city (Figures 1.2A and 1.3A). MSME manufacturers are a small 12% fraction. The number of IT-based MSMEs is
 relatively small (they are grouped within the MSME transportation and communications category, averaging 9%).
 MSME employment shows similar trends, with an average of 65% of MSME employees working in traditional
-services, yet manufacturing has a relatively larger workforce, averaging 17% of MSME employees (Figure 1.2B).
+services, yet manufacturing has a relatively larger workforce, averaging 17% of MSME employees (Figure 1.2B).
 Those employed by IT-based MSMEs are much smaller within the transportation and communications category,
 averaging 7% of MSME workers. Geographically, an average of 65% of MSME employees work outside the capital
 city (Figure 1.3B).
@@ -2693,7 +2693,7 @@ Tajikistan’s share fell slightly from 61.7% in 2023, but remained the highest 
 Uzbekistan maintained its share. In Southeast Asia, Malaysia and Thailand slightly expanded their MSME output
 shares from the previous year (38.6% in 2022 for Malaysia and 34.7% in 2023 for Thailand). Singapore’s share fell
 from 43.2% in 2023.
-In US dollar terms, MSME output was highest in India ($965.8 billion in 2022), followed by Singapore ($230.4 billion
+In US dollar terms, MSME output was highest in India ($965.8 billion in 2022), followed by Singapore ($230.4 billion
 in 2024), Thailand ($190.7 billion in 2024), Malaysia ($134.4 billion in 2023), Kazakhstan ($101.6 billion in 2024),
 and Uzbekistan ($61.1 billion in 2024) (Table A-4 and Figure 1.4C).10
 9
@@ -3384,7 +3384,7 @@ Regional Review 23
 Compared to gross bank NPL ratios, MSME NPLs are generally higher across the region. MSME NPL ratios
 exceeded gross bank NPL ratios in all countries covered except Tajikistan (Figure 1.7B). The gap between MSME
 NPL ratios and gross bank NPL ratios was highest in Solomon Islands (19.6% higher for MSME NPL ratio), followed
-by Viet Nam 9.8%), Pakistan (8.0%), the Philippines (6.3%), Brunei Darussalam (5.9%), and Thailand (4.7%) in
+by Viet Nam 9.8%), Pakistan (8.0%), the Philippines (6.3%), Brunei Darussalam (5.9%), and Thailand (4.7%) in
 2024. By contrast, MSME NPL ratios were below gross bank NPL ratios in Tajikistan (5.3% lower than the MSME
 NPL ratio) and Kazakhstan (0.3% lower).
 Figure 1.7: MSME Nonperforming Loans (NPLs)
@@ -3492,7 +3492,7 @@ lending to MSMEs, frequently combined with credit guarantees. Enterprise Armenia
 Damu Entrepreneurship Development Fund (DAMU) in Kazakhstan provide this type of MSME financing in the
 Caucasus and Central Asia. The Small Industries Development Bank of India and Pakistan’s SME Bank Limited
 supply MSME financing in South Asia. The Sharia-compliant SME Bank in Brunei Darussalam and Malaysia,
-the SME Bank in Cambodia, the SME Development Bank in Thailand, and the Lao Development Bank focus
+the SME Bank in Cambodia, the SME Development Bank in Thailand, and the Lao Development Bank focus
 on MSME financing in Southeast Asia. In the Pacific, Fiji, PNG, Samoa, Solomon Islands, and Tonga all have
 development banks servicing MSMEs.
 
@@ -3504,14 +3504,14 @@ SMEs (no microenterprise category), cumulatively disbursing GEL2.4 billion, up 1
 DAMU offers MSME investment subsidies for up to 5 years and replenishes working capital for 3 years or less,
 covering 10.25% from lending rates (as of July 2025). DAMU disbursed KZT1 trillion in subsidized loans benefiting
 8,482 MSMEs as of end-2024. Kazakhstan also refinanced 3,542 manufacturing MSMEs. Tajikistan had
-TJS499 million in outstanding subsidized loans as of 2024, representing a 22.7% increase from 2023. However, the
+TJS499 million in outstanding subsidized loans as of 2024, representing a 22.7% increase from 2023. However, the
 number of loans approved fell from 5,050 in 2023 to 2,612 in 2024, along with the number of MSME borrowers,
 which dropped from 5,207 to 3,435. Azerbaijan’s subsidized MSME loans fell by 18.7% to AZN487 million in 2024.
-In South Asia, Nepal approved 120,274 new subsidized MSME loans as part of the government’s affordable credit
+In South Asia, Nepal approved 120,274 new subsidized MSME loans as part of the government’s affordable credit
 initiatives for small businesses, bringing loans outstanding in FY2024 (ended 15 July 2024) to NRs127 billion,
 down by 35.6% from FY2023. In 2024, Sri Lanka disbursed interest subsidies of SLRs1.5billion through Enterprise
-Sri Lanka, a 1.1% increase from 2023. As part of its Samurdhi microfinance program, Sri Lanka also supported
-12.6 million micro borrowers as of end-2024.
+Sri Lanka, a 1.1% increase from 2023. As part of its Samurdhi microfinance program, Sri Lanka also supported
+12.6 million micro borrowers as of end-2024.
 In developing Asia and the Pacific, credit guarantees are frequently used as credit enhancement tools for MSME
 financing, mostly offering partial guarantee coverage and/or portfolio guarantees. Enterprise Armenia (70%
 partial guarantees), Enterprise Georgia (80% partial guarantees), Kazakhstan’s DAMU (using public funds),
@@ -3521,7 +3521,7 @@ India’s Credit Guarantee Fund Trust for Micro and Small Enterprises (75%–85%
 funds), and Nepal’s Deposit and Credit Guarantee Fund (70%–80% partial guarantees) are the main institutions
 involved. Southeast Asia has Indonesia’s Kredit Usaha Rakyat (KUR) public guaranteed loan scheme, Malaysia’s
 private Credit Guarantee Corporation and Prokhas (based on government-guaranteed fund), the Philippines’
-PhilGuarantee (a centralized credit guarantee body), Thailand’s Thai Credit Guarantee Corporation, and Viet Nam’s
+PhilGuarantee (a centralized credit guarantee body), Thailand’s Thai Credit Guarantee Corporation, and Viet Nam’s
 state Credit Guarantee Fund to actively supplement MSME finance. The Pacific also has several credit guarantee
 programs. The private Samoa Business Hub and PNG’s Credit Guarantee Corporation (started in April 2024) are
 independent credit guarantee providers servicing MSMEs. In Fiji, the central bank offers partial credit guarantees
@@ -3534,7 +3534,7 @@ and Thailand ($15.8 billion) (Figure 1.8A).13 In Indonesia, guaranteed loans acc
 2.0% in 2024, a marginal improvement in credit quality. Credit guarantee markets remained small in the Caucasus
 and Central Asia. In 2024, Kazakhstan provided the most MSME guarantees ($847 million), followed by Georgia
 ($240 million) and Azerbaijan ($108 million). Credit guarantees were also limited in the Pacific, equivalent to
-$5.1 million for Samoa, $3.5 million for Fiji, and $1.0 million for Solomon Islands. The number of MSME beneficiaries
+$5.1 million for Samoa, $3.5 million for Fiji, and $1.0 million for Solomon Islands. The number of MSME beneficiaries
 from credit guarantees generally grew moderately. Indonesia’s KUR reached 6.8 million MSMEs in 2024, followed
 by India (1.7 million MSMEs) and Thailand (88,472) (Figure 1.8B). MSMEs receiving credit guarantees remained
 quite limited in other countries.
@@ -3623,7 +3623,7 @@ in Tajikistan (rising from 23.4% in 2020 to 29.0% in 2024) and PNG (8.8% in 2020
 In US dollar terms, NBFI financing in 2024 continued to be the largest in India (equivalent to $55.9 billion, only
 NBFIs regulated by the Reserve Bank of India for MSME financing), followed by Indonesia ($36.5 billion, MFIs,
 finance companies, and government pawnshops), Singapore ($11.5 billion, finance companies), Bangladesh
-($6.4 billion, NBFIs regulated by Bangladesh Bank), and Cambodia ($5.6 billion in 2023) (Figure 1.9B).14
+($6.4 billion, NBFIs regulated by Bangladesh Bank), and Cambodia ($5.6 billion in 2023) (Figure 1.9B).14
 14
 US dollar exchange rates refer to end-of-year rates from the International Monetary Fund’s International Financial Statistics in designated
 years. US dollar data are not normalized by an economy’s size.
@@ -3880,7 +3880,7 @@ the Dhaka Stock Exchange, the other under the Chittagong Stock Exchange. In Indi
 BSE SME Exchange and the National Stock Exchange’s NSE Emerge have eased listing requirements to attract
 MSME listings since 2012. The Growth Enterprise Market under the Pakistan Stock Exchange opened in 2019,
 while the Empower Board under Sri Lanka’s Colombo Stock Exchange has operated since 2018 as a sponsor-driven
-equity market for MSMEs.
+equity market for MSMEs.
 
 <!-- Page 52 -->
 28 Asia Small and Medium-Sized Enterprise Monitor 2025
@@ -4107,7 +4107,7 @@ Azerbaijan has a benchmark Strategy of Socio-Economic Development for 2022–202
 sector development covering MSME job creation, information and communications technology infrastructure,
 innovation, and start-up financing. Georgia has its SME Development Strategy for 2021–2025. It launched a MicroEntrepreneurship State Support Program in 2024, focusing on job creation and private sector competitiveness.
 Kazakhstan’s National Development Plan through 2029 will increase IT products and services exports to
-$1.8 billion, with MSMEs playing a leading role. The Concept of MSME Development for 2030, aligned with the
+$1.8 billion, with MSMEs playing a leading role. The Concept of MSME Development for 2030, aligned with the
 development plan, targets MSMEs to contribute 40% of national GVA. The Kyrgyz Republic approved its National
 Development Program in June 2025, targeting GDP to reach at least $30 billion by 2030 with an annual average
 growth of at least 8%. Its Business Development Program for 2026 aims to create a better business environment
@@ -4216,10 +4216,10 @@ can submit documents using an electronic digital signature and receive a certifi
 without in-person visits to government offices. Tajikistan declared the “Years of Digital Economy and Innovation”
 for 2025–2030. It plans to (i) develop digital entrepreneurship and e-commerce, (ii) create new IT-related jobs,
 (iii) advance AI and integrate it into the economy and governance, (iv) create a regulatory framework to promote
-the digital economy, (v) introduce 5G technologies to improve the quality of digital services, and (vi) digitalize
+the digital economy, (v) introduce 5G technologies to improve the quality of digital services, and (vi) digitalize
 public services to simplify access and increase government transparency. Uzbekistan launched a Digital Startups
 Support Program in October 2024 to promote entrepreneurship among MSMEs. It aims to boost MSME growth
-by providing support in financing, mentorship, and infrastructure access.
+by providing support in financing, mentorship, and infrastructure access.
 
 <!-- Page 57 -->
 Regional Review 33
@@ -4309,7 +4309,7 @@ establishes legal and regulatory frameworks, promotes electronic payment solutio
 skills development, and improves access to finance, particularly for MSMEs and women-led firms. E-commerce
 platforms are gradually being developed, with some MSMEs in handicrafts and food products now beginning
 to explore online sales via Facebook and Pacific marketplaces. Solomon Islands launched its first National
-E-commerce Strategy for 2022–2027 in April 2023. It supports the development of a digital environment for
+E-commerce Strategy for 2022–2027 in April 2023. It supports the development of a digital environment for
 e-commerce through active MSME involvement. It aims to increase consumer e-commerce use across diverse
 segments of society, to adopt e-commerce tools and services by businesses of all sizes, deepen integration across
 rural and urban domestic markets, make digital payment solutions widely available and increase their use, and
@@ -5072,7 +5072,7 @@ National Strategy for Financial
 Inclusion (SNKI) (Presidential
 Regulation No.114 of 2020)
 PROMISE II Impact
-Program (Promoting Micro
+Program (Promoting Micro
 and Small Enterprises through
 Entrepreneurs’ Access to
 Financial Services)
@@ -5090,7 +5090,7 @@ Micro, Small and Medium
 Enterprise Promotion Agency,
 Ministry of Industry and
 Commerce (established
-in 2023)
+in 2023)
 1)
 2)
 Micro, Small and Medium
@@ -5102,7 +5102,7 @@ Lao PDR Financial Inclusion
 Roadmap 2018–2025
 Malaysia
 Small and Medium Enterprises
-Corporation Malaysia Act 1995
+Corporation Malaysia Act 1995
 1)
 Ministry of Entrepreneur and
 Cooperatives Development;
@@ -8352,7 +8352,7 @@ compared to 35.6% in 2023. Meanwhile, exports
 to Eurasian Economic Union members, excluding
 Russia, remained limited, with Belarus accounting for
 0.9%, Kazakhstan 0.4%, and the Kyrgyz Republic 0.1%
-in 2024.
+in 2024.
 MSME projects carrying social impact may apply for
 Impact Hub Yerevan support programs, including
 digital initiatives for MSMEs from specific regions,
@@ -9529,11 +9529,11 @@ enterprises, a 6.2% increase from 2022. In 2023,
 there were 401,149 MSMEs operating—with 97.0%
 categorized as microenterprises, 2.1% small firms,
 and 0.8% medium-sized enterprises (Table 3.2
-and Figure  3.1A). By sector, services maintained
+and Figure  3.1A). By sector, services maintained
 its dominance through wholesale and retail trade
 (32.2%) and other services like accommodation and
 food (35.7%), followed by transportation and storage
-(19.5%) (Figure  3.1B). MSME regional distribution
+(19.5%) (Figure  3.1B). MSME regional distribution
 remained stable with 49.1% operating in the capital
 city Baku and the remaining 50.9% in the provinces.
 Figure 3.1: Scale of MSMEs
@@ -10027,7 +10027,7 @@ The capital market remains relatively small, mainly
 trading government bonds and bank corporate bonds.
 At the end of 2024, the Baku Stock Exchange had
 36 listed companies with total market capitalization
-of AZN6.1  billion, up by 21.6% from 2023. There is
+of AZN6.1  billion, up by 21.6% from 2023. There is
 no special board for qualified small firms and none is
 currently planned.
 Policies and Regulations
@@ -10060,7 +10060,7 @@ projects and enhancing funding for all business
 development stages including start-ups.
 Law No.661-VIQ of 2022 “On the Development
 of Micro, Small and Medium Enterprises,” effective
-2 December 2022, is the primary document defining
+2 December 2022, is the primary document defining
 areas of state policy assistance for MSME development
 (Table 3.4).
 The new Competition Code became effective 1
@@ -10129,7 +10129,7 @@ services were young people, who make up about a
 quarter of the population. Startup Certificates were
 granted to over 30% of MSMEs, which enjoy tax
 exemptions, and 30% to young entrepreneurs who
-receive grant support.39
+receive grant support.39
 35
 https://e-legal.az/en/new-public-procurement-law-in-force/7/24.
 36
@@ -10151,7 +10151,7 @@ Green
 Business
 Management
 Systems
-and (ii)  Framework for the Implementation of
+and (ii)  Framework for the Implementation of
 Environmental, Social, and Corporate Governance
 (ESG) Principles. Both were approved by the
 Azerbaijan Standardization Institute. A unified digital
@@ -10246,7 +10246,7 @@ to
 assess
 MSME
 creditworthiness;
-(iii) limited options for alternative or pre-legal dispute
+(iii) limited options for alternative or pre-legal dispute
 resolution in financial services (making it harder to
 resolve issues without going to court); (iv) limited
 MSME access to credit (this remains a significant barrier
@@ -10260,7 +10260,7 @@ a local credit rating mechanism to reduce information
 asymmetry); (vi) an underdeveloped credit guarantee
 system for MSMEs; (vii) high interest rates and
 strict collateral requirements for MSME bank credit;
-(viii)  limited use of movable assets (especially in
+(viii)  limited use of movable assets (especially in
 provinces) as loan collateral ; and (ix) few asset-based
 financing transactions (based on MSME loan assets).
 On 26 January 2024, the central bank adopted
@@ -10273,7 +10273,7 @@ target to disburse business loans, including MSME
 loans, to at least AZN16.5 billion by end-2026. At
 the time the document was approved (26 January
 2024), total business loans outstanding totaled
-AZN12.4  billion. The strategy says that the share
+AZN12.4  billion. The strategy says that the share
 of cashless payments in retail trade stood at around
 21.1%, while it will reach more than 40% by end-2026.
 Given that the majority of MSMEs are in wholesale
@@ -11066,16 +11066,16 @@ increase in employment, most pronounced in
 services. The continued relocation of Russian IT
 firms and large public infrastructure projects fueled
 the number of IT and construction-based SMEs.
-SME GVA grew to 53.9% of the total in 2023. SME
+SME GVA grew to 53.9% of the total in 2023. SME
 exports and imports continued to grow, reaching
 around one-third or more of total exports and imports.
 The SME Development Strategy for 2021–2025
 defines SMEs by employment and annual turnover,
-with no microenterprise category (Table 4.1). In 2023,
+with no microenterprise category (Table 4.1). In 2023,
 the number of SMEs rose by 9.3% to 162,210 firms,
 mainly driven by the increase in the number of small
 firms from 146,270 in 2022 to 160,013 in 2023
-(Table 4.2 and Figure 4.1A).
+(Table 4.2 and Figure 4.1A).
 By sector, SMEs in wholesale and retail trade in 2023
 remained dominant at 32.2%, but fell from 37.1% in
 2022. SMEs in transportation and communication
@@ -11414,7 +11414,7 @@ banks.
 Georgia uses two statistical methods for calculating
 SME credit—National Bank of Georgia (NBG) and
 Eurostat criteria.49 Based on NBG criteria, SME credit
-reached GEL17.9 billion, up by 11.8% in 2024 (Table 4.3
+reached GEL17.9 billion, up by 11.8% in 2024 (Table 4.3
 and Figure 4.5A). SME loans outstanding based on
 Eurostat criteria reached GEL23.9 billion, up by 13.9%
 over 2023. SME loans to total bank loans has gradually
@@ -11438,9 +11438,9 @@ and retail trade (15.5%) and manufacturing (13.1%).
 Miscellaneous services not classified elsewhere and
 other services like hotels and restaurants, financial
 intermediation, healthcare and social services, real
-estate, and education held the remainder (Figure 4.5B).
+estate, and education held the remainder (Figure 4.5B).
 By region, 72.3% of SME loans in 2024 went to capital
-city-based SMEs, a pattern rising since 2022.
+city-based SMEs, a pattern rising since 2022.
 Figure 4.5: SME Loans
 A. Trend
 0
@@ -11539,7 +11539,7 @@ SMEs receiving subsidized loans grew considerably
 from 1,425 firms in 2023 to 1,810 firms in 2024.
 Amounts subsidized increased by 17.0% to GEL2.4
 billion, with 404 new approvals by end-2024
-(Figure 4.7).
+(Figure 4.7).
 By the end of 2024, there were 190 active nonbank
 finance institutions (NBFIs), including 31 microfinance
 institutions (MFIs), 1 credit union, and 158 pawnshops.
@@ -11672,7 +11672,7 @@ An SME equity board has yet to be established under
 the Georgian Stock Exchange. As of the end of 2024,
 there were just five listed companies on the main
 board, with a relatively small market capitalization of
-GEL7.3 billion.
+GEL7.3 billion.
 Policies and Regulations
 The Enterprise Georgia national SME agency
 provides support programs for SMEs to increase
@@ -11680,7 +11680,7 @@ participation in global trade, digitalization, and
 women-owned businesses by offering grants
 and advice on product licensing, branding, digital
 tool purchases, and organizing training and
-networking events.
+networking events.
 programs such as the “Mzis kari” initiative. Also, a
 25% cashback is available for Mzis kari beneficiaries.
 Despite these challenges, government agencies and
@@ -11831,7 +11831,7 @@ GEL20,000.
 to international chains supports entry
 into international trade networks. SMEs
 can receive grants of up to €10,000
-(EU support).
+(EU support).
 Enterprise Georgia provides support and cofinancing for export-oriented firms to participate in
 international exhibitions, trade fairs, and conferences
 by covering key expenses such as space rental and
@@ -12590,7 +12590,7 @@ Outline
 SME Development Strategy of Georgia 2021–2025
 and related Action Plans
 1) Refining legislation, institutional strengthening, and improvement of the operational environment
-for SMEs.
+for SMEs.
 2) Promoting development of entrepreneurial skills and raising the entrepreneurial culture of SMEs.
 3) Improving access to finance for SMEs.
 4) Promoting export growth, access to market, and internationalization of SMEs.
@@ -12646,8 +12646,8 @@ energy-efficient technologies and services.
 7) Increase the carbon capturing capacity of the forestry sector by 10% for 2030 compared to 2015.
 Women-led MSMEs:
 State Concept of Economic Empowerment
-of Women (approved by Parilament on
-23 March 2023)
+of Women (approved by Parilament on
+23 March 2023)
 The State Concept of Economic Empowerment of Women is a national cross-sectoral concept. Its
 mains priorities are equal access to economic opportunities; creating gender-sensitive legal framework;
 improving the public procurement and employment practices in the public sector; improving the
@@ -12656,7 +12656,7 @@ care work; encouraging a formalization of the work of women engaged in shadow ec
 fighting conflicting social norms.
 International trade of MSMEs:
 Decree №420 of the Government of Georgia
-“On Criteria to Determine Country of Origin of
+“On Criteria to Determine Country of Origin of
 Products, Forms and Instructions for Filling Forms
 out” (approved on 29 December 2010)
 The Resolution regulates compliance measures regarding certificate of origin of products. It specifies
@@ -12707,7 +12707,7 @@ According to the Entrepreneurial Code of 2015,
 MSMEs are defined as enterprises or legal entities and
 individual entrepreneurs with annual average incomes
 less than 3 million times the Monthly Calculation Index
-(MCI) and employ less than 250 workers (Table 5.1).57
+(MCI) and employ less than 250 workers (Table 5.1).57
 After the number of operating MSMEs expanded by
 27.0% in 2022, the growth rate decelerated to 3.5%
 in 2024 (Table 5.2 and Figure 5.1A). The slowdown
@@ -13017,7 +13017,7 @@ loans, credit guarantees, and subsidy instruments to
 MSMEs. However, the share of MSME loans to total
 bank loans remained 25.9% for 3 years (ending 2024).
 The problem of limited access to bank credit for
-MSMEs remains.
+MSMEs remains.
 The MSME nonperforming loan (NPL) ratio decreased
 consistently from 4.6% in 2021 to 2.9% in 2024, with
 the 2024 level below that of total bank NPLs (3.2%).
@@ -13133,8 +13133,8 @@ decreases proportionally. On 31 December 2024, the
 central bank base rate was 15.25%.
 Due to the shift toward providing credit guarantees,
 subsidized loans disbursed to MSMEs grew by
-0.9%  in 2024, amounting to T1 trillion (Figure 5.6).
-Yet, the number of MSMEs receiving subsidized loans
+0.9%  in 2024, amounting to T1 trillion (Figure 5.6).
+Yet, the number of MSMEs receiving subsidized loans
 increased from 7,841 in 2023 to 8,482 in 2024, or
 0.4% of all operating MSMEs.
 The government is also boosting MSME support
@@ -13154,7 +13154,7 @@ large MFIs, KMF (in March 2025) and BNK (June
 second-tier banks. As of May 2025, the Solva MFI is
 also seeking approval.
 In 2024, credit union financing outstanding was
-T964 billion, up by 1.2% compared to 4.6% growth in
+T964 billion, up by 1.2% compared to 4.6% growth in
 2023. Gross NPLs to total loans increased from 0.9%
 in 2022 to 2.0% in 2024.63
 63
@@ -13590,7 +13590,7 @@ DAMU implements financial inclusion strategies to
 enhance MSME financial accessibility through various
 financing and guarantee programs. The government
 is also working on laws providing financial assistance
-for MSMEs.
+for MSMEs.
 Government Decision No. 754 dated 17 September
 2024 combined “Economy of Simple Things”
 and “Business Road Map 2025” MSME financial
@@ -13618,7 +13618,7 @@ seven main areas of development: (i) ensuring
 financial stability and maintaining confidence in the
 financial sector; (ii) ensuring fair conduct, protecting
 the rights and interests of financial services consumers;
-(iii)  developing innovations, financial technologies,
+(iii)  developing innovations, financial technologies,
 new business models, and competencies in the
 financial market; (iv) financing the economy and
 development of the banking sector; (v) developing
@@ -13654,7 +13654,7 @@ Annual average number of
 employees**
 Fewer than 15.
 More than 15 but fewer
-than 100.
+than 100.
 More than 100 but fewer
 than 250.
 Note: For the purposes of state support and application of other norms of Kazakhstan legislation, small-businesses as well as microenterprises cannot be
@@ -14059,7 +14059,7 @@ Microenterprises are included in the category of small firms in accordance with 
 2015 Order No.27.
 GVA = gross value added; MSME = micro, small, and medium-sized enterprise.
 Source: ADB Asia SME Monitor 2025 database. Data from Bureau of National Statistics under Agency on Strategic Planning and Reforms of the Republic
-of Kazakhstan.
+of Kazakhstan.
 
 <!-- Page 124 -->
 100 Asia Small and Medium-Sized Enterprise Monitor 2025
@@ -14433,7 +14433,7 @@ More than 10 years
 …
 GDP = gross domestic product; KASE = Kazakhstan Stock Exchange; MSME = micro, small, and medium-sized enterprise.
 Source: ADB Asia SME Monitor 2025 database. Data from National bank of Kazakhstan; DAMU Entrepreneurship Development Fund; and Kazakhstan
-Stock Exchange (KASE).
+Stock Exchange (KASE).
 
 <!-- Page 125 -->
 Kazakhstan 101
@@ -15155,9 +15155,9 @@ Up to 15 employees
 Annual revenue
 Up to Som150,000 (not including)
 Som150,000 - Som500,000
-(not including)
+(not including)
 Som500,000 - Som2,000 000
-(not including)
+(not including)
 II. Group 2: Trade; repair of cars, household goods and personal items; hotels and restaurants; transport and communications; financial activities; real estate
 operations, renting and services to consumers; education; health care and social services; provision of public, social, and personal services.
 Number of employees
@@ -15167,9 +15167,9 @@ Up to 7 employees
 Annual revenue
 Up to Som230,000 (not including)
 Som230,000 - Som500,000
-(not including)
+(not including)
 Som500,000 - Som2,000,000
-(not including)
+(not including)
 MSME = micro, small, and medium-sized enterprise.
 Source: ADB Asia SME Monitor 2025 database. Data from Resolution No.78 of the Government of the Kyrgyz Republic, 17 February 1998.
 
@@ -16033,14 +16033,14 @@ for SME development. It defines SMEs as individual
 entrepreneurs or firms with annual gross income
 of less than TJS25 million and up to 100 employees
 (for agricultural producers, less than 200 workers)
-(Table 7.1). There is no category for microenterprises.
+(Table 7.1). There is no category for microenterprises.
 In 2024, SMEs continued to cover most enterprises,
 accounting for 98.8%. They numbered 33,827 firms,
 of which 83.5% were small firms and 16.5% mediumsized firms.84 The proportion of medium-sized
 firms expanded slightly compared to 2023 (15.7%).
 However, the growth in number of SMEs slowed
 from 6.9% in 2021 to 3.0% in 2024 (Table 7.2 and
-Figure 7.1A).
+Figure 7.1A).
 
 <!-- Page 138 -->
 114 Asia Small and Medium-Sized Enterprise Monitor 2025
@@ -16056,7 +16056,7 @@ including a large proportion of SMEs in manufacturing.
 By region, 77.6% of SMEs were outside the capital city
 Dushanbe with the remaining 22.4% in the capital.
 At the end of 2024, total employment amounted
-to 2.6 million people. Since 2022, employment data
+to 2.6 million people. Since 2022, employment data
 for SMEs has been unavailable. However, there is
 employment data from individual entrepreneurs
 (including dekhkan farms), which totaled 712,000, or
@@ -16359,7 +16359,7 @@ In 2024, the SME NPL ratio remained smaller (3.3%)
 than the overall NPL ratio (8.6%), even as overall NPLs
 fell almost half from 15.2% in 2023, which was primarily
 attributed to the central bank’s policy to strengthen
-the capital adequacy ratio of the banking system.
+the capital adequacy ratio of the banking system.
 By sector, the largest share of SME bank credit in 2024
 went to agriculture, forestry, and fisheries (42.5%),
 followed by services (22.7%) and international trade
@@ -16416,7 +16416,7 @@ Market capitalization of the specialized SME Board
 supervised by the Central Asian Stock Exchange
 dropped by 35.6% in 2024, despite an increase
 of trading value, which reached TJS20.0 million
-(Figure  7.6). This was associated with market
+(Figure  7.6). This was associated with market
 corrections driven by stock price fluctuations of the
 two listed companies, while the increase in trading
 value reflects intensified investor activity despite
@@ -16550,8 +16550,8 @@ Program for 2023–2027 remains the primary policy
 strategy for promoting private sector development,
 including SMEs. The program will simplify tax
 administration, reduce the tax burden, and improve
-the  legislative basis for business development
-(Table 7.4).
+the  legislative basis for business development
+(Table 7.4).
 On 1 January 2024, the government reduced VAT
 for all types of goods and services from 18% to 14%.
 It will be lowered further to 13% beginning 1 January
@@ -16720,7 +16720,7 @@ producers over 200 people
 SME = small and medium-sized enterprise.
 Notes: There is no microenterprise category in Tajikistan.
 The law restricts the following activities of small enterprises: (i) excisable manufacturing, e.g., production of pharmaceuticals, spirits, and perfume; (ii) supply of
-primary aluminum; (iii) banking and insurance; (iv) management of investment funds; and (v) stock market activities.
+primary aluminum; (iii) banking and insurance; (iv) management of investment funds; and (v) stock market activities.
 Source: ADB Asia SME Monitor 2025 database. Data from the Ministry of Economic Development and Trade of the Republic of Tajikistan and the Agency on
 Statistics under President of the Republic of Tajikistan; amendment of the Law No.1107 of 2014 on the Government Protection and Support of Entrepreneurship
 dated 2 January 2020.
@@ -17528,7 +17528,7 @@ Digital CASA project.
 Green SMEs and climate action:
 Green Economy Development Strategy for 2023-2037
 (approved by Resolution of the Government No.482 dated
-30 September 2022)
+30 September 2022)
 Ensuring economic development through the efficient and rational use of natural resources,
 improving living standards and social stability of the population, as well as ensuring
 environmental balance in the long term.
@@ -17536,7 +17536,7 @@ Women-led SMEs:
 State Program for the Development of Women’s
 Entrepreneurship in the Republic of Tajikistan until 2027
 (approved by Resolution of the Government No.545 dated
-29 November 2023)
+29 November 2023)
 1) Promotion and support of gender equality policies.
 2) Cooperation with state authorities and local self-government bodies in integrating
 women’s entrepreneurship development issues into local and regional development
@@ -17552,8 +17552,8 @@ participation in global value chains, and/or internationalization of MSMEs in Ta
 However, the following e-commerce program addresses the development of global trade for
 businesses including SMEs through internationally recognized online trade platforms.
 E-commerce Program of Tajikistan for 2025–2029
-(approved by Resolution of the Government No.295 dated
-16 May 2024)
+(approved by Resolution of the Government No.295 dated
+16 May 2024)
 1) Transition from limited platforms to broader online trade networks.
 2) Streamline trade procedures and promote non-cash payments.
 3) Improve regulation, logistics, and digital/financial literacy.
@@ -17584,7 +17584,7 @@ by 19.5% to $9.0 billion, or 33.6% of total exports, with leading export destina
 Republic of China (PRC), and Kazakhstan.
 MSME bank lending rose by 28.0% in 2024, reaching SUM93.4 trillion. As a major MSME financing
 partner, the Business Development Bank provided 5.3% of MSME financial support in 2024.
-On  19  March 2025, a new decree “on measures to expand the role of small and medium-sized
+On  19  March 2025, a new decree “on measures to expand the role of small and medium-sized
 businesses in the economy” was signed. It introduces financing options and simplified administrative
 procedures for MSMEs to speed structural reform in line with the approval of a new SME Development
 Strategy for 2025–2030. The Digital Startups Support Program, started in 2024, supports MSME
@@ -17850,11 +17850,11 @@ to GDP came from Surkhandarya (77.8%), Jizzakh
 (74.4%), Namangan (73.4%), Ferghana (73.1%),
 and Bukhara (73.0%). MSMEs in the Navoi region
 (25.1%) and the capital city, Tashkent (52.4%) had the
-lowest shares.
+lowest shares.
 MSME export value growth has remained strong. In
 2024, it increased by 19.5% to $9.0 billion. The share
 of MSME exports to total exports was its highest in
-5 years at 33.6%, indicating the importance of MSMEs
+5 years at 33.6%, indicating the importance of MSMEs
 in the country’s trade (Figure 8.4). There is no available
 data on the MSME export structure by goods/services
 or by country. However, based on preliminary export
@@ -18051,7 +18051,7 @@ launched
 to
 provide
 financial and consulting services for entrepreneurs.94
-BDB  organized a national contest—“Best Business
+BDB  organized a national contest—“Best Business
 93
 https://www.norma.uz/novoe v zakonodatelstve/k operatoram elektronnoy kommercii ustanovleny novye trebovaniya.
 94
@@ -18149,8 +18149,8 @@ in 2024, although it remains extremely high. As a
 result, the MFI credit market grew sharply by 83.5%
 to a total SUM7.3 trillion. The number of financed
 customers also increased from 587,385 in 2023 to 3.6
-million in 2024.
-Pawnshop financing grew by 23.5% to SUM414.9 billion
+million in 2024.
+Pawnshop financing grew by 23.5% to SUM414.9 billion
 in 2024. It covered 156,197 customers including
 MSMEs.
 Uzbekistan’s stock market remains centralized on
@@ -18175,10 +18175,10 @@ SME
 Development
 Strategy
 for
-2025–2030 was approved in March 2025. It  set
+2025–2030 was approved in March 2025. It  set
 a moratorium on new MSME regulatory and
 legal requirements, including tax increases, until
-1 January 2028.
+1 January 2028.
 On 19 March 2025, Decree No-UP-50 “On measures
 to expand the role of small and medium-sized
 businesses in the economy” was signed, offering a wide
@@ -18210,7 +18210,7 @@ for Continuous Support of Small Businesses;
 (iv) business entities becoming medium-sized
 or large firms within a year can receive an
 accelerated VAT reimbursement within
-7 days;
+7 days;
 (v)
 the Ministry of Economy and Finance,
 in partnership with the central bank, will
@@ -18221,7 +18221,7 @@ Also, the central bank, together with the
 ministry, will simplify online microcredit
 applications for legal entities and introduce
 a system for quick loan approvals by
-1 July 2025.
+1 July 2025.
 To qualify as “Champion Entrepreneur,” firms must
 satisfy several criteria: (i) at the district (city) level,
 at least two business entities per district (city) with
@@ -18229,14 +18229,14 @@ annual turnover over SUM10 billion that have created
 more than 50 jobs; (ii) at the level of Karakalpakstan,
 provinces, and Tashkent city, each region should have
 at least five businesses with annual turnover over
-SUM100 billion with over 500 jobs; and (iii) nationally,
+SUM100 billion with over 500 jobs; and (iii) nationally,
 businesses
 must
 have
 annual
 turnover
 over
-SUM1 trillion that have created more than 5,000 jobs.
+SUM1 trillion that have created more than 5,000 jobs.
 To streamline MSME administrative procedures,
 several measures are being planned: (i) a moratorium
 on new regulatory and legal acts imposing additional
@@ -18357,7 +18357,7 @@ installing online monitoring systems to prevent
 environmental violations and emissions.
 Women-led MSMEs
 The government set target indicators for supporting
-women in 2025: (i) ensuring employment for 2 million
+women in 2025: (i) ensuring employment for 2 million
 women; (ii) capacity building of 250,000 women in
 professions and entrepreneurships; and (iii) conducting
 motivational seminars in sanatoriums aimed at
@@ -18395,7 +18395,7 @@ business projects and launch small-scale enterprises;
 businesses by offering training in business planning,
 financing, and market access; (iv) engaging with highperforming and fast-growing women entrepreneurs
 to nurture them as “champion entrepreneurs;” and
-(v)  facilitating the listing and sale of products and
+(v)  facilitating the listing and sale of products and
 services created by women entrepreneurs on existing
 national e-commerce platforms.
 International trade of MSMEs
@@ -19383,7 +19383,7 @@ the
 amount of entrepreneurial activity. The detailed
 breakdown MSME data has yet to be released.
 The Labour Force Survey 2023 showed a slight
-rise in employment—to 73.5  million—with
+rise in employment—to 73.5  million—with
 MSMEs in manufacturing, services, and the
 informal economy playing a major role. While
 complete MSME data are unavailable, output
@@ -19521,8 +19521,8 @@ Identification or Digital Business Identification under
 the Digital Commerce Guidelines 2021 (Table 9.1D).
 Banks remain the cornerstone of the financial system,
 with 61 banks operating as of the end of 2024,
-including 43  private commercial banks, 6 stateowned commercial banks, 3 development finance
-institutions, and 9  foreign banks. Despite global
+including 43  private commercial banks, 6 stateowned commercial banks, 3 development finance
+institutions, and 9  foreign banks. Despite global
 economic headwinds and geopolitical tensions, the
 bank credit market remains resilient, with total loans
 outstanding reaching Tk17.1 trillion, up by 9.4% from
@@ -19565,7 +19565,7 @@ affordable credit, and the need for deeper technological
 integration, especially in government banks.
 As of the end of 2024, nonbank finance remains a vital
 yet vulnerable component of the financial system.
-A total of 35 nonbank finance institutions (NBFIs) are
+A total of 35 nonbank finance institutions (NBFIs) are
 regulated by the Bangladesh Bank, with 3 governmentowned, 13 joint-venture, and 19 private institutions.
 NBFIs play a critical role in providing working capital,
 particularly for those underserved by traditional banks,
@@ -19649,7 +19649,7 @@ Source: ADB Asia SME Monitor 2025. Data from Bangladesh Bank.
 <!-- Page 166 -->
 142 Asia Small and Medium-Sized Enterprise Monitor 2025
 Total savings mobilized by NBFIs amounted to
-Tk498.1  billion, underscoring their role in resource
+Tk498.1  billion, underscoring their role in resource
 mobilization despite the growing concerns over asset
 quality. While updated figures on customers financed
 are unavailable, it continues to serve a diverse clientele,
@@ -20055,7 +20055,7 @@ Manufacturing
 Fixed assets
 Tk0.5 million-Tk5.0 million
 Tk5 million-Tk100 million
-Tk100 million–Tk300 million
+Tk100 million–Tk300 million
 Employees
 10–24
 25–99
@@ -20063,7 +20063,7 @@ Employees
 Service and Trade
 Fixed assets
 Less than Tk0.5 million
-Tk5 million-Tk10 million
+Tk5 million-Tk10 million
 Tk10 million–Tk150 million
 Employees
 Fewer than 10
@@ -20996,13 +20996,13 @@ Updated 2023
 1) Address key challenges such as limited formal financing, climate risks, and gender disparities.
 2) Align with national development priorities and involve key stakeholders such as Bangladesh Bank and
 development partners to create a sustainable financial ecosystem.
-3) Include mitigation and adaptation strategies that indirectly support green MSMEs.
-4) Promote energy efficiency, clean cooking, and solar technologies—sectors where MSMEs are active.
+3) Include mitigation and adaptation strategies that indirectly support green MSMEs.
+4) Promote energy efficiency, clean cooking, and solar technologies—sectors where MSMEs are active.
 Women-led MSMEs:
 SME Foundation’s Gender-Inclusive Programs
-1) Capacity building through women’s chambers of commerce.
-2) [M]SME product fairs and entrepreneurship conferences for women.
-3) Digital registration platform for women entrepreneurs to access structured support.
+1) Capacity building through women’s chambers of commerce.
+2) [M]SME product fairs and entrepreneurship conferences for women.
+3) Digital registration platform for women entrepreneurs to access structured support.
 International trade of MSMEs:
 1) Non-cash incentives replacing subsidies to comply with World Trade Organization (WTO) rules.
 2) Access to finance, training, and certifications for MSMEs.
@@ -21155,7 +21155,7 @@ growth. The share of MSME merchandise exports by
 value, however, has remained relatively stable at around
 50% or less over the past 5 years, including during the
 COVID-19 pandemic—45.7% in FY2023 and 45.8% in
-the first 2 months of FY2024 (Figure 10.4). The share
+the first 2 months of FY2024 (Figure 10.4). The share
 of MSME imports to total import value has also been
 stable at around 15%, although data for FY2023–
 FY2024 remain unavailable.
@@ -21493,7 +21493,7 @@ FY2023, benefiting 199,096 MSMEs. All SIDBI loans
 go to MSMEs, and while still small in scale, expanded
 by 27.9% in FY2023. MSME NPLs were reported at
 ₹998.2 million, with an extremely small NPL ratio
-of 0.02%.
+of 0.02%.
 Equity markets play a growing role as growth capital
 financing venues for qualified MSMEs, with the BSE
 SME Exchange and NSE Emerge as platforms. As of
@@ -21763,7 +21763,7 @@ cost competitiveness, trade facilitation, and sectorspecific support.120 It incl
 RoDTEP and the Rebate of State and Central Taxes
 and Levies to reimburse duties and taxes to exporters,
 helping MSMEs better compete in global markets.121
-To  decentralize export growth, the Export Hubs
+To  decentralize export growth, the Export Hubs
 Initiative identifies products with export potential by
 district and supports MSMEs through infrastructure
 development, training, and market access. TIES also
@@ -21775,7 +21775,7 @@ and buyer-seller gatherings, expanding their global
 visibility.121 And the Common Digital Platform for
 Certificate of Origin simplifies documentation and
 eases use of free trade agreements for compliance and
-reducing export barriers.
+reducing export barriers.
 The MSME Export Promotion Strategy, led by
 the Ministry of MSMEs, deals with limited export
 knowledge, access to finance, and standards
@@ -21901,11 +21901,11 @@ machinery does not exceed
 ₹2.5 million
 Investment in plant and
 machinery is more than
-₹2.5 million but does not
+₹2.5 million but does not
 exceed ₹50.0 million
 Investment in plant and
 machinery is more than
-₹50 million but does not
+₹50 million but does not
 exceed ₹100 million
 Services
 Investment in equipment
@@ -22820,9 +22820,9 @@ Rendered by Micro and Small Enterprises (2012)
 Mandating central governmental ministries and departments to procure a minimum
 of 20% of their total purchases of goods and services from MSMEs.
 National Strategy for Financial Inclusion (NSFI) 2019–2024
-NSFI  outlines the vision and various action plans to make financial services available,
-accessible, and affordable to all vulnerable segments and sectors of the economy,
-including MSMEs, in a safe, transparent manner that supports inclusive and resilient
+NSFI  outlines the vision and various action plans to make financial services available,
+accessible, and affordable to all vulnerable segments and sectors of the economy,
+including MSMEs, in a safe, transparent manner that supports inclusive and resilient
 multistakeholder-led growth. It does not yet have segment/sector specific plans.
 Thematic Initiatives
 Outline
@@ -23402,7 +23402,7 @@ provide information on available financial products and
 services, including access to subsidized loans. These
 initiatives collectively empower women economically,
 reduce gender disparities in enterprise development,
-and foster inclusive growth among MSMEs.
+and foster inclusive growth among MSMEs.
 International trade of MSMEs
 Several strategic initiatives promote MSME external
 trade to boost their participation in global supply
@@ -24529,7 +24529,7 @@ and external financing.129 Average inflation remained high, but decelerated to 2
 Major micro, small, and medium-sized enterprises (MSME) landscape data were not updated since
 the previous report—which estimated 5.2 million MSMEs in 2020 employing 30.5 million workers
 in FY2021. The 7th Population and Housing Census from 2023 estimated the total workforce at
-66.2 million in FY2023, down from 67.3 million in FY2021 as reported in the Labor Force Survey. The
+66.2 million in FY2023, down from 67.3 million in FY2021 as reported in the Labor Force Survey. The
 share of female employees to total labor fell to 20.2% in FY2023 from 22.8% in FY2021. The 7th
 Census also reported there were 3,738,577 employers (business owners) in FY2023. The Small and
 Medium Enterprise Development Agency (SMEDA) estimated that MSME gross domestic product
@@ -24554,13 +24554,13 @@ Both MSME GDP and export value accounted for
 30% of the FY2024 total. Rising transportation
 costs, exacerbated by conflict in the Red Sea, pose
 a threat to key MSME exports like textiles, rice,
-and fruit.
+and fruit.
 Several
 institutions
 define
 MSMEs
 differently
-(Table  12.1). The National SME Policy 2021 defines
+(Table  12.1). The National SME Policy 2021 defines
 MSMEs as start-ups, small, and medium-sized firms by
 annual sales turnover. The Federal Board of Revenue
 categorizes small enterprises based on sales turnover
@@ -24663,7 +24663,7 @@ Bureau of Statistics.
 SMEDA also reported that MSME exports comprised
 30.0% of total exports in FY2024, or PRs2.6 trillion.
 Total exports showed robust 26.5% growth, or
-PRs8.7 trillion. After the sharp drop in imports due to
+PRs8.7 trillion. After the sharp drop in imports due to
 FY2023 government restrictions, imports rebounded
 by a strong 14.9%, reaching PRs15.5 trillion in FY2024.
 Over 90% of Pakistan’s trade travels by sea, while
@@ -24725,7 +24725,7 @@ total MSME loans decreased from 15.0% in 2023 to
 as the gross NPL ratio (6.2% in 2024). Along with
 MSME credit market growth, the number of MSME
 borrowers grew from 172,292 in 2023 to 183,987
-in 2024.
+in 2024.
 By sector, in 2024, the majority of MSME loans were
 directed to manufacturing (38.1%) and trade (33.4%),
 similar to previous years. Yet, the share of credit to
@@ -24832,7 +24832,7 @@ scheme offered both refinance and risk coverage to
 participating banks to finance MSMEs without or with
 insufficient collateral. Financing up to PRs10 million
 was available to MSMEs at an end-user rate of up
-to 9.0%.134
+to 9.0%.134
 There were 86 nonbank finance companies, including
 39 microfinance institutions (MFIs), 38 investment
 banks, 5 housing finance companies, and 4 leasing
@@ -24872,11 +24872,11 @@ teller machines, 125,593 point-of-sale machines, and
 instant payment system operated by SBP, is offering a
 free-of-cost instant person-to-person funds transfer
 facility. Raast has three products: (i) Raast Bulk,
-(ii)  Raast person-to-person, and (iii) Raast personto-merchant.
+(ii)  Raast person-to-person, and (iii) Raast personto-merchant.
 As a platform for MSME listing at the Pakistan
 Stock Exchange, the GEM board grew by 246.3%
 to reach PRs8.6 billion in market capitalization in
-2024 (Figure  12.3). Growth was primarily driven
+2024 (Figure  12.3). Growth was primarily driven
 by two IPOs—in June by Mughal Energy Limited
 (power generation company with a flexible, hybrid
 fuel power plant), and in September by Burj Clean
@@ -25118,7 +25118,7 @@ the gender gap to 25% (34% in 2023). For MSMEs,
 NFIS 2024–2028 targets 200,000 new MSME bank
 borrowers and increase the share of MSME financing
 in total private credit from 6% in 2023 to 10% by
-June 2028.
+June 2028.
 In addition, aligned with NFIS 2024–2028, on 14 April
 2025, SBP launched the National Financial Education
 Roadmap for 2025–2029. Key components include
@@ -25128,7 +25128,7 @@ to
 impart
 customer-centric
 content to different target groups based on need;
-(ii)  institutionalization by creating a Centre for
+(ii)  institutionalization by creating a Centre for
 Financial Education and Literacy of Pakistan to
 consolidate financial literacy activities on one platform,
 and (iii) sustainability by integrating Financial Literacy
@@ -25209,7 +25209,7 @@ Provided that if annual business turnover of a small and medium enterprise excee
 fifty million rupees, it shall not qualify as small and medium enterprise in the tax year in which annual
 turnover exceeds that turnover or any subsequent tax year.
 Small Company as defined in Section (59AB) is not a small and medium enterprise as defined in
-clause (59A)
+clause (59A)
 Note: Small Company means a company registered on or after the first day of July 2005 under the Companies Ordinance of 1984 (XLVII). Paid-up capital and
 undistributed reserves increased from PRs25 million to PRs50 million, following the Finance Act of 2015.
 Source: ADB Asia SME Monitor 2025 database. Data from Income Tax Ordinance 2001 (Amended up to 30.06.2021) https://help.fbr.gov.pk/?p=1406 pg : 26 -
@@ -25973,7 +25973,7 @@ Institutionalization: Creation of a Centre for Financial Education and Literacy 
 consolidating all financial literacy activities at one platform.
 Sustainability: Integration of Financial Literacy Content in the National Curriculum.
 10-Year Cluster-Based Development Plan for the Growth
-of SME Sector (28 June 2024)
+of SME Sector (28 June 2024)
 The plan includes five sectors: (i) fruit and vegetable processing, (ii) e-bike, (iii)
 pharmaceutical, (iv) sea foods, and (v) marble and granite. The plan has been charted
 based on the selected sector’s potential for growth in exports and employment and aims to
@@ -26135,7 +26135,7 @@ In 2024, MSME credit expanded by a strong 22.3%
 to SLRs922 billion. Yet it remains small at 10.6%
 of total bank lending. Equity finance for qualified
 MSMEs via the Empower Board also expanded
-in 2024.
+in 2024.
 The number of banks operating remained unchanged
 in 2024, with 24 commercial and 6 licensed specialized
 banks. The central bank took an accommodative yet
@@ -26275,7 +26275,7 @@ entrepreneurs across all sectors, except those involved
 in trading, leasing, and renting.
 MSMEs received 235 loans worth SLRs1.4 billion for
 climate financing during the same reporting period.
-ADB provided $100 million for SMELoC2—$50 million
+ADB provided $100 million for SMELoC2—$50 million
 went to MSMEs affected by the series of economic
 shocks over the past several years with the balance
 allocated as initial investment for the National
@@ -26289,7 +26289,7 @@ consistently over the past 5 years, the number of
 new approvals have been declining, down from
 350,604 loans in 2023. Loans outstanding totaled
 SLRs91.3 billion with 12.6 million borrowers in 2024
-(Figure 13.2).
+(Figure 13.2).
 Overall, the government emphasizes strengthening
 microfinance by initiating necessary legal reforms.
 One key step is reviewing the Microfinance and
@@ -26298,14 +26298,14 @@ a comprehensive regulatory framework. Also, the
 National Credit Guarantee Institution improves credit
 access for underserved MSMEs, targeting support
 for 1,800 firms through SLRs4.2 billion in guarantees
-by 2025.
+by 2025.
 As of the end of 2024, there were 38 central bankregulated nonbank finance institutions (NBFIs),
 including
 4
 microfinance
 institutions
 (MFIs),
-33 finance companies, and 1 leasing company.
+33 finance companies, and 1 leasing company.
 Consolidated financing outstanding of these 38 NBFIs
 in 2024 reached SLRs1.5 trillion, up by 19.5% over 2023.
 Its share equivalent of GDP rose to 5.1% in 2024, up
@@ -26326,7 +26326,7 @@ bringing the total to SLRs1.9 billion. Also, Maharaja
 Foods Limited became the first women-owned
 enterprise to list shares on the Empower Board,
 which as of end-2024 included 4 listed companies
-(Figure 13.3).
+(Figure 13.3).
 Figure 13.2: Subsidized Loans for MSMEs and
 Public Microfinance
 0
@@ -26487,7 +26487,7 @@ In 2025, NEDA is providing capacity-building and
 training programs for women-led MSMEs in three
 districts. The EDB, together with the International
 Trade Centre, has introduced the “SheTrades”
-Sri Lanka Hub web page under the framework of the
+Sri Lanka Hub web page under the framework of the
 United Kingdom Government-funded “SheTrades”
 Commonwealth+ Program.142 This program allows
 women that own at least 25% of an MSME to connect
@@ -26527,12 +26527,12 @@ market conduct. It will also continue its initiatives on
 digital development, MSME support, and financial
 literacy. In 2024, as a key NFIS component, the central
 bank introduced the Financial Literacy Roadmap of
-Sri Lanka for 2024–2028 (Table 13.4). This roadmap
+Sri Lanka for 2024–2028 (Table 13.4). This roadmap
 aims to build positive financial behavior among the
 local population, empower consumers to use digital
 payment systems, and encourage better financial
 management and bookkeeping among individuals
-and MSMEs.
+and MSMEs.
 142 “SheTrade” Sri Lanka Hub is available at (https://www.srilankabusiness.com/exporters/shetrades/).
 143 https://www.srilankabusiness.com/emarketplace/.
 
@@ -26549,9 +26549,9 @@ Manufacturing
 Annual turnover
 Less than SLRs 20 million
 SLRs20 million -
-SLRs350 million
+SLRs350 million
 SLRs351 million -
-SLRs1,000 million
+SLRs1,000 million
 Number of employees
 Less than than 10
 10 to 50
@@ -26560,15 +26560,15 @@ Services
 Annual turnover
 Less than SLRs20 million
 SLRs20 million -
-SLRs350 million
+SLRs350 million
 SLRs351 million -
-SLRs1,000 million
+SLRs1,000 million
 Number of employees
 Fewer than 5
 5 to 50
 51–200
 MSME = micro, small, and medium-sized enterprise.
-Source: ADB Asia SME Monitor 2025 Database. Data from Ministry of Industry and Entrepreneurship Development, approved by the Cabinet of Ministers
+Source: ADB Asia SME Monitor 2025 Database. Data from Ministry of Industry and Entrepreneurship Development, approved by the Cabinet of Ministers
 decision No.DFD/CO/2024-01 on 27th Feb. 2024.
 
 <!-- Page 218 -->
@@ -27217,7 +27217,7 @@ Name
 Outline
 Vision 2025: A Country Enriched
 A national economic development program, with targets of (i) per-capita income to $5,000 per year,
-(ii) creation of one million new jobs, (iii) increase of foreign direct investment (FDI) to $5 billion per year, and
+(ii) creation of one million new jobs, (iii) increase of foreign direct investment (FDI) to $5 billion per year, and
 (iv) double of export values to $20 billion per year.
 1) Strengthening the macroeconomic framework.
 2) Strengthening the growth framework (empower the private sector).
@@ -27398,7 +27398,7 @@ B$200,000. A medium-sized firm is defined as having
 <!-- Page 226 -->
 202 Asia Small and Medium-Sized Enterprise Monitor 2025
 to less than B$3 million, annual revenue between
-B$1 million and less than B$5 million, and financing
+B$1 million and less than B$5 million, and financing
 size exceeding B$200,000.
 The latest data on MSMEs are up to 2022. Updated
 figures for 2023 and 2024 are expected to be released
@@ -27409,7 +27409,7 @@ As of end-2022, there were 6,134 MSMEs in Brunei
 Darussalam, up by 1.9% from 2021. Of these, 42% were
 microenterprises with 58% small and medium-sized
 enterprises (SMEs), collectively accounting for 93.4%
-of all registered firms (Table 14.2 and Figure  14.1).
+of all registered firms (Table 14.2 and Figure  14.1).
 The majority of MSMEs were in services, with 35.1%
 in wholesale and retail trade and 37.1% in other
 services, including accommodation and food services.
@@ -27540,7 +27540,7 @@ growth strategies and underutilization of debt
 <!-- Page 227 -->
 Brunei Darussalam 203
 financing, leaving businesses ill-equipped to navigate
-economic volatility.
+economic volatility.
 In addition, the small domestic market and heavy
 reliance on imports expose MSMEs to external price
 shocks and supply chain disruptions, which can
@@ -27581,7 +27581,7 @@ Since its establishment in 2017, SME Bank has been
 the country’s dedicated financial institution for
 MSME financing. As of the end of 2024, SME Bank
 reported B$16.0 million in MSME loans outstanding,
-with B$1.1 million in micro loans and B$14.9 million in
+with B$1.1 million in micro loans and B$14.9 million in
 SME loans. This was 1.4% lower in MSME loan volume
 compared to 2023 (Table 14.3 and Figure 14.3A).
 MSME lending remains marginal, accounting for just
@@ -27636,7 +27636,7 @@ and the Green Economy Framework, promoting
 green MSMEs through energy efficiency, circular
 economy practices, and sustainability-focused
 platforms. Gender inclusion is supported through
-programs such as AWE.
+programs such as AWE.
 The Economic Blueprint of Brunei Darussalam (2020)
 is the guiding framework for sustainable economic
 growth, set for achieving the Wawasan Brunei
@@ -27810,7 +27810,7 @@ capacity-building
 program
 tailored
 for women entrepreneurs across various sectors.
-As  of February 2025, the program graduated over
+As  of February 2025, the program graduated over
 149 ASEAN Centre for Energy. Brunei Darussalam - ASEAN Climate Change and Energy Project. https://accept.aseanenergy.org/country/
 brunei-darussalam/. Published 2023.
 150 International Monetary Fund. Brunei Darussalam: Selected Issues; IMF Country Report No. 23/347. https://www.elibrary.imf.org/
@@ -27821,7 +27821,7 @@ org/tackling-climate-change-in-brunei-some-suggested-recommendations/.
 
 <!-- Page 230 -->
 206 Asia Small and Medium-Sized Enterprise Monitor 2025
-92 women-owned businesses, with 12 securing seed
+92 women-owned businesses, with 12 securing seed
 funding totaling $36,000. Another notable initiative is
 the IDEAS project launched in June 2024 under the
 ASEAN-Republic of Korea Cooperation framework.152
@@ -28636,12 +28636,12 @@ chains. The framework promotes inclusive and
 sustainable trade through digital transformation,
 green certification, and regional integration.
 Cambodia categorizes MSMEs in five sectors:
-(i) manufacturing; (ii) agriculture, forestry, and fishing;
+(i) manufacturing; (ii) agriculture, forestry, and fishing;
 (iii) wholesale and retail trade; (iv) other services; and
 (v) other activities. MSMEs are defined using two
 criteria—number of employees and assets excluding
 land (Office of the Council of Ministers, 2021)
-(Table 15.1).
+(Table 15.1).
 The lack of updated data on MSMEs beyond the 2014
 Cambodia Inter-Censal Economic Survey makes
 it difficult for accurate analysis. There is also a lack
@@ -29815,7 +29815,7 @@ trust.
 Green MSMEs and climate action:
 Cambodia Green Economy and Finance Framework (2024–2030)
 (Led by the Ministry of Economy and Finance, particularly the
-New Economy Department)
+New Economy Department)
 1) Promote low-carbon agriculture, energy efficiency, and sustainable forest and
 land management.
 2) Mobilize public and private finance for green MSME development.
@@ -30350,7 +30350,7 @@ easing access to finance for underserved segments.
 
 <!-- Page 251 -->
 Indonesia 227
-They  also affirm KUR’s continued relevance in
+They  also affirm KUR’s continued relevance in
 promoting financial inclusion, though the declining
 number of beneficiaries recently suggests a need for
 better outreach and support strategies to maintain its
@@ -30517,7 +30517,7 @@ resources through training and capacity-building
 programs; (ii) increasing access to finance by expanding
 credit schemes and financial instruments tailored to
 MSMEs; (iii) boosting productivity through innovation
-and technology adoption; (iv) strengthening business
+and technology adoption; (iv) strengthening business
 capacity via infrastructure, market access, and
 institutional support; and (v) protecting MSME and
 cooperative businesses through regulatory safeguards
@@ -30533,7 +30533,7 @@ with the Payment System Digitalization Blueprint
 2025. It promotes integration, interoperability,
 and interconnectedness across payment systems,
 including BI-FAST and QRIS, which serves over
-14  million merchants—98% of which are MSMEs.168
+14  million merchants—98% of which are MSMEs.168
 The digitalization efforts are part of a broader
 National Movement for BBI, which includes MSMEs,
 digital marketing, and business matching with global
@@ -30643,7 +30643,7 @@ Indonesia program, which curates MSME products
 and facilitates their entry into e-catalogues and
 digital marketplaces. The use of QRIS simplifies
 transactions and increases digital use among MSMEs,
-targeting 12  million merchants, 98% of which are
+targeting 12  million merchants, 98% of which are
 MSMEs.173 Karya Kreatif Indonesia events showcase
 MSME products in fashion, food, crafts, and coffee,
 and include business matching and export readiness
@@ -30684,7 +30684,7 @@ of collateral, such as land titling and intellectual
 property certification; (iii) developing financial
 distribution channels and intermediary facilities,
 including digital financial services and value chain
-financing; (iv)  expansion of government financial
+financing; (iv)  expansion of government financial
 services, notably KUR and non-cash subsidies; and
 (v) customer protection to ensure fair treatment and
 transparency in financial transactions.
@@ -30710,7 +30710,7 @@ and aligns with Indonesia’s goal of achieving 90%
 financial inclusion by 2024.
 174
 Bank Indonesia. Karya Kreatif Indonesia 2023: Kebaruan dan Inovasi Kunci Kebangkitan UMKM. Published July 27, 2023. Accessed
-26 June 2025. https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp 2520123.aspx.
+26 June 2025. https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp 2520123.aspx.
 175
 Coordinating Ministry for Economic Affairs, Republic of Indonesia. Increasing Financial Inclusion for MSMEs through the Utilization of
 Digital Technology: PROMISE II Impact Program. https://ekon.go.id/publikasi/detail/5000/increasing-financial-inclusion-for-msmesthrough-the-utilization-of-digital-technology-the-government-launches-the-promise-ii-impact-program.
@@ -30727,15 +30727,15 @@ Medium
 Net assets (land and building excluded)
 Less than Rp1 billion
 Rp1 billion up to a maximum
-of Rp5 billion
+of Rp5 billion
 Rp5 billion up to a maximum
-of Rp10 billion
+of Rp10 billion
 Total annual sales value
 Less than Rp2 billion
 Rp2 billion up to a maximum
-of Rp15 billion
+of Rp15 billion
 Rp15 billion up to a maximum
-of Rp50 billion
+of Rp50 billion
 Note: MSME should be a productive entity owned by individual or individual business unit that excludes the subsidiary firm or branch office that is directly or
 indirectly owned and/or controlled by or part of larger firm. Foreign owned and/or invested firms are not regarded as MSMEs regardless of filling the abovementioned criteria.
 B. Definition by Statistics Office
@@ -31441,7 +31441,7 @@ services and value chain financing).
 4) Government financial services (including KUR and non-cash subsidy and
 payment).
 5) Customer protection.
-PROMISE II Impact Program (Promoting Micro and Small Enterprises
+PROMISE II Impact Program (Promoting Micro and Small Enterprises
 through Entrepreneurs’ Access to Financial Services)
 1) Enhancing MSME productivity through digital tools.
 2) Supporting digital adoption by regional and rural banks.
@@ -31798,7 +31798,7 @@ on the previous plan and focuses on seven pillars:
 (iii) productivity and innovation, (iv) business
 development, (v) market access, (vi) an enabling
 business environment, and (vii) fiscal incentives.
-It prioritizes microenterprises (over 94% of firms) and
+It prioritizes microenterprises (over 94% of firms) and
 uses initiatives such as business incubation centers,
 venture capital, matching grants for technology
 upgrades, and simplified registration processes.
@@ -32763,7 +32763,7 @@ monetary policy to remain accommodative. In 2025, growth is expected to moderate
 external uncertainties, including slower growth among major trading partners and rising trade tensions.
 Nonetheless, domestic demand should remain resilient, supported by wage hikes and minimum wage
 increases, although rationalized subsidies and tax reform may temper household spending.
-In 2024, micro, small, and medium-sized enterprises (MSMEs) declined by 1.4% in number to 1.1 billion,
+In 2024, micro, small, and medium-sized enterprises (MSMEs) declined by 1.4% in number to 1.1 billion,
 still comprising 96.1% of all firms, with services remaining dominant. Despite the absence of updated
 employment and output data, MSMEs continued to contribute significantly to GDP and job creation.
 Trade rebounded, with total exports and imports rising by 10.2% in 2024. Financial access improved,
@@ -32815,7 +32815,7 @@ the same. However, small enterprises are defined
 as having turnover between RM300,000 and less
 than RM3 million or employing five to 29 workers,
 and medium-sized enterprises have turnover from
-RM3  million to less than RM20 million or employ
+RM3  million to less than RM20 million or employ
 30 to 75 employees (Table 18.1). These definitions
 are critical for determining eligibility for government
 support and financial assistance.
@@ -32828,7 +32828,7 @@ as the Jabatan Perangkaan Malaysia portal. Based
 on these statistics, the number of MSMEs declined
 by 4.3% in 2022, 6.1% in 2023 and 1.4% in 2024, but
 still accounted for 96.1% of the total enterprises.
-(Table 18.2 and Figure 18.1A).
+(Table 18.2 and Figure 18.1A).
 MSMEs continued to be predominantly concentrated
 in services, rising from 83.9% in 2023 to 84.4% in
 2024.180 Other sectors include construction (8.7%);
@@ -33034,7 +33034,7 @@ CGC approved RM4.0 billion in loan guarantees
 and disbursed RM2.5 billion, reflecting its success in
 bridging financing gaps. During the year, 6,571 MSMEs
 received guarantees for a cumulative 538,873 MSMEs
-supported since CGC’s inception (Figure 18.3). CGC
+supported since CGC’s inception (Figure 18.3). CGC
 also issued 5,112 new portfolio guarantees under
 letters of guarantee, further enhancing MSME
 financial inclusion.
@@ -33144,7 +33144,7 @@ capitalization reaching RM2.0 trillion—up by 16.1%
 from the previous year. Trading value was RM760.4
 billion with 628.8 million shares traded. The board
 hosted 791 listed companies, with 11 IPOs and
-5  delisted, indicating healthy market dynamics and
+5  delisted, indicating healthy market dynamics and
 continued investor interest.
 Overall, 2024 data reflect a maturing capital market
 ecosystem, with the ACE market continuing to thrive
@@ -33429,7 +33429,7 @@ programmes1/2015-12-21-09-53-14/inclusive-sme-ecosystem-i-see.
 191
 Department of Statistics Malaysia. Statistics on Women Empowerment in Selected Domains, Malaysia, 2021. http://www.statistics.
 gov.my/portal-main/release-content/statistics-on-women-empowerment-in-selected-domains-malaysia-2021. Published
-17 November 2021.
+17 November 2021.
 
 <!-- Page 275 -->
 Malaysia 251
@@ -33550,31 +33550,31 @@ Small
 Medium
 Manufacturing
 Annual sales turnover
-Less than RM300,000
-From RM300,000 to less than
+Less than RM300,000
+From RM300,000 to less than
 RM15 million
-From RM15 million to not
-exceeding RM50 million
+From RM15 million to not
+exceeding RM50 million
 Number of full-time
 employees
-Fewer than 5 employees
-From 5 to 74 employees
-From 75 to not exceeding
-200 employees
+Fewer than 5 employees
+From 5 to 74 employees
+From 75 to not exceeding
+200 employees
 Services and other
 sectors
 Annual sales turnover
-Less than RM300,000
-From RM300,000 to less than
+Less than RM300,000
+From RM300,000 to less than
 RM3 million
-From RM3 million to not
+From RM3 million to not
 exceeding RM20 million
 Number of full-time
 employees
-Fewer than 5 employees
-From 5 to 29 employees
-From 30 to not
-exceeding 75 employees
+Fewer than 5 employees
+From 5 to 29 employees
+From 30 to not
+exceeding 75 employees
 MSME = micro, small, and medium-sized enterprise.
 Note: MSME definition has been effective since 1 January 2014.
 Source: ADB Asia SME Monitor 2025 database. Data from SME Corporation Malaysia.
@@ -34292,7 +34292,7 @@ Source: ADB Asia SME Monitor 2025 database. Data from Bank Negara Malaysia, Cred
 256 Asia Small and Medium-Sized Enterprise Monitor 2025
 Table 18.4: Policies and Regulations
 Benchmark Regulation
-Small and Medium Enterprises Corporation Malaysia Act 1995
+Small and Medium Enterprises Corporation Malaysia Act 1995
 Focal Government Authorities for MSMEs
 Ministry of Entrepreneur and Cooperatives Development (MECD)
 National Entrepreneur and MSME Development Council (NESDC)
@@ -34704,7 +34704,7 @@ accounted for just 3.9% of total bank loans and 2.1% of
 GDP, given the persistent structural barriers to credit
 access (Table 19.3 and Figure 19.3A).
 The number of MSME loan borrowers increased
-to 1.7  million, suggesting a broader reach of credit
+to 1.7  million, suggesting a broader reach of credit
 services. MSME NPLs grew to ₱52.3 billion in 2024,
 or 9.6% of total MSME loans. This underscores the
 continued risk associated with MSME lending.
@@ -34801,7 +34801,7 @@ limited. Addressing structural challenges—such as
 risk-based lending,201 collateral requirements, and
 regional disparities—will be critical to unlocking
 the full potential of MSMEs in driving inclusive
-economic growth.
+economic growth.
 Public credit guarantees continue to play a vital role in
 enhancing MSME access to formal credit by mitigating
 lender risk and improving borrower creditworthiness.
@@ -34874,10 +34874,10 @@ PhilGuarantee.
 terms, underscores the need for continued monitoring
 of credit quality. Notably, 100% of MSME loans were
 guaranteed, indicating strong alignment between
-guarantee programs and MSME credit portfolios.
+guarantee programs and MSME credit portfolios.
 As of the end of 2024, the SME Board under the
 Philippine Stock Exchange had a market capitalization
-of ₱25.0 billion, a slight 0.4% contraction from ₱25.1
+of ₱25.0 billion, a slight 0.4% contraction from ₱25.1
 billion in 2023 (Figure 19.5). Despite this marginal
 decline, the number of listed companies increased
 from 10 to 11. The new IPO nonetheless showed
@@ -35011,7 +35011,7 @@ One Town, One Product Philippines Act (R.A. No.
 11960 of 2023) supports local entrepreneurship by
 promoting regionally produced goods and services.
 Sector-specific legislation, such as the Philippine
-Creative Industries Development Act (R.A. No. 11904
+Creative Industries Development Act (R.A. No. 11904
 of 2022) and the Philippine Innovation Act (R.A.
 No. 11293 of 2019), fosters innovation and creative
 enterprise
@@ -35243,7 +35243,7 @@ to train 2,000 women and promote 10 genderresponsive policies by 2028. The SEC a
 through the Gender and Development Awards, which
 recognize women’s leadership in corporate governance
 and sustainability, reinforcing the broader agenda of
-gender equality and inclusive economic growth.
+gender equality and inclusive economic growth.
 International trade of MSMEs
 The Philippines uses a multi-pronged strategy to
 enhance MSMEs’ global competitiveness and integrate
@@ -36119,7 +36119,7 @@ landscape.
 Singapore SMEs are defined as companies registered
 and operating locally, with annual sales turnover of
 less than S$100 million or employing fewer than
-200 workers (Table 20.1). There is no microenterprise
+200 workers (Table 20.1). There is no microenterprise
 category.
 At the end of 2024, There were 356,100 firms in
 Singapore, of which 354,600 were SMEs, or 99.6%
@@ -36730,7 +36730,7 @@ notes. This change promotes faster and more secure
 digital trade.
 Finally, the Personal Data Protection Act was amended
 in 2022 to increase the financial penalty cap from
-S$1 million to 10% of an organization’s annual turnover,
+S$1 million to 10% of an organization’s annual turnover,
 if over S$10 million. The Personal Data Protection
 Commission was also granted authority to accept
 voluntary work, which encourages organizations to
@@ -37502,7 +37502,7 @@ MSMEs grew marginally in number, rising slightly to
 in the economy, accounting for 99.5% of all registered
 enterprises. This continuing high share underscores
 their structural importance, even as growth momentum
-remains limited (Table 21.2 and Figure 20.1A).
+remains limited (Table 21.2 and Figure 20.1A).
 By sector, MSMEs in 2024 remained concentrated
 in commerce and services (Figure 21.1B). Wholesale
 and retail trade accounted for 41.7%, followed closely
@@ -37807,7 +37807,7 @@ insufficient collateral and documentation, while rising
 operational costs and limited use of new technologies
 further undermine competitiveness. Despite these
 constraints, however, the current environment also
-offers opportunities to transform.
+offers opportunities to transform.
 With appropriate policy support, MSMEs can use
 these issues to press for further innovation, adopt
 sustainable practices, and explore new market
@@ -39157,7 +39157,7 @@ sustainable economic future.
 MSME Development
 In 2023, MSMEs included 757,788 enterprises,
 or 97.3% of all businesses. They employed
-over 5.8  million workers, or 37.1% of the total.
+over 5.8  million workers, or 37.1% of the total.
 Financially, MSMEs showed resilience, raising
 total capital by 8.8% and increasing long-term
 investments.
@@ -39185,7 +39185,7 @@ MSME landscape has grown significantly, with the
 number of MSMEs reaching 757,788, up by 6% over
 2022. MSMEs accounted for 97.3% of all enterprises,
 underscoring their critical role in the economy
-(Table  22.2 and Figure 22.1A). Wholesale and retail
+(Table  22.2 and Figure 22.1A). Wholesale and retail
 trade continue to dominate, comprising 39.0%
 of MSMEs, followed by other services including
 accommodation and food services at 22.4%,
@@ -39356,7 +39356,7 @@ and integration into global trade. MSME imports were
 valued at $39.9 billion, or 12.2% of total imports.
 However, MSME imports declined by 8.6% on
 reduced global demand and supply chain adjustments
-(Figure  22.3). These underscore both the growing
+(Figure  22.3). These underscore both the growing
 importance of MSMEs in the country’s trade and
 the need for continued support in internationalizing
 MSME products and the skills needed to maintain
@@ -39455,7 +39455,7 @@ microfinance institutions (MFIs), leasing companies,
 and People’s Credit Funds—are crucial to bridging
 this gap. NBFIs continue to grow in scale and
 outreach, offering alternative financing channels to
-underserved MSMEs.
+underserved MSMEs.
 At the end of 2024, NBFIs included 4 MFIs, 26 finance
 companies, and 1,176 People’s Credit Funds. These
 institutions complement the formal banking sector
@@ -39465,7 +39465,7 @@ The government’s integrated financing strategy
 aims to harness the potential of NBFIs—including
 leasing companies, insurance providers, pawnshops,
 and guarantee firms—to meet the diverse needs
-of MSMEs.
+of MSMEs.
 While detailed data on financing volumes, growth
 rates, and nonperforming financing (NPF) for 2024
 were unavailable as of August 2025, their continued
@@ -39632,7 +39632,7 @@ contribute over 25% of GDP and the digital economy
 around 20%. Innovation and production are central,
 with total factor productivity expected to contribute
 45% to growth and labor productivity increasing by
-6.5% annually.
+6.5% annually.
 For MSMEs, the plan integrates several measures.
 It promotes a more dynamic business environment
 by simplifying administrative procedures, improving
@@ -39671,7 +39671,7 @@ Viet Nam’s strategy to become a digitally advanced
 economy by 2030, with MSMEs playing a pivotal role.
 In addition, the United Nations Program for Gender
 Equality and Empowerment of Women (UN Women)
-has launched cybersecurity workshops in Ha  Noi
+has launched cybersecurity workshops in Ha  Noi
 to enhance digital safety and privacy awareness
 among women entrepreneurs. These workshops
 should help women-led MSMEs better navigate the
@@ -41022,10 +41022,10 @@ The plan includes simplified licensing, tailored
 loan facilities, and training in digital tools such as
 bookkeeping software and social media marketing.
 Further supporting MSME financing, the Access
-to  Business Funding Act, passed in March 2025,
+to  Business Funding Act, passed in March 2025,
 introduces three alternative capital-raising mechanisms:
 (i) small offers allowing private companies to issue
-limited shares without a prospectus, (ii)  equity
+limited shares without a prospectus, (ii)  equity
 crowdfunding, and (iii) peer-to-peer lending. An
 implementation taskforce is preparing for the launch
 of the small offers regime by the end of 2025, with
@@ -41033,7 +41033,7 @@ the other mechanisms to follow. Additionally, the
 RBF Innovation Hub, developed in partnership
 with UNCDF and Creative HQ, will pilot FinTech
 solutions to help MSMEs access finance, markets,
-and information.
+and information.
 The National Digital Strategy, launched in April 2025,
 complements these efforts by outlining a roadmap
 for digitizing public services, boosting e-commerce
@@ -41162,7 +41162,7 @@ to cross-border commerce. While direct export
 facilitation programs for MSMEs remain limited,
 these foundational initiatives are paving the way for
 greater international market participation and supply
-chain integration.
+chain integration.
 MSME financing and
 financial inclusion strategies
 The Fiji National Financial Inclusion Strategy (NFIS)
@@ -41181,7 +41181,7 @@ and affordable access to a broad range of formal
 financial products and services.
 The NFIS 2022–2030 is structured around four
 thematic pillars: (i) inclusive finance, (ii) digital financial
-services, (iii) MSME finance, and (iv)  consumer
+services, (iii) MSME finance, and (iv)  consumer
 protection and financial capability. These pillars will
 change the focus from merely increasing access to
 financial services to enhancing their usage, quality, and
@@ -42029,7 +42029,7 @@ informally, especially in rural areas. They contribute
 significantly to job creation and household income,
 contributing an estimated 6.3% to GDP in 2020,
 though gross value added (GVA) data by firm size
-is limited.
+is limited.
 The SMEC study said that in 2024, 27.6% of MSMEs
 were in “other services” including hospitality
 and security, followed by construction (20.2%),
@@ -42047,7 +42047,7 @@ in
 manufacturing, with some 72.0% split among
 transportation and communications, construction,
 wholesale and retail trade, and other services
-(Table  24.2). Women and youth are particularly
+(Table  24.2). Women and youth are particularly
 active in informal enterprises. More detailed data are
 expected from the survey expected to start in 2025.
 Overall GVA figures for 2022 show that mining and
@@ -42101,7 +42101,7 @@ bank credit increased moderately year on year, so the
 MSME average estimates may not give a complete
 picture. Total bank loans rose from K21.7 billion in
 2022 to K22.2 billion in 2023, up by 2.2%, and again
-to K23.3  billion in 2024, up a further 5.1%. Gross
+to K23.3  billion in 2024, up a further 5.1%. Gross
 nonperforming loan ratios improved from 5.7% in
 2022 to 4.8% in 2023 and 3.9% in 2024. The average
 lending rate was 8.4% in 2024, relatively consistent
@@ -42162,7 +42162,7 @@ Source: ADB Asia SME Monitor 2025 database. Data from Bank of
 PNG.
 Lending remains concentrated among a small number
 of banks and development finance, with limited
-rural outreach.
+rural outreach.
 The NDB received an additional K80 million grant in
 September 2023 to continue to provide concessional
 loans to MSMEs at a low 4% interest rate, which it had
@@ -42227,10 +42227,10 @@ A new credit guarantee model for MSME loans
 began in April 2024. Thus far, the program has
 performed well. In its first 8 months, 16 businesses
 were supported, with K2.1 million guaranteed at the
-end-2024. A further 34 businesses had loans worth
-K5.4 million disbursed in the 5 months to May 2025.
+end-2024. A further 34 businesses had loans worth
+K5.4 million disbursed in the 5 months to May 2025.
 By then, guaranteed loans outstanding reached
-K3.3 million, or about 62% of all MSME credit loans
+K3.3 million, or about 62% of all MSME credit loans
 for the period.
 Nonbank financing grew strongly in 2024, up by a
 robust 47%, primarily due to the finance companies
@@ -42245,7 +42245,7 @@ available. Traditionally, finance companies support
 transport, building and construction, along wth rental
 and business services. Microfinance institutions
 financed 21,299 clients in 2024, expanding their loan
-portfolio from K195.6 million in 2023 to K229.6 million
+portfolio from K195.6 million in 2023 to K229.6 million
 in 2024. Credit Unions also reported growth from
 K655.7 million in 2023 to K711.1 million in 2024.
 The digital transformation gained momentum in
@@ -42278,7 +42278,7 @@ growth. The total number of trades in 2024 was 25.7
 million valued at K211 million.250
 Policies and Regulations
 MSME Policy 2022 set several numeric targets—
-(i)  generate 50,000 MSMEs, (ii) create an
+(i)  generate 50,000 MSMEs, (ii) create an
 additional 500,000 formal MSME jobs, (iii) increase
 local ownership to at least 50% of the economy,
 and (iv) boost MSME’s contribution of GDP to
@@ -43276,7 +43276,7 @@ lives of citizens.
 3) Place at least 50% of the PNG’s economy under the control and ownership of its citizens.
 4) MSMEs to account for 20% of PNGs GDP.
 Third National Financial Inclusion Strategy 2023–2027
-(April 2023)
+(April 2023)
 1) Building financial competency through financial literacy and education.
 2) Strengthening an enabling policy and regulatory environment conducive for innovation and
 promoting the growth of inclusive green finance.
@@ -43688,7 +43688,7 @@ MSME = micro, small, and medium-sized enterprise.
 Source: ADB Asia SME Monitor 2025 database. Data from Samoa
 Business Hub.
 DBS approved 315 loans with a total value of
-ST8.3 million during FY2024, compared to 558 loans
+ST8.3 million during FY2024, compared to 558 loans
 valued at ST15 million in FY2023.254 The 44% drop was
 due to liquidity constraints, but all new lending went to
 MSMEs. Industry (manufacturing) accounted for 34%
@@ -43806,7 +43806,7 @@ hubs for start-ups.
 There is no international stock exchange in Samoa.
 The central bank regulates a limited Unit Trust
 of Samoa domestic market, established in 2010.
-No figures are available.
+No figures are available.
 CBS launched the Samoa Automated Transfer System
 in 2023 as part of the National Payment System. The
 E-Commerce Policy 2022–2027 is addressing gaps
@@ -43831,12 +43831,12 @@ achieve its vision of “Fostering social harmony, safety
 and freedom for all.” These include (i) improved
 social development, (ii) a diversified and sustainable
 economy, (iii) security and trusted governance,
-(iv)  secured environment and climate change, and
-(v) better public works and infrastructure.
+(iv)  secured environment and climate change, and
+(v) better public works and infrastructure.
 The National MSME Strategy 2020 covers a wide
 range of steps that can help MSMEs progress
 and support economic growth. These include
-(i) developing supportive institutional and regulatory
+(i) developing supportive institutional and regulatory
 frameworks; (ii) providing appropriate business advice
 and support; (iii) accessing finance, financial services,
 and investment; (iv) suppling enabling infrastructure,
@@ -44876,7 +44876,7 @@ Based on the MSME Strategy launched on 28
 November 2016, MSMEs in Solomon Islands are
 defined using three criteria:
 (i) their net capital investment is not exceeding
-SI$7.5  million; (ii) annual turnover is not exceeding
+SI$7.5  million; (ii) annual turnover is not exceeding
 SI$50 million; and (iii) there are up to 50 employees
 (Table 26.1).
 According to the National Statistics Office, the
@@ -44936,14 +44936,14 @@ By sector, 79.2% were in wholesale and retail trade,
 6.4% in manufacturing, and 8.8% in other services
 (hospitality). By region, 32.7% of formal business
 workers are from the capital and 67.3% from
-the provinces.
+the provinces.
 The Private Sector Mapping and Analysis Report,
 published in March 2023, found that MSMEs in
 Solomon Islands accounted for 22% of all household
 income and 28% of employment income. Also, about
 19% of households nationwide are involved in MSMEs.
 In the capital Honiara, about 33% are involved
-with MSMEs.
+with MSMEs.
 MSMEs in Honiara and Rennell-Bellona primarily
 work in handicrafts, including food processing.
 These make up 84% and 54% of total household
@@ -45004,7 +45004,7 @@ Access to finance remains one of the most significant
 challenges facing MSMEs. The Central Bank of
 Solomon Islands (CBSI) reports limited MSME credit,
 despite the presence of concessional and governmentbacked financing schemes.
-Total bank credit to the private sector was SI$2.9 billion
+Total bank credit to the private sector was SI$2.9 billion
 in 2024, or equal to 18.9% of GDP. While there is no
 breakdown of MSME credit calculated by the central
 bank, access to MSME credit is a key plank of its
@@ -45390,7 +45390,7 @@ interventions in selected agriculture value chains and
 associated trade and export promotion activities.
 MSMEs are a vital part of the export supply chain,
 but specific data on their direct export contribution
-is lacking.265
+is lacking.265
 MSME financing and
 financial inclusion strategy
 To improve access to finance, the National Financial
@@ -45778,7 +45778,7 @@ GDP = gross domestic product; MSME = micro, small, and medium-sized enterprise.
 *** Data refer to the overall number of formal business establishments, including MSMEs.
 **** Other services include hospitality services.
 Source: ADB Asia SME Monitor 2025 database. Data from 2024 Solomon Islands National Economic Establishment Census - Preliminary Findings as of
-7 May 2025.
+7 May 2025.
 
 <!-- Page 377 -->
 Solomon Islands 353
@@ -46213,7 +46213,7 @@ analyzing MSMEs.
 Data from the Labor Force Survey in 2023—based
 on overall industry distribution rather than MSMEspecific sampling—indicates that there were 8,371
 MSMEs in 2023 and estimated 8,162 in 2024
-(Table 27.2). Distribution by sector shows that 39.4%
+(Table 27.2). Distribution by sector shows that 39.4%
 operate within “other services,” followed by 15.0% in
 manufacturing and 12.9% in agriculture, forestry, and
 fisheries.269 These figures highlight the diverse nature
@@ -46252,7 +46252,7 @@ by 9.2%, a positive trend for businesses accessing
 finance (Table 27.3 and Figure 27.1A). However, banks
 also face credit quality issues, with nonperforming
 loans (NPLs) totaling T$63.8 million, or a high 27.1%
-NPL ratio.
+NPL ratio.
 It is important to note that this figure may be
 overstated, as the central bank uses private credit as
 a proxy due to the absence of standardized MSME
@@ -46409,7 +46409,7 @@ better prepared and sustainable, aligning economic
 growth with environmental responsibility.
 For entrepreneurs starting out, the TDB Business
 Development Service offers hands-on support.271
-It  includes free person-to-person advice, helps
+It  includes free person-to-person advice, helps
 business planning, financial record keeping, and
 training on marketing and bookkeeping. These services
 are designed to build confidence and skills among new
@@ -46422,7 +46422,7 @@ business planning support, financial advice, and even
 avail of small grants. The program also subsidizes
 professional services to make them more affordable,
 helping businesses overcome common barriers
-to growth.
+to growth.
 Thus, MSME support in Tonga involves multiple
 stakeholders, including MTED, TDB, the Tonga
 Chamber of Commerce, donor agencies, and
@@ -46471,7 +46471,7 @@ Communications Corporation and Digicel platforms,
 but interoperability and functionality remain limited.
 MTED online business registry and licensing tools
 are underutilized, and awareness among MSMEs
-remains low.
+remains low.
 Key recommendations from the Pacific Private Sector
 Development Initiative and regional stakeholders
 include investing in digital training hubs, enhancing
@@ -47298,7 +47298,7 @@ affecting MSME development. Each presents three review dimensions with 14-16 sub
 dimensions include (i) MSME development (scale of MSMEs, employment, business productivity, market access,
 technology and innovation, and networking and support); (ii) access to finance (bank credit, public financing
 and guarantees, nonbank financing, digital financial services, capital markets, and financial infrastructure); and
-(iii) policies and regulations (MSME development and financial inclusion). ASM 2025 analyzes these dimensions
+(iii) policies and regulations (MSME development and financial inclusion). ASM 2025 analyzes these dimensions
 focusing on progress made from the previous report based on data collected from DMC partner institutions using
 ASM Standardized Data Request Forms.
 BACKGROUND NOTES
@@ -47332,8 +47332,8 @@ Association of Southeast Asian Nations (ASEAN).
 The Technical Chapter designs and tests a new composite index—the Small and Medium-Sized Enterprise
 Development Index (SME-DI)—to numerically measure factors affecting MSME development using probabilistic
 principal component analysis (P-PCA) based on country data. Technical chapters were also published in
-ASM 2020 and ASM 2021 as pilot exercises. The SME-DI was applied to the regional analysis in Volume I of
-ASM 2022, and further developed in ASM 2024, including a pilot design of country SME-DI using granular firm
+ASM 2020 and ASM 2021 as pilot exercises. The SME-DI was applied to the regional analysis in Volume I of
+ASM 2022, and further developed in ASM 2024, including a pilot design of country SME-DI using granular firm
 level data in Thailand.
 Data Processing
 To collect reliable and accurate data with periodic updates, ADB first built strategic partnerships with key

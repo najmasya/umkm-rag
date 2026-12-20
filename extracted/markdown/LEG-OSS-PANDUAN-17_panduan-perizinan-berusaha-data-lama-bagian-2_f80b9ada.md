@@ -20,23 +20,23 @@ extracted_at: "2026-11-21 11:29:00"
 # LEG-OSS-PANDUAN-17 panduan-perizinan-berusaha-data-lama-bagian-2 f80b9ada
 
 <!-- Page 1 -->
-Pengajuan Perizinan Berusaha ​
-(pada masa transisi)​
+Pengajuan Perizinan Berusaha 
+(pada masa transisi)
 Implementasi PP Nomor 28 Tahun 2025
 
 Informasi :
 Panduan ini untuk pelaku usaha yang telah memiliki kondisi berikut :
-●​ Memiliki Persyaratan Dasar Tata Ruang yang telah terbit, namun belum
+● Memiliki Persyaratan Dasar Tata Ruang yang telah terbit, namun belum
 melakukan pemenuhan Persyaratan Perizinan Berusaha.
-●​ Memiliki Persyaratan Dasar Tata Ruang Terbit, tapi Data perlu Perbaikan
+● Memiliki Persyaratan Dasar Tata Ruang Terbit, tapi Data perlu Perbaikan
 Persyaratan
-●​ Memiliki Persyaratan Dasar Tata Ruang Terbit, Data permohonan Status Lain
+● Memiliki Persyaratan Dasar Tata Ruang Terbit, Data permohonan Status Lain
 (misal : menunggu pembayaran PNBP Status lebih dari 7 hari kerja)
-●​ Memiliki Persyaratan Dasar Tata Ruang Terbit, tapi tidak ada permohonan
+● Memiliki Persyaratan Dasar Tata Ruang Terbit, tapi tidak ada permohonan
 fasilitas yang sedang berproses
 
 1. Pastikan Anda telah memiliki hak akses
-●​ Hak akses berupa username dan password yang dikirimkan ke e-mail yang
+● Hak akses berupa username dan password yang dikirimkan ke e-mail yang
 dicantumkan pada saat pendaftaran
 
 <!-- Page 2 -->
@@ -53,29 +53,29 @@ Pengajuan Kegiatan Usaha
 5. Pilih Menu Perizinan Berusaha, pilih Kelola Usaha, lalu pilih Kegiatan Usaha
 
 6. Sistem akan menampilkan Data Kegiatan Usaha
-●​ Jika sebelumnya pelaku usaha telah mempunyai kegiatan usaha yang
+● Jika sebelumnya pelaku usaha telah mempunyai kegiatan usaha yang
 sedang berjalan atau Terbit, pilih Detail Perizinan untuk melihat pelacakan
 status perizinan berusaha.
 
 <!-- Page 5 -->
-●​ Sistem akan menampilkan informasi terkait Konfirmasi Penyesuaian Data
-●​ Pilih Ya, Sesuaikan Data untuk melanjutkan
+● Sistem akan menampilkan informasi terkait Konfirmasi Penyesuaian Data
+● Pilih Ya, Sesuaikan Data untuk melanjutkan
 
-●​ Jika pilih Tidak, Lihat Data Saja maka pelaku usaha hanya dapat melihat
+● Jika pilih Tidak, Lihat Data Saja maka pelaku usaha hanya dapat melihat
 datanya saja, tidak dapat melakukan penyesuaian data, dan bisa unduh
 cetakan-cetakan yang tersedia
 
 <!-- Page 6 -->
-●​ Jika kegiatan usaha yang pelaku usaha terdapat Permohonan Fasilitas
+● Jika kegiatan usaha yang pelaku usaha terdapat Permohonan Fasilitas
 yang sedang diproses, maka sistem akan menampilkan pemberitahuan
 Data tidak dapat dilakukan penyesuaian dan dapat menghubungi
 Contact Center OSS untuk informasi lebih lanjut
 
 <!-- Page 7 -->
 7. Periksa status Persyaratan Dasar Tata Ruang secara berkala
-●​ Setelah KKPR Terbit, pilih tab Perizinan Berusaha untuk melanjutkan
+● Setelah KKPR Terbit, pilih tab Perizinan Berusaha untuk melanjutkan
 
-●​ Pilih Lanjut pada Dokumen bagian Perizinan Berusaha
+● Pilih Lanjut pada Dokumen bagian Perizinan Berusaha
 
 <!-- Page 8 -->
 Perizinan Berusaha
@@ -83,87 +83,87 @@ Perizinan Berusaha
 8. Lengkapi Data Usaha
 
 <!-- Page 9 -->
-●​ Periksa kembali Informasi Bidang Usaha
+● Periksa kembali Informasi Bidang Usaha
 
-●​ Periksa kembali informasi dasar Data Usaha
+● Periksa kembali informasi dasar Data Usaha
 
 <!-- Page 10 -->
-●​ Lengkapi Data Investasi, sebagai berikut :
-○​ Periksa kembali Pembelian dan Pematangan Tanah,
+● Lengkapi Data Investasi, sebagai berikut :
+○ Periksa kembali Pembelian dan Pematangan Tanah,
 Mesin/Peralatan Dalam Negeri, Mesin/Peralatan Impor dan Modal
 Kerja 3 Bulan
-○​ Pelaku usaha dapat mengubah Investasi Lain-lain (jika perlu)
-○​ Total Modal Tetap (secara otomatis terakumulasi jumlahnya),
-●​ Pilih Sumber Pembiayaan dengan benar dan sesuai
-●​ Total Nilai Investasi akan secara otomatis terakumulasi jumlahnya
+○ Pelaku usaha dapat mengubah Investasi Lain-lain (jika perlu)
+○ Total Modal Tetap (secara otomatis terakumulasi jumlahnya),
+● Pilih Sumber Pembiayaan dengan benar dan sesuai
+● Total Nilai Investasi akan secara otomatis terakumulasi jumlahnya
 
 <!-- Page 11 -->
-●​ Periksa kembali Data Tenaga Kerja, sebagai berikut :
-○​ Lengkapi Tenaga Kerja Indonesia dengan benar dan sesuai
-○​ Lengkapi Tenaga Kerja Asing
-●​ Pelaku usaha dapat mengubah Tenaga Kerja Disabilitas
-●​ Total Tenaga Kerja Indonesia, Total Tenaga Kerja Asing, Total Tenaga
+● Periksa kembali Data Tenaga Kerja, sebagai berikut :
+○ Lengkapi Tenaga Kerja Indonesia dengan benar dan sesuai
+○ Lengkapi Tenaga Kerja Asing
+● Pelaku usaha dapat mengubah Tenaga Kerja Disabilitas
+● Total Tenaga Kerja Indonesia, Total Tenaga Kerja Asing, Total Tenaga
 Kerja Disabilitas, dan Total Tenaga Kerja Indonesia Disabilitas secara
 otomatis akan terakumulasi jumlahnya
 
 <!-- Page 12 -->
-●​ Periksa kembali Data Produk/Jasa
+● Periksa kembali Data Produk/Jasa
 
 <!-- Page 13 -->
-●​ Periksa kembali isian Data Usaha, Data Investasi, Data Tenaga Kerja, dan
+● Periksa kembali isian Data Usaha, Data Investasi, Data Tenaga Kerja, dan
 Data Produk/Jasa
-●​ Lalu, pilih Selanjutnya
+● Lalu, pilih Selanjutnya
 
 <!-- Page 14 -->
 9. Lengkapi Validasi Risiko
-●​ Sistem akan secara otomatis menampilkan Hasil Risiko Usaha
-●​ Saat melakukan Validasi Risiko, pelaku usaha akan termapping dengan
+● Sistem akan secara otomatis menampilkan Hasil Risiko Usaha
+● Saat melakukan Validasi Risiko, pelaku usaha akan termapping dengan
 risiko, skala, syarat, kewajiban, dan kewenangan yang baru sesuai Lampiran
 1 PP 28
-●​ Lengkapi Parameter Usaha
-●​ Lalu pilih Selanjutnya
+● Lengkapi Parameter Usaha
+● Lalu pilih Selanjutnya
 
 10. Lengkapi Perizinan Lingkungan
-●​ Lengkapi pertanyaan Apakah untuk Kegiatan usaha ini Anda sudah
+● Lengkapi pertanyaan Apakah untuk Kegiatan usaha ini Anda sudah
 memiliki persetujuan lingkungan?
-●​ Jika Belum, pilih Proses untuk melanjutkan (Lanjut Langkah 15)
+● Jika Belum, pilih Proses untuk melanjutkan (Lanjut Langkah 15)
 
 <!-- Page 15 -->
-●​ Jika Sudah memiliki Persetujuan Lingkungan, pelaku usaha tidak perlu
+● Jika Sudah memiliki Persetujuan Lingkungan, pelaku usaha tidak perlu
 melakukan penapisan lingkungan lagi.
-●​ Lalu pilih Proses, untuk melanjutkan
+● Lalu pilih Proses, untuk melanjutkan
 
 Contoh yang digunakan Sudah mempunyai Persetujuan Lingkungan SPPL
 
-●​ Sistem akan menampilkan informasi terkait Proses Permohonan, pilih Ya,
+● Sistem akan menampilkan informasi terkait Proses Permohonan, pilih Ya,
 Lanjut untuk melanjutkan
 
 <!-- Page 16 -->
 15. Periksa status Persyaratan Dasar Lingkungan secara berkala
-●​ Lakukan Proses Penapisan Lingkungan di Amdalnet
-●​ Setelah Persetujuan Lingkungan Terbit, pilih tab Perizinan Berusaha untuk
+● Lakukan Proses Penapisan Lingkungan di Amdalnet
+● Setelah Persetujuan Lingkungan Terbit, pilih tab Perizinan Berusaha untuk
 melanjutkan
 
 <!-- Page 17 -->
-●​ Jika Persetujuan Lingkungan sudah terbit atau Masih Berlaku, pelaku usaha
+● Jika Persetujuan Lingkungan sudah terbit atau Masih Berlaku, pelaku usaha
 dapat langsung pilih tab Perizinan Berusaha
 
-●​ Kemudian, pilih Lanjut pada Dokumen bagian Perizinan Berusaha
+● Kemudian, pilih Lanjut pada Dokumen bagian Perizinan Berusaha
 
 <!-- Page 18 -->
 16. Lengkapi Pernyataan Mandiri
-●​ Baca, Pahami, dan Centang Pernyataan Mandiri lalu pilih Proses
+● Baca, Pahami, dan Centang Pernyataan Mandiri lalu pilih Proses
 
-​
+
 
 <!-- Page 19 -->
 17. Periksa Draf Perizinan Berusaha (NIB)
-●​ Pilih Terbitkan untuk melanjutkan
+● Pilih Terbitkan untuk melanjutkan
 
 20. Nomor Induk Berusaha (NIB) Terbit
-●​ Pelaku Usaha dapat melihat, mengunduh, dan mencetak produk perizinan
+● Pelaku Usaha dapat melihat, mengunduh, dan mencetak produk perizinan
 berusaha tersebut.
-●​ Pelaku Usaha dapat melanjutkan Permohonan Perizinan Berusaha dengan
+● Pelaku Usaha dapat melanjutkan Permohonan Perizinan Berusaha dengan
 Kegiatan Usaha yang benar dan sesuai (Jika risiko Menengah Tinggi atau
 Tinggi dapat dilanjutkan ke panduan Pengajuan Perizinan Berusaha Risiko
 Menengah Tinggi / Tinggi untuk melakukan Pemenuhan Persyaratan sampai

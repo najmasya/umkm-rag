@@ -149,7 +149,7 @@ b. usaha-usaha sosial dan usaha-usaha lain yang
 mempunyai pengurus dan mempekerjakan orang lain
 dengan membayar upah atau imbalan dalam bentuk
 lain.
-9. Perencanaan Tenaga Kerja adalah proses pen5rusunan
+9. Perencanaan Tenaga Kerja adalah proses penyusunan
 rencana Ketenagakerjaan secara sistematis yang dijadikan
 dasar dan acuan dalam penlrusunan kebijakan, strategi,
 dan pelaksanEran program pembangunan Ketenagakerjaan
@@ -1569,7 +1569,7 @@ SK No292865A
 
 <!-- Page 33 -->
 PRESIDEN
-REPUBL|K INDONESTA
+REPUBLIK INDONESTA
 -33b. denda administratif; dan/atau
 c. penghentian sementara sebagian atau seluruh kegiatan
 usaha.
@@ -2820,7 +2820,7 @@ SK No292891A
 
 <!-- Page 59 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -59l2l Pemerintah Pusat menetapkan kebljakan pengupahan
 sebagai salah satu upaya mewujudkan hak Pekerja/ Buruh
 atas penghidupan yang layak bagi kemanusiaan.
@@ -3070,7 +3070,7 @@ a. Upah. . .
 
 <!-- Page 64 -->
 PRESIDEN
-REPUBL|K INDONESI,A
+REPUBLIK INDONESI,A
 -64a. Upah minimum sektoral provinsi lebih tinggi dari
 Upah minimum provinsi; dan
 b. Upah minimum sektoral kabupaten/kota lebih tinggi
@@ -3553,7 +3553,7 @@ b. memberhentikan . . .
 
 <!-- Page 74 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -74b. memberhentikansementara;
 c. menurunkan jabatan atau melakukan mutasi;
 d. mengurangi atau tidak membayar Upah Pekerja/Buruh;
@@ -3734,7 +3734,7 @@ Pasal 180. . .
 
 <!-- Page 78 -->
 PRESIDEN
-REPUBL|K TNDONESIA
+REPUBLIK TNDONESIA
 -78-
 
 ##### Pasal 180
@@ -5901,7 +5901,7 @@ SK No292955A
 <!-- Page 123 -->
 PRESIDEN
 REPUBUK INDONESI,A
--123l2l Da1am hal tindak pidana sebagaimana dimaksud pada
+-123l2l Dalam hal tindak pidana sebagaimana dimaksud pada
 ayat (1) dilakukan oleh korporasi, dipidana dengan pidana
 denda paling sedikit kategori IV dan paling banyak
 kategori VI.
@@ -5993,7 +5993,7 @@ Pasal 304...
 
 <!-- Page 125 -->
 PRESIDEiI
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -125-
 
 ##### Pasal 304
@@ -6502,7 +6502,7 @@ Produktivitas kerja dan
 meningkatkan Ke sej ahteraan Pekerja/Buruh.
 Hurufb
 Yang dimaksud dengan oPerencanaan Tenaga Kerja mikro'
-adalah proses pen5rusunan rencana Ketenagakerjaan secara
+adalah proses penyusunan rencana Ketenagakerjaan secara
 sistematis dalam suatu instansi, baik instansi pemerintah
 maupun swasta dalam rangka meningkatkan pendayagunaan
 Tenaga Kerja secara optimal dan produktif untuk mendukung
@@ -6888,7 +6888,7 @@ Cukup jelas.
 Cukup jelas.
 
 ##### Pasal 59
-Cukup je1as.
+Cukup jelas.
 SK No324847A
 Pasal 60. . .
 
@@ -8136,7 +8136,7 @@ Cukup jelas.
 Ayat (4)
 Cukup jelas.
 Ayat (5)
-Cukup je1as.
+Cukup jelas.
 
 ##### Pasal 215
 Cukup jelas.

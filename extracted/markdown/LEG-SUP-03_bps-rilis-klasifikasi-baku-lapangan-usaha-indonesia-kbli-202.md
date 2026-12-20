@@ -52,12 +52,12 @@ KBLI merupakan standar nasional yang digunakan untuk mengklasifikasikan seluruh 
 Kepala BPS RI, Amalia Adininggar Widyasanti menyampaikan bahwa KBLI 2025 disusun dengan mengacu pada
 International Standard Industrial Classification of All Economic Activities (ISIC) Revision 5
 yang direkomendasikan oleh Komisi Statistik PBB (UNSC) pada 11 Maret 2024. ISIC Revision 5 telah diadopsi diantaranya oleh Uni Eropa dan Singapura.
-“Melalui rilis ini kami memperkenalkan KBLI 2025 yang telah merujuk ISIC Revisi 5.​ KBLI 2025 ini penting untuk memastikan bahwa klasifikasi lapangan usaha di Indonesia tetap relevan terhadap perkembangan ekonomi, teknologi, dan model bisnis baru yang ada di Indonesia, sekaligus tetap menjaga keterbandingan secara internasional​,” ujar Amalia pada konferensi pers di Jakarta, Jumat (19/12).
+“Melalui rilis ini kami memperkenalkan KBLI 2025 yang telah merujuk ISIC Revisi 5. KBLI 2025 ini penting untuk memastikan bahwa klasifikasi lapangan usaha di Indonesia tetap relevan terhadap perkembangan ekonomi, teknologi, dan model bisnis baru yang ada di Indonesia, sekaligus tetap menjaga keterbandingan secara internasional,” ujar Amalia pada konferensi pers di Jakarta, Jumat (19/12).
 Pembaruan KBLI dilakukan secara berkala setiap lima tahun sesuai rekomendasi
 Committee of Experts on International Statistical Classification
 (CEISC). Penyempurnaan ini dilakukan agar tetap relevan dan responsif terhadap kebutuhan zaman, dan untuk penyesuaian dengan pembaruan klasifikasi lainnya seperti
 Harmonized System
-yang juga diperbarui setiap lima tahun sekali. Selama proses penyusunan KBLI 2025, BPS menerima 1.164 usulan dari 30 kementerian dan lembaga yang menunjukkan tingginya keterlibatan lintas sektor dalam proses penyusunan ini.
+yang juga diperbarui setiap lima tahun sekali. Selama proses penyusunan KBLI 2025, BPS menerima 1.164 usulan dari 30 kementerian dan lembaga yang menunjukkan tingginya keterlibatan lintas sektor dalam proses penyusunan ini.
 KBLI 2025 mengakomodir berbagai aktivitas ekonomi baru diantaranya jasa intermediasi platform digital,
 Factoryless Goods Producers
 (FGP) yang sudah tidak dipandang sekedar perdagangan, aktivitas konten digital dan media kreatif seperti
