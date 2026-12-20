@@ -74,7 +74,7 @@ tentang Pedoman Pemberian Sertifikat Produksi Pangan Industri Rumah Tangga, peri
 Pangan olahan beku (
 frozen food
 ) merupakan pangan olahan yang diproduksi dengan menggunakan proses pembekuan dan dipertahankan tetap beku pada suhu -18°C sepanjang rantai distribusi dan penyimpanannya, contohnya seperti es krim.
-Pangan olahan siap saji sebagaimana dimaksud pada angka 3 poin d dalam peredarannya dapat disimpan sementara pada suhu beku untuk memperpanjang umur simpan dan menjaga mutu produk sebelum didistribusikan dan  disajikan hingga sampai ke tangan konsumen. Contoh pangan olahan siap saji yang disimpan beku, seperti mie ayam yang dibekukan atau ayam berbumbu yang dibekukan.
+Pangan olahan siap saji sebagaimana dimaksud pada angka 3 poin d dalam peredarannya dapat disimpan sementara pada suhu beku untuk memperpanjang umur simpan dan menjaga mutu produk sebelum didistribusikan dan  disajikan hingga sampai ke tangan konsumen. Contoh pangan olahan siap saji yang disimpan beku, seperti mie ayam yang dibekukan atau ayam berbumbu yang dibekukan.
 Pangan olahan siap saji yang
 disimpan sementara
 pada suhu beku selama pendistribusian dengan masa simpan kurang dari 7 (tujuh) hari dan diproduksi berdasarkan pesanan (
@@ -88,7 +88,7 @@ Proses penyimpanan pangan olahan pada suhu beku (minimal -18°C) merupakan salah
 Sesuai dengan Undang-Undang Nomor 11 tahun 2020 tentang Cipta Kerja, Pemerintah termasuk Badan POM dalam rangka mendukung kemudahan berusaha, untuk kegiatan Usaha Mikro dan Kecil mengedepankan pembinaan.
 Badan POM secara rutin dan proaktif terus melakukan pendampingan dan sosialisasi, terutama kepada Usaha Mikro, Kecil, dan Menengah (UMKM), tentang proses sertifikasi Cara Produksi Pangan Olahan yang Baik (CPPOB) dan registrasi pangan olahan, termasuk selama masa pandemi.
 Untuk informasi lebih lengkap, masyarakat dan pelaku usaha termasuk UMKM dapat mengakses beberapa sumber informasi yang telah disediakan sebagai berikut:
-Untuk mempelajari cara memperoleh izin edar pangan olahan  Badan POM melalui laman Aplikasi Rumah Informasi Registrasi Pangan Olahan Badan POM (
+Untuk mempelajari cara memperoleh izin edar pangan olahan  Badan POM melalui laman Aplikasi Rumah Informasi Registrasi Pangan Olahan Badan POM (
 http://registrasipangan.pom.go.id/rumahRPO/
 );
 Tata cara sertifikasi Cara Produksi Pangan Olahan yang Baik (CPPOB) melalui laman
@@ -102,7 +102,7 @@ http://sppirt.pom.go.id
 Informasi terkait regulasi pangan olahan melalui laman
 https://standarpangan.pom.go.id
 ; dan
-Konsultasi terkait regulasi, pengajuan izin edar produk dan sertifikasi CPPOB  melalui fitur
+Konsultasi terkait regulasi, pengajuan izin edar produk dan sertifikasi CPPOB  melalui fitur
 live chat
 dan aplikasi konsultasi
 online.

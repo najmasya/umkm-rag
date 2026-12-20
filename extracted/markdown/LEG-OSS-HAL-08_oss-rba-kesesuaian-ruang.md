@@ -66,14 +66,14 @@ PKKPR Terdiri Atas:
 A. PKKPR Tanpa Penilaian Sesuai Pasal 181 Peraturan Pemerintah Nomor 5 Tahun 2021
 Memenuhi Ketentuan Dalam Pasal 181 Peraturan Pemerintah Nomor 5 Tahun 2021;
 Tidak Diwajibkan Membayar PNBP;
-Dilakukan  Verifikasi  Kesesuaian  Dokumen  Yang  Diupload  Oleh  Kementerian
+Dilakukan  Verifikasi  Kesesuaian  Dokumen  Yang  Diupload  Oleh  Kementerian
 Investasi/BKPM;
 SLA 5 Hari Kerja; Atau
 Berlaku Selama 3 (Tiga) Tahun Sejak Diterbitkan.
 B. PKKPR Dengan Penilaian Tata Ruang Sesuai Kewenangan
 Penerbitan PKKPR Memperhatikan Hasil Kajian Dengan Menggunakan Asas Berjenjang Dan Komplementer, Pertimbangan Teknis Pertanahan, Dan Dapat Diberikan Dengan Pertimbangan Forum Penataan Ruang;
-Pertimbangan Teknis Pertanahan Terkait Lokasi Usaha Dilaksanakan Oleh Kantor Pertanahan, Paling Lama 10 (Sepuluh) Hari Terhitung Sejak Pendaftaran Atau Pembayaran PNBP Diterima;
-Penerbitan PKKPR Dilakukan Paling Lama 20 (Dua Puluh) Hari Sejak Persyaratan Permohonan Telah Diterima Secara Lengkap Dan Pembayaran PNBP;
+Pertimbangan Teknis Pertanahan Terkait Lokasi Usaha Dilaksanakan Oleh Kantor Pertanahan, Paling Lama 10 (Sepuluh) Hari Terhitung Sejak Pendaftaran Atau Pembayaran PNBP Diterima;
+Penerbitan PKKPR Dilakukan Paling Lama 20 (Dua Puluh) Hari Sejak Persyaratan Permohonan Telah Diterima Secara Lengkap Dan Pembayaran PNBP;
 Berlaku Selama 3 (Tiga) Tahun Sejak Diterbitkan.
 Kewenangan KKPR Darat
 1. Menteri
@@ -91,7 +91,7 @@ Kesesuaian Kegiatan Pemanfaatan Ruang Akan Dibatalkan Beserta Perizinan Berusaha
 Pemohon Memberikan Data Yang Tidak Benar Dan Atau Memberikan Keterangan Palsu.
 Pemohon Tidak Melaksanakan Ketentuan-Ketentuan Yang Telah Ditetapkan Dalam Kesesuaian Kegiatan Pemanfaatan Ruang Ini.
 Terjadi Permasalahan Atau Sengketa Hukum Yang Berkaitan Dengan Status Bukti Kepemilikan Hak Atas Tanah Yang Didasarkan Pada Putusan Pengadilan Yang Mempunyai Kekuatan Hukum Tetap.
-Kegiatan  Menimbulkan  Dampak  Kerawanan  Sosial,  Gangguan  Keamanan,  Kerusakan Lingkungan Dan/Atau Gangguan Terhadap Fungsi Obyek Vital Nasional.
+Kegiatan  Menimbulkan  Dampak  Kerawanan  Sosial,  Gangguan  Keamanan,  Kerusakan Lingkungan Dan/Atau Gangguan Terhadap Fungsi Obyek Vital Nasional.
 Kesesuaian Kegiatan Pemanfaatan Ruang (KKPR) Laut
 Bagi Kegiatan Usaha Yang Berlokasi Di Laut, Sistem OSS Akan Langsung Meneruskan Permohonan PKKPR Ke Kementerian Kelautan Dan Perikanan. Yang Termasuk Ke Dalam Lokasi Usaha Di Laut Meliputi Perairan Pesisir, Wilayah Perairan, Dan Wilayah Yurisdiksi Sebagaimana Diatur Dalam Peraturan Pemerintah Mengenai Penyelenggaraan Penataan Ruang.
 Jangka Waktu Pemrosesan PKKPR Laut Adalah 20 Hari, Yang Terbagi Menjadi 14 Hari Pemeriksaan Sampai Dengan Diterbitkannya SPS Untuk Pembayaran PNBP Dan 6 Hari Setelah Pembayaran PNBP Sampai Dengan Diterbitkannya PKKPR Laut.

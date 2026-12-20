@@ -998,7 +998,7 @@ dibayar
 apabila
 pengungkapan
 ketidakbenaran
-peng1sian
+pengisian
 Surat Pemberitahuan
 mengakibatkan pajak yang kurang dibayar menjadi
 lebih besar; dan

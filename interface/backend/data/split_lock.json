@@ -1,0 +1,22 @@
+{
+  "benchmark_sha256": "2d3f56060f70ee46e69a3cdc6213c60e90e77b2bf94e0b4bb2560ce70faedf7f",
+  "train": {
+    "n": 15,
+    "sha256": "67351d6715c8df88e912196608d0e9e4285deb7bdac12a9204532ed68daf944b"
+  },
+  "dev": {
+    "n": 15,
+    "sha256": "6b29df692765ebca48b64c2bcd06cb943deb1a838689e8998186c4be544ce284"
+  },
+  "test": {
+    "n": 70,
+    "sha256": "2152c44a112832894f9912f4f19588111c3d6d1b7247fd9c9431776444906912"
+  },
+  "locked_at": "2026-12-18T08:36:28.555574+00:00",
+  "seed": 20261125,
+  "ratios": {
+    "train": 0.15,
+    "dev": 0.15,
+    "test": 0.7
+  }
+}

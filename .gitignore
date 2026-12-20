@@ -1,49 +1,33 @@
-# Secrets and local environment
-.env
-.env.*
-!.env.example
-*.pem
-*.key
+# Model snapshots
+*.snapshot
 
-# Python
+# Embedding and generated outputs
+
+# Local progress report
+LAPORAN_PROGRES.md
+
+# Python cache
 __pycache__/
-*.py[cod]
-*$py.class
-.Python
-.pytest_cache/
-.ruff_cache/
-.mypy_cache/
-.venv/
-venv/
-env/
-ENV/
 
-# Jupyter
-.ipynb_checkpoints/
+# Security test outputs
+tests/security/results/*.json
+!tests/security/results/.gitkeep
 
-# Local data: keep folder structure, do not commit raw/extracted/processed files
-data/raw/*
-!data/raw/**/
-!data/raw/**/.gitkeep
-data/extracted/*
-!data/extracted/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
+# Local environment & interface artifacts
+.env
+interface/frontend/node_modules/
+interface/frontend/dist/
+interface/backend/data/logs/
+interface/backend/data/runs/
+interface/backend/smoke.log
 
-# Local vector index and database
-vectorstore/*
-!vectorstore/.gitkeep
-*.db
-*.sqlite
-*.sqlite3
+# Large LoRA / GGUF binary artifacts (keep JSON logs & loss_curve.png trackable)
+training/artifacts/*.gguf
+training/artifacts/*.zip
+training/artifacts/merged_fp16/
+training/artifacts/checkpoints/
 
-# Logs and OS/editor files
-*.log
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
 
-# Model caches / downloaded weights
-.cache/
-huggingface/
+# Generated A1 chunking corpora (>100MB, rebuild via python -m src.retrieval.chunking)
+extracted/jsonl/corpus_chunks_fixed.jsonl
+extracted/jsonl/corpus_chunks_hierarchical.jsonl

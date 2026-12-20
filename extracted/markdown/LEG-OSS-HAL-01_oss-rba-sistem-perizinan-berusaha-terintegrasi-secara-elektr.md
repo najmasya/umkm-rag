@@ -29,7 +29,7 @@ chevron left
 chevron right
 ## Lancar dan amankelola usaha dengan NIB
 Nomor Induk Berusaha (NIB) adalah identitas resmi untuk memulai atau menjalankan usaha di Indonesia. Pengurusannya mudah, jadi semakin percaya diri kembangkan usaha Anda.
-## Sistem Perizinan Berusaha Berbasis Risiko mengelompokkan usaha jadi 4 tingkat risiko yang menentukan izin dan kewajiban usaha yang harus dipenuhi.
+## Sistem Perizinan Berusaha Berbasis Risiko mengelompokkan usaha jadi 4 tingkat risiko yang menentukan izin dan kewajiban usaha yang harus dipenuhi.
 Ingin tahu izin apa yang Anda butuhkan? Cari tahu jenis izin sesuai bidang usaha Anda di sini
 Cek Sekarang
 ## Berita

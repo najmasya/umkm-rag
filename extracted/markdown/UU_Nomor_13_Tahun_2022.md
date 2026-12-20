@@ -239,7 +239,7 @@ Perundang-undangan sebagaimana dimaksud pada
 ayat (1) tercantum dalam Lampiran II yang
 merupalan bagian tidak terpisahkan dari Undang-Undang ini.
 (3) Ketentuan mengenai perubahan terhadap teknik
-pen5rusunan Peraturan Perundang-undangan
+penyusunan Peraturan Perundang-undangan
 sebagaimana dimaksud pada ayat (2) diatur dengan
 Peraturan Presiden.
 SK No 144890A
@@ -369,7 +369,7 @@ Perundang-undangan dengan melibatkan menteri
 atau kepala lembaga yang terkait.
 (4) Hasil dari Pemantauan dan Peninjauan terhadap
 Undang-Undang sebagaimana dimaksud pada ayat
-(21 dapat menjadi usul dalam pen5rusunan
+(21 dapat menjadi usul dalam penyusunan
 Prolegnas.
 14. Ketentuan Pasal 96 diubah sehingga berbunyi sebagai
 berikut:
@@ -410,7 +410,7 @@ c. seminar, lokakarya, diskusi; dan/ atau
 d. kegiatan konsultasi publik lainnya.
 (7) Hasil kegiatan konsultasi publik sebagaimana
 dimaksud pada ayat (6) menjadi bahan
-pertimbangan dalam perencanaan, pen5rusunan,
+pertimbangan dalam perencanaan, penyusunan,
 dan
 pembahasan Rancangan Peraturan
 Perundang-undangan.
@@ -902,7 +902,7 @@ Dasar Negara Republik Indonesia Tahun 1945.
 Ayat (3b)
 Cukup jelas.
 Ayat (4)
-Hasil dari Pemantauan dan Peninjauan terhadap Undang-Undang yang digunakan sebagai usul dalam pen5rusunan
+Hasil dari Pemantauan dan Peninjauan terhadap Undang-Undang yang digunakan sebagai usul dalam penyusunan
 Prolegnas diwujudkan dalam bentuk Naskah Akademik
 dan/atau Rancangan Undang-Undang.
 Angka 14
@@ -1003,7 +1003,7 @@ Angka 17
 undangan' adalah pegawai negeri sipil yang diberi tugas,
 tanggung jawab, wewenang, dan hak, secara penuh oleh
 pejabat yang berwenang untuk melakukan kegiatan
-pen5rusunan Rancangan Peraturan Perundang-undangan
+penyusunan Rancangan Peraturan Perundang-undangan
 dan/ atau instrumen hukum lainnya sesuai dengan
 ketentuan Peraturan Perundang-undangan.
 Ayat (1a)

@@ -549,7 +549,7 @@ dan/atau kementerian yang menyelenggarakan
 Llrusan pemerintahan di bidang agama berkoordinasi
 dengan Dewan Syariah Nasional Majelis Ulama
 Indonesia.
-(4) Kementerian <lan1atau kementerian yang
+(4) Kementerian <dan/atau kementerian yang
 menyelengErrra,kan unrsan pemerintahan di bidang
 agama mendelegasikan pelaksanaan pembinaan atau
 pengernbangan kapasitas de'*,an pengawas syariah
@@ -701,7 +701,7 @@ Pasal 3 sampai dengan Pasal 21 dilaksanakan,oleh
 Pemerintah Pusat dan Pemerintah Daerah secara
 terpadu sesuai kev.,en angannya.
 (21 Pemerintah Daerah sesuai wilayah dan
-kewenanganrrya "men5rusun rencana tahunan dan
+kewenanganrrya "menyusun rencana tahunan dan
 menyediakan alokasi anggaran program kemudahan,
 pelindungan, dan pemberciayaan usaha Koperasi.
 (3) Alokasi...
@@ -1337,7 +1337,7 @@ SK No 086505 A
 <!-- Page 32 -->
 PRESIDEN
 REPUBLIK INDONESIA
--32d. pen5rusunan dokLlrnen hukum; dan/atau
+-32d. penyusunan dokLlrnen hukum; dan/atau
 e. pendampingan di luar pengadilan.
 
 ##### Pasal 49
@@ -2012,7 +2012,7 @@ peraturan pcrundang-undangan.
 i)aragraf 4
 Fasilitasi I{ak l(ekayaan Intelektual
 Pasal 79'
-(i ) liemerrtet ian yang rrcri5relsnggarakan urusan
+(i ) liemerrtet ian yang menyelenggarakan urusan
 pernerirrtatran di bidang hukum dan hak asasi
 rnarrLlsla memberikan kemudatran dalam memperoleh
 hak kekal,aan intelektual secara cepat, tepat, rnuratr,
@@ -2445,14 +2445,14 @@ REPUBLIK lNDONESlA
 penyelesaian masalah yang timbul dalam
 penyelenggaraan kemudahan, pelindungan, dan
 pemberdayaan di tingkat nasional dan daerah;
-d. men5rusun pedoman
+d. menyusun pedoman
 penyelenggaraan
 kemudahan, pelindungan, dan pemberdayaan di
 daerah dengan menyinergikan perencanaan
 pemberdayaan di tingkat nasional dan daerah;
 e. mengoordinasikan dan
 menyinergikan
-pen5rusunan dan pelaksanaan peraturan
+penyusunan dan pelaksanaan peraturan
 perundang-undangan mengenai Usaha Mikro,
 Kecil, dan Menengah;
 f.
@@ -2469,7 +2469,7 @@ Kecil, dan Menengah.
 pemberdayaan Usaha Mikro, Kecil, dan Menengah,
 menteri teknis/kepala Jembaga pemerintah
 nonkementerian bertugas :
-a. men5rusun kebijakan teknis dan program,
+a. menyusun kebijakan teknis dan program,
 melaksanakan program
 kemudahan,
 pelindungan, dan pemberdayaan Usaha Mikro,
@@ -2503,7 +2503,7 @@ c. menyelesaikan masalah yang timbul dalam
 penyelenggaraan kemudahan, pelindungan, dan
 pemberdayaan di daerah provinsi dan
 kabupaten/kota;
-d. menyinergikan pen5rusunan dan pelaksanaan
+d. menyinergikan penyusunan dan pelaksanaan
 peraturan di daerah provinsi dan kabupaten/kota
 dengan peraturan perundang-undangan yang
 lebih tinggi;
@@ -3077,7 +3077,7 @@ Mikro, Kecil, dan Menengah yang siap bermitra;
 b. mengembangkan proyekpercontohan kemitraan;
 c.
 memfasilitasi dukungan kebijakan; dan
-d. melakukan koordinasi pen5rusunan kebijakan dan
+d. melakukan koordinasi penyusunan kebijakan dan
 program pelaksanaan, pemantalran, evaluasi,
 serta pengertdalian umum terhadap pelaksanaan
 kemitraan.

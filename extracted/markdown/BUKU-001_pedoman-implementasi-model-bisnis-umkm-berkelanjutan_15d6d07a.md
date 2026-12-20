@@ -1099,7 +1099,7 @@ promosi, dan standar gaji
 • Memberikan kesempatan
 yang sama bagi
 SDM difabel dalam
-rekrutmen sebagai
+rekrutmen sebagai
 pekerja/buruh lepas,
 sesuai kemampuan
 • Memperkerjakan minimal
@@ -3111,7 +3111,7 @@ pada bahan baku seperti
 Sertifikat Industri Hijau dari
 Kemenperin.
 Dasar perhitungan (100%): Total bahan baku utama dan penunjang yang digunakan dalam proses
-produksi dalam satu periode penilaian.​
+produksi dalam satu periode penilaian.
 Pembilang: Bahan baku yang diperoleh dari sumber yang tidak merusak ekosistem alami dan
 memenuhi kriteria ramah lingkungan, termasuk yang tersertifikasi atau diperoleh melalui praktik
 pemulihan ekosistem (apabila tersedia).
@@ -3216,12 +3216,12 @@ tambah
 Pengelolaan
 Limbah
 Dasar perhitungan (100%): Total limbah dari proses produksi
-dalam satu periode penilaian.​
+dalam satu periode penilaian.
 Pembilang: Limbah yang telah dikelola melalui pemanfaatan ulang,
 daur ulang, pengolahan, atau digunakan sebagai input proses
-produksi lanjutan.​
+produksi lanjutan.
 Satuan: berat (kg/ton) atau volume (liter/m³), sesuai jenis limbah
-yang dihasilkan.​
+yang dihasilkan.
 
 <!-- Page 51 -->
 44
@@ -3276,11 +3276,11 @@ kemasan
 Pemasaran
 Kemasan
 Dasar perhitungan (100%): Total kemasan yang digunakan untuk
-produk dalam satu periode penilaian.​
+produk dalam satu periode penilaian.
 Pembilang: Kemasan yang memenuhi kriteria ramah lingkungan,
 termasuk pengurangan kemasan, kemasan yang diguna ulang,
 kemasan yang didaur ulang, kemasan mudah terurai, atau memiliki
-sertifikasi/eco-labelling yang diakui.​
+sertifikasi/eco-labelling yang diakui.
 Satuan: Jumlah unit kemasan, berat kemasan (kg), atau nilai
 pembelian kemasan (Rp), sesuai penggunaan yang relevan.
 10
@@ -3361,7 +3361,7 @@ standar gaji
 kesempatan yang
 sama bagi SDM
 difabel dalam
-rekrutmen sebagai
+rekrutmen sebagai
 pekerja/buruh
 lepas, sesuai
 kemampuan
@@ -3846,9 +3846,9 @@ pengembangan
 kapasitas dan
 monitoring.
 Inventarisasi alokasi biaya
-lingkungan dari sisi:​
-• Biaya investasi/modal ​
-• Biaya operasional​
+lingkungan dari sisi:
+• Biaya investasi/modal 
+• Biaya operasional
 • Biaya lainnya (misalnya biaya
 monitoring, sertifikasi), jika
 relevan
@@ -3895,7 +3895,7 @@ Indonesia sebagai alat
 perhitungan)
 • Inventarisasi kinerja aspek
 keberlanjutan lainnya seperti,
-sosial dan tata kelola​
+sosial dan tata kelola
 13, 15
 Keuangan
 Sustainability
@@ -3951,8 +3951,8 @@ pedoman pencatatan
 LK UMKM
 Pencatatan LK berkala dalam
 periode satu tahun terakhir,
-perbarui sebagaimana mestinya​
-• Laba Rugi​
+perbarui sebagaimana mestinya
+• Laba Rugi
 • Neraca
 12, 18
 Keuangan
@@ -3968,19 +3968,19 @@ Pedoman Implementasi Model Bisnis UMKM Berkelanjutan: Aksi Mitigasi
 51
 LAMPIRAN 3. DAFTAR PERTANYAAN FORMULIR SELF-ASSESSMENT UMKM
 BERKELANJUTAN
-Self-Assessment Form UMKM Berkelanjutan
-Bagian 1: UMUM
+Self-Assessment Form UMKM Berkelanjutan
+Bagian 1: UMUM
 1. Nama UMKM:
-2. Nama Anda (Pelaku UMKM):
-3. Nomor WhatsApp:
-4. Asal Instansi/Lembaga:
-5. ID Reff (nomor ID binaan Bank Indonesia):
-(Kosongkan jika tidak ada/tidak tahu)
+2. Nama Anda (Pelaku UMKM):
+3. Nomor WhatsApp:
+4. Asal Instansi/Lembaga:
+5. ID Reff (nomor ID binaan Bank Indonesia):
+(Kosongkan jika tidak ada/tidak tahu)
 6. Skala Usaha:
-A. Mikro (omzet tahunan <Rp2 miliar)
-B. Kecil (omzet tahunan Rp2-15 miliar)
-C. Menengah (omzet tahunan  >Rp15-50 miliar)
-7. Apa jenis usaha yang Anda lakukan?
+A. Mikro (omzet tahunan <Rp2 miliar)
+B. Kecil (omzet tahunan Rp2-15 miliar)
+C. Menengah (omzet tahunan  >Rp15-50 miliar)
+7. Apa jenis usaha yang Anda lakukan?
 A. Pertanian
 B. Non-Pertanian
 Bagian 2: EO 1 – Mitigasi Perubahan Iklim
@@ -4071,14 +4071,14 @@ dan/atau internasional
 ada) yang diperoleh dengan tidak merusak alam, ada upaya memulihkan ekosistem, dan ada
 pengakuan/penghargaan ≥70%
 Dasar perhitungan (100%): Total bahan baku utama dan penunjang yang digunakan dalam proses
-produksi dalam satu periode penilaian.​
+produksi dalam satu periode penilaian.
 
 <!-- Page 61 -->
 54
 Pedoman Implementasi Model Bisnis UMKM Berkelanjutan: Aksi Mitigasi
 Pembilang: Bahan baku yang diperoleh dari sumber yang tidak merusak ekosistem alami dan
 memenuhi kriteria ramah lingkungan, termasuk yang tersertifikasi atau diperoleh melalui praktik
-pemulihan ekosistem (apabila tersedia).​
+pemulihan ekosistem (apabila tersedia).
 Satuan: Volume (kg/ton/liter) atau nilai pembelian bahan baku (Rp), sesuai bahan
 baku yang relevan.
 15. (i) Apakah kegiatan usaha Anda sudah melakukan pengelolaan dan/atau inventarisasi limbah produksi?
@@ -4090,9 +4090,9 @@ C. 1. Sebanyak >20%-50% limbah produksi sudah dikelola
 2. Menghasilkan minimal 1 produk turunan
 D. 1. >50% limbah produksi sudah dikelola dan ada yang digunakan untuk proses produksi selanjutnya
 2. Menghasilkan lebih dari 1 produk turunan
-Dasar perhitungan (100%): Total limbah dari proses produksi dalam satu periode penilaian.​
+Dasar perhitungan (100%): Total limbah dari proses produksi dalam satu periode penilaian.
 Pembilang: Limbah yang telah dikelola melalui pemanfaatan ulang, daur ulang, pengolahan, atau
-digunakan sebagai input proses produksi lanjutan.​
+digunakan sebagai input proses produksi lanjutan.
 Satuan: berat (kg/ton) atau volume (liter/m³), sesuai jenis limbah yang dihasilkan.
 16. Apakah produk Anda memiliki kemasan ramah lingkungan?
 A. Belum menggunakan dan/atau menggunakan <10% kemasan ramah lingkungan
@@ -4101,10 +4101,10 @@ C. >20 - 50% penggunaan kemasan ramah lingkungan
 D. >50% penggunaan kemasan ramah lingkungan dan/atau memiliki sertifikasi eco-labelling
 contohnya ISO 14024:2018, Green Label Indonesia (yang mengadopsi prinsip ISO 14024)
 Dasar perhitungan (100%): Total kemasan yang digunakan untuk produk dalam satu
-periode penilaian.​
+periode penilaian.
 Pembilang: Kemasan yang memenuhi kriteria ramah lingkungan, termasuk pengurangan kemasan,
 kemasan yang diguna ulang, kemasan yang didaur ulang, kemasan mudah terurai, atau memiliki
-sertifikasi/eco-labelling yang diakui.​
+sertifikasi/eco-labelling yang diakui.
 Satuan: Jumlah unit kemasan, berat kemasan (kg), atau nilai pembelian kemasan (Rp), sesuai
 penggunaan yang relevan.
 

@@ -5970,7 +5970,7 @@ kembali dengan Belanda terkait masalah Papua menghambat perubahan lebih
 lanjut pada lembaga perbankan baru ini. Perubahan hanya terjadi pada status
 bahwa sejak UU Nomor 24 Tahun 1951 disahkan, DJB masih menjadi bank sentral
 tetapi dimiliki oleh pemerintah Republik Indonesia dan wajib melaksanakan
-program kebijakan pemerintah sepenuhnya. Meskipun UU Nomor 24 Tahun
+program kebijakan pemerintah sepenuhnya. Meskipun UU Nomor 24 Tahun
 2
 Abubakar dkk., Pusat Ekonomi Maritim Makassar dan Peranan Bank Indonesia di Sulawesi
 Selatan (Jakarta: Bank Indonesia Institute, 2019), hlm. 230.
@@ -6005,7 +6005,7 @@ Jika Undang-Undang Nomor 11 Tahun 1953 yang menjadi dasar hukum
 Bank Indonesia dibandingkan dengan De Javasche Bankwet yang menjadi
 dasar hukum De Javasche Bank, perubahan paling jelas terlihat dalam sifat
 kemandirian lembaganya. Dalam De Javasche Bankwet disebutkan bahwa
-pemerintah tidak dapat mencampuri urusan DJB, sementara  Undang-Undang
+pemerintah tidak dapat mencampuri urusan DJB, sementara  Undang-Undang
 Nomor 11 Tahun 1953 menempatkan unsur pemerintah dalam Bank Indonesia.
 Dalam Pasal 21 disebutkan bahwa Bank Indonesia dipimpin oleh Dewan Moneter,
 Direksi, dan Dewan Penasihat. Melalui Dewan Moneter, posisi Gubernur Bank
@@ -6013,7 +6013,7 @@ Indonesia memiliki keleluasaan terbatas karena Menteri Keuangan dan Menteri
 Perekonomian termasuk dalam keanggotaannya.6
 Terlihat bahwa posisi baru yang dilahirkan oleh UU No.11 Tahun 1953
 memperluas peran pemerintah dalam melakukan intervensi pada kebijakan
-Bank Indonesia.  Satu elemen ini menjadi sebuah titik tolak penting untuk
+Bank Indonesia.  Satu elemen ini menjadi sebuah titik tolak penting untuk
 memahami proses sejarah Bank Indonesia dan pemerintahan Indonesia di awal
 4
 Tim Penulis Sejarah Bank Indonesia (2005: 37-38).
@@ -7306,7 +7306,7 @@ selalu hadir dalam kelompok Tionghoa di Indonesia. Berdasarkan sejarahnya,
 Indonesia dan Tiongkok – baik RRT maupun Taiwan – memiliki konsep
 kewarganegaraan yang berbeda dengan Indonesia yang lebih menempatkan
 pada tanah kelahiran (jus soli) sementara Tiongkok pada keturunan daerah (jus
-sanguinis). Perbedaan ini memberikan persepsi  bahwa Tionghoa di Indonesia
+sanguinis). Perbedaan ini memberikan persepsi  bahwa Tionghoa di Indonesia
 secara dasarnya memiliki ambivalensi karena identitasnya yang seakan-akan
 selalu berkaitan dengan Tiongkok. Situasi ini sempat mendorong terjadinya
 Perjanjian antara Indonesia-Tiongkok mengenai Dwikewarganegaraan di
@@ -8747,8 +8747,8 @@ pertumbuhan ekonomi secara keseluruhan.71
 Usaha rakyat pada masa Orde Baru memang mulai dianggap sebagai
 sektor ekonomi yang penting, tetapi instrumen hukum dan kebijakan yang
 mendukungnya seringkali belum memadai. Drs. Soeksmono dalam publikasinya
-yang berjudul  “Perkreditan Perbankan di Sektor Perindustrian”, menyampaikan
-bahwa feasibility study yang dilakukan oleh bank cenderung mempersulit usaha
+yang berjudul  “Perkreditan Perbankan di Sektor Perindustrian”, menyampaikan
+bahwa feasibility study yang dilakukan oleh bank cenderung mempersulit usaha
 kecil untuk mendapatkan kredit investasi. Hal ini disebabkan oleh kelemahan
 68
 Surat Menteri Perindustrian Tekstil & Kerajinan Rakyat kepada Menteri Keuangan dan
@@ -11187,11 +11187,11 @@ serta wilayah lainnya meliputi Banjarmasin, Samarinda, Denpasar, Kediri, Tegal,
 Tasikmalaya, Serang, dan Jambi.
 Memasuki tahun 2015, transformasi besar terhadap Program Sosial Bank
 Indonesia (PSBI) semakin diperkuat, sejalan dengan perubahan arah strategis
-kelembagaan​. Transformasi ini dipengaruhi oleh adopsi konsep Creating Shared
+kelembagaan. Transformasi ini dipengaruhi oleh adopsi konsep Creating Shared
 Value, di mana program sosial tidak hanya untuk memberikan manfaat sosial,
-tetapi juga untuk membangun nilai ekonomi dan memperkuat citra institusi​
+tetapi juga untuk membangun nilai ekonomi dan memperkuat citra institusi
 . Dalam kerangka transformasi tersebut, Bank Indonesia menetapkan sektor
-usaha mikro, kecil, dan menengah (UMKM) sebagai salah satu fokus utama PSBI​.
+usaha mikro, kecil, dan menengah (UMKM) sebagai salah satu fokus utama PSBI.
 Tabel 5.3. Program PSBI dan Satuan Kerja Pelaksana pada Tahun 2014
 No
 Sub Tema
@@ -11236,18 +11236,18 @@ lokal, tetapi juga memperbaiki rantai pasok pangan di berbagai daerah untuk
 mengendalikan inflasi harga kebutuhan pokok. Pada tahun 2016, upaya PSBI
 dalam pemberdayaan UMKM semakin nyata melalui berbagai proyek di lapangan.
 Di antaranya, Bank Indonesia meluncurkan program pemberdayaan perempuan
-pengusaha mikro di Tanah Abang (Jakarta) dan Tangerang (Banten)​. Melalui
+pengusaha mikro di Tanah Abang (Jakarta) dan Tangerang (Banten). Melalui
 pelatihan literasi keuangan, wirausaha, ketahanan pangan, dan pengelolaan
 lingkungan hidup, program ini memperkuat peran perempuan sebagai agen
 perubahan ekonomi rumah tangga.
 Selain itu, Bank Indonesia juga memperkenalkan program Perempuan Bagi
 Bangsa, yang tidak hanya menargetkan pelaku UMKM, tetapi juga mendorong
 partisipasi remaja putri dalam program youth-preneur, guna membangun budaya
-kewirausahaan sejak usia dini​. Inisiatif ini memperluas dampak PSBI tidak hanya
+kewirausahaan sejak usia dini. Inisiatif ini memperluas dampak PSBI tidak hanya
 pada pelaku usaha existing, tetapi juga pada generasi muda penerus pelaku
 UMKM. Dalam kurun waktu 2015–2017, PSBI juga mengembangkan program
 berbasis kearifan lokal, seperti pemberdayaan pengrajin tenun tradisional di
-Bali​. Melalui bantuan peralatan modern, pelatihan desain produk, manajemen
+Bali. Melalui bantuan peralatan modern, pelatihan desain produk, manajemen
 bisnis, hingga penerapan pewarna alami, program ini tidak hanya meningkatkan
 kualitas produksi tenun, tetapi juga mendorong kelestarian budaya lokal.57
 Secara keseluruhan, melalui transformasi PSBI, Bank Indonesia menegaskan
@@ -11457,7 +11457,7 @@ satu langka nyata yang dilakukan Bank Indonesia dalam rangka memperluas
 jangkauan pemasaran UMKM Binaan Bank Indonesia. Diselenggarakan pada 12–
 14 Juli 2019 di Hall A, Jakarta Convention Center (JCC), pameran ini mengusung
 tema “Mendorong Pertumbuhan Ekonomi Melalui UMKM Go Export dan Go
-Digital”.​
+Digital”.
 Pada KKI 2019, kembali terdapat peningkatan jumlah UMKM yang
 berpartisipasi. Sebanyak 370 UMKM binaan Bank Indonesia berhasil lolos kurasi
 dari total 898 UMKM yang dibina, dan turut ambil bagian dalam pameran ini.
@@ -11477,7 +11477,7 @@ mencapai Rp19,9 miliar, dan 33 UMKM dengan importir atau agregator untuk
 ekspor senilai Rp38,4 miliar. Selain itu, KKI 2019 juga mencatat omzet penjualan
 sebesar Rp10,09 miliar, dengan produk kain dan kerajinan menjadi yang terlaris,
 mencapai angka penjualan Rp9,49 miliar, sedangkan makanan dan minuman
-olahan mencapai Rp598,27 juta.​
+olahan mencapai Rp598,27 juta.
 Sebagai sebuah inisiatif strategis, penyelenggaraan Karya Kreatif Indonesia
 (KKI) dari tahun ke tahun telah menunjukkan komitmen nyata Bank Indonesia
 dalam mendorong UMKM naik kelas. Melalui proses kurasi yang ketat, kolaborasi
@@ -14856,7 +14856,7 @@ Press.
 Irmayanti, J., & al. (2002), Bank & Lembaga Keuangan, Penerbit Universitas Trisakti:
 Jakarta.
 Iwan Setiawan, “Transformasi PSBI, Dedikasi Untuk Negeri”, dalam Gerai Info
-edisi 63, 2017, hlm. 11 - 16.  Edna Caroline, dkk., Erwin Rijanto: Sebuah Totalitas,
+edisi 63, 2017, hlm. 11 - 16.  Edna Caroline, dkk., Erwin Rijanto: Sebuah Totalitas,
 (Jakarta: Bank Indonesia Institute, 2023)
 
 <!-- Page 361 -->

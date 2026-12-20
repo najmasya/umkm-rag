@@ -3584,7 +3584,7 @@ huruf a dilengkapi dengan dokumen dan persyaratan
 yang melekat pada dokumen pendukung.
 (3)
 Surat pernyataan sebagaimana dimaksud pada ayat (1)
-huruf  b dilengkapi dengan dokumen pendukung berupa:
+huruf  b dilengkapi dengan dokumen pendukung berupa:
 a.
 penghasilan dan Pajak Penghasilan yang terutang
 sebelum Tanggal Efektif;
@@ -10078,7 +10078,7 @@ Jenderal
 Pajak, atas setiap impor Barang Kena Pajak sebagaimana
 dimaksud dalam Pasal 130 ayat (2).
 (3)
-Permohonan sebagaimana dimaksud pada ayat (2) harus
+Permohonan sebagaimana dimaksud pada ayat (2) harus
 memuat informasi:
 a.
 nomor pokok wajib pajak;
@@ -10286,11 +10286,11 @@ Pabean sebagaimana dimaksud pada ayat (1), Wajib Pajak
 wajib membayar Pajak Pertambahan Nilai atau Pajak
 Pertambahan Nilai dan Pajak Penjualan atas Barang
 Mewah
-yang terutang
-atas impor Barang
+yang terutang
+atas impor Barang
 Kena
 Pajak
-dengan menggunakan Surat Setoran Pajak atau sarana
+dengan menggunakan Surat Setoran Pajak atau sarana
 administrasi lain yang disamakan dengan Surat Setoran
 Pajak sesuai dengan ketentuan peraturan perundangundangan di bidang perpajakan.
 (3)
@@ -10317,7 +10317,7 @@ Pajak
 Pertambahan
 Nilai
 yang
-dibayar sebagaimana
+dibayar sebagaimana
 dimaksud pada ayat (4) dapat dikreditkan sesuai dengan
 ketentuan
 peraturan

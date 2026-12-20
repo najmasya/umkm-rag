@@ -2324,7 +2324,7 @@ kumulatif meskipun bukan bagian dari tindak pidana khusus;
 2. substansi yang perlu diperjelas; dan
 3. kesalahan formal penulisan.
 Penyesuaian tersebut penting dilakukan untuk mencegah
-ketidakpastian hukum serta menghindari hambatan dalam pen5rusunan
+ketidakpastian hukum serta menghindari hambatan dalam penyusunan
 peraturan pelaksanaan UU KUHP.
 Berdasarkan uraian di atas, perlu membentuk Undang-Undang
 tentang Penyesuaian Pidana gu.na memastikan adanya keselarasan,
@@ -2652,7 +2652,7 @@ Cukup jelas.
 Angka 18
 
 ##### Pasal 101
-Cukup je1as.
+Cukup jelas.
 Angka 19
 
 ##### Pasal 103
@@ -9603,7 +9603,7 @@ SK No274109A
 
 <!-- Page 180 -->
 PRESIDEN
-REPUBL|K INDONESIA
+REPUBLIK INDONESIA
 -r09Nomor
 Undang-Undang
 Pasal & ayat

@@ -2334,17 +2334,17 @@ yang mempunyai masa manfaat lebih dari 1 (satu)
 tahun dilakukan dalam bagian-bagian yang sama
 besar selama masa manfaat yang telah ditentukan
 bagi harta tersebut.
-(21 Pen5rusutan atas pengeluaran harta berwujud
+(21 Penyusutan atas pengeluaran harta berwujud
 sebagaimana dimaksud pada ayat (1) selain
 bangunan, dapat juga dilakukan dalam bagian-
 
 ### bagian yang menurun selama masa manfaat, yang
-dihitung dengan cara menerapkan tarif pen5rusutan
+dihitung dengan cara menerapkan tarif penyusutan
 atas nilai sisa buku, dan pada akhir masa manfaat
 nilai sisa buku disusutkan sekaligus, dengan syarat
 dilakukan secara taat asas.
 SK No I15553 A
-(3) Pen5rusutan
+(3) Penyusutan
 
 <!-- Page 52 -->
 PRESIDEN
@@ -2362,7 +2362,7 @@ atau pada bulan harta yang bersangkutan mulai
 menghasilkan.
 (5) Apabila Wajib Pajak melakukan penilaian kembali
 aktiva berdasarkan ketentuan sebagaimana
-dimaksud dalam Pasal 19, maka dasar pen5rusutan
+dimaksud dalam Pasal 19, maka dasar penyusutan
 atas harta adalah nilai setelah dilakukan penilaian
 kembali aktiva tersebut.
 (6) Untuk menghitung penyusutan, masa manfaat dan
@@ -2372,7 +2372,7 @@ Kelompok Harta
 Berwujud
 Masa
 Manfaat
-Tarif Pen5rusutan
+Tarif Penyusutan
 sebagaimana
 dimaksud dalam
 Ayat (1)
@@ -2619,7 +2619,7 @@ yang mulai berlaku pada tahun pajak 2022.
 dapat diubah dengan Peraturan Pemerintah setelah
 disampaikan oleh pemerintah kepada Dewan
 Perwakilan Ralryat Republik Indonesia untuk dibahas
-dan disepakati dalam pen5rusunan Rancangan
+dan disepakati dalam penyusunan Rancangan
 Anggaran Pendapatan dan Belanja Negara.
 (2al Dihapus ...
 SK No 115558 A
@@ -2921,7 +2921,7 @@ dapat dikurangkan dari penghasilan bruto
 sebagaimana dimaksud dalam Pasal 9 ayat (1)
 huruf c;
 p. kelompok harta berwujud, masa manfaat, dan
-penghitungan pen5rusutan sebagaimana dimaksud
+penghitungan penyusutan sebagaimana dimaksud
 dalam Pasal 11 ayat (6) dan ayat (6a);
 q. penyusutan atas harta berwujud yang dimiliki dan
 digunakan dalam bidang usaha tertentu sebagaimana
@@ -4429,7 +4429,7 @@ dimaksud pada ayat (t21,
 diatur dengan atau berdasarkan Peraturan pemerintah
 setelah disampaikan oleh Pemerintah kepada Dewan
 Perwakilan Rakyat Republik Indonesia untuk dibahas dan
-disepakati dalam pen5rusunan Rancangan Anggaran
+disepakati dalam penyusunan Rancangan Anggaran
 Pendapatan dan Belanja Negara.
 (16) Pelaksanaan hak dan pemenuhan kewajiban perpajakan
 terkait pajak karbon dilakukan sesuai dengan ketentuan
@@ -5236,7 +5236,7 @@ tahun 2020
 Penghasilan Kena Pajak
 = Rp50.0O0.OO0,OO
 Dengan demikian Penghasilan Kena pajak dari Surat
-Pemberitahuan yang semula Rp1OO.OO0.OO0,OO
+Pemberitahuan yang semula Rp100.OO0.OO0,OO
 (Rp300.000.000,00 -
 Rp20O.0OO.0O0,O0) setelah
 pembetulan
@@ -5764,7 +5764,7 @@ sebagian banding Wajib Pajak dan menyatakan pajak
 yang
 kurang dibayar menjadi
 sebesar
-Rp6OO.00O.000,00 (enam ratus juta rupiah). Mengingat
+Rp600.00O.000,00 (enam ratus juta rupiah). Mengingat
 bahwa Wajib Pajak telah melakukan pembayaran
 sebelum pengajuan keberatan yang jumlahnya senilai
 dengan Putusan Banding, maka tidak terdapat pajak
@@ -7051,7 +7051,7 @@ ayat (3) huruf h
 b. penghasilan bruto
 lainnya sebesar
 Jumlah penghasilan bruto
-Rp1OO.0O0.OOO,00
+Rp100.0O0.OOO,00
 Ro3OO 000.000.00 (+)
 Rp400.0O0.000,00
 Apabila seluruh biaya adalah sebesar
@@ -7520,7 +7520,7 @@ mempunyai masa manfaat lebih dari 1 (satu) tahun
 harus dibebankan sebagai biaya untuk mendapatkan,
 menagih, dan memelihara penghasilan dengan cara
 mengalokasikan pengeluaran tersebut selama masa
-manfaat harta berwujud melalui pen5rusutan.
+manfaat harta berwujud melalui penyusutan.
 Pengeluaran-pengeluaran untuk memperoleh tanah hak
 milik, termasuk tanah berstatus hak guna bangunan,
 hak guna usaha, dan hak pakai yang pertama kali tidak
@@ -7556,7 +7556,7 @@ b. dalam bagian-bagian yang menurun dengan cara
 menerapkan tarif penyusutan atas nilai sisa buku
 (metode saldo menurun atau declining balance
 methodl.
-Penggunaan metode pen5rusutan atas harta harus
+Penggunaan metode penyusutan atas harta harus
 dilakukan secara taat asas.
 Untuk harta berwujud berupa bangunan hanya dapat
 disusutkan dengan metode garis lurus. Harta berwujud
@@ -7589,7 +7589,7 @@ tahun. Kalau tarif penyusutan misalnya ditetapkan 50%
 (lima puluh persen), penghitungan penyusutannya
 adalah sebagai berikut:
 Ayat (3)
-Pen5rusutan dimulai pada bulan dilakukannya
+Penyusutan dimulai pada bulan dilakukannya
 pengeluaran atau pada bulan selesainya pengerjaan
 suatu harta sehingga penyusutan pada tahun pertama
 dihitung secara pro-rata.
@@ -7598,7 +7598,7 @@ Pengeluaran untuk pembangunan sebuah gedung
 adalah sebesar Rp1.O00.000.000,00 (satu miliar
 rupiah). Pembangunan dimulai pada bulan Oktober
 2OO9 dan selesai untuk digunakan pada bulan Maret
-2OlO. Pen5rusutan atas harga perolehan bangunan
+2OlO. Penyusutan atas harga perolehan bangunan
 gedung tersebut dimulai pada bulan Maret tahun pajak
 2010.
 Contoh 2:
@@ -7606,7 +7606,7 @@ Sebuah mesin yang dibeli dan ditempatkan pada bulan
 Juli 2OO9 dengan harga perolehan sebesar
 Rp100.000.000,00 (seratus juta rupiah). Masa manfaat
 dari mesin tersebut adalah 4 (empat) tahun. Kalau tarif
-pen5rusutan misalnya ditetapkan 5oo/o (lima puluh
+penyusutan misalnya ditetapkan 5oo/o (lima puluh
 persen), maka penghitungan penyusutannya adalah
 sebagai berikut:
 Tahun
@@ -7640,7 +7640,7 @@ PRESIDEN
 REPUELIK INDONESIA
 -66Tahun
 Tarif
-Pen5rusutan
+Penyusutan
 Nilai Sisa Buku
 Harga Perolehan
 100.000.000,00
@@ -7667,7 +7667,7 @@ sekaligus
 0,00
 Ayat (a)
 Berdasarkan persetujuan Direktur Jenderal pajak, saat
-mulainya pen5rusutan dapat dilakukan pada bulan
+mulainya penyusutan dapat dilakukan pada bulan
 harta tersebut digunakan untuk mendapatkan,
 menagih, dan memelihara penghasilan atau pada bulan
 harta tersebut mulai menghasilkan. Saat mulai
@@ -7686,7 +7686,7 @@ Ayat (6)
 Untuk memberikan kepastian hukum bagi Wajib pajak
 dalam melakukan penJrusutan atas pengeluaran harta
 berwujud, ketentuan ini mengatur kelompok masa
-manfaat harta dan tarif pen5rusutan baik menurut
+manfaat harta dan tarif penyusutan baik menurut
 metode garis lurus maupun saldo menurun.
 SK No 115674 A
 Yang
@@ -8988,10 +8988,10 @@ yang dipetik, baik yang telah melalui proses
 dicuci, disortasi, dikupas, dipotong, diiris,
 di-grading, danf atau dikemas atau tidak
 dikemas; dan
-k) sa5rur-sa5ruran, yaitu sa5ruran segar yang
+k) sa5rur-sayuran, yaitu sayuran segar yang
 dipetik, dicuci, ditiriskan, dan/atau
 disimpan pada suhu rendah, termasuk
-sa5ruran segar yang dicacah.
+sayuran segar yang dicacah.
 SK No 115705 A
 2. jasa ...
 

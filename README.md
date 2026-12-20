@@ -1,202 +1,71 @@
-# Integrated UMKM Intelligence System
+# Ruang Regulasi UMKM
 
-Prototipe sistem berbasis LLM dan Retrieval-Augmented Generation (RAG) untuk membantu UMKM makanan dan minuman di Indonesia memahami legalitas usaha, perizinan produk, sertifikasi halal, ketentuan label, perpajakan, dan administrasi bisnis.
+Antarmuka Streamlit untuk tanya jawab regulasi UMKM dengan kutipan dari korpus dokumen lokal.
 
-> Sistem ini memberi informasi dan analisis kesiapan awal. Sistem bukan pengganti OSS, BPOM, BPJPH, atau DJP, tidak mengajukan izin, dan tidak menjamin persetujuan regulator.
+Jika sudah menerima snapshot Qdrant, ikuti [panduan pemulihan dan menjalankan proyek](PANDUAN_RESTORE.md) agar tidak perlu membuat indeks ulang.
 
-## 1. Fitur dan cakupan
+## Menjalankan di komputer host
 
-Enam domain pengetahuan:
-1. Legalitas usaha dan OSS
-2. Perizinan produk / BPOM
-3. Sertifikasi halal
-4. Label pangan
-5. Perpajakan UMKM
-6. Administrasi bisnis
-
-Alur utama:
-`Dokumen resmi → ingestion → ekstraksi teks & metadata → cleaning/chunking → embedding → vector store → retrieval → LLM → pemeriksaan evidence/sitasi → jawaban dan readiness checklist → Streamlit`
-
-Profil UMKM berfungsi sebagai konteks jawaban, bukan sebagai bukti regulasi. Jika informasi profil belum cukup atau evidence tidak ditemukan, aplikasi harus meminta klarifikasi atau menyatakan keterbatasan.
-
-## 2. Struktur repository
-
-```text
-integrated-umkm-intelligence/
-├── data/
-│   ├── raw/
-│   │   ├── oss_legalitas/
-│   │   ├── bpom/
-│   │   ├── halal/
-│   │   ├── labeling/
-│   │   ├── taxation/
-│   │   └── business_admin/
-│   ├── extracted/
-│   ├── processed/
-│   └── benchmark/
-├── vectorstore/
-├── notebooks/
-├── src/
-│   ├── ingestion/
-│   ├── processing/
-│   ├── retrieval/
-│   ├── rag/
-│   ├── profile/
-│   ├── readiness/
-│   ├── evaluation/
-│   └── database/
-├── app/
-│   ├── streamlit_app.py
-│   └── pages/
-├── sql/
-├── tests/
-├── docs/
-├── .env.example
-├── .gitignore
-├── requirements.txt
-└── README.md
-```
-
-## 3. Persyaratan
-
-- Python 3.11 (disarankan)
-- Git
-- Akun/API key provider LLM yang dipilih tim
-- Koneksi internet saat instalasi dependency dan mengunduh model embedding pertama kali
-
-## 4. Instalasi lokal
-
-### macOS / Linux
-
-```bash
-git clone <URL_REPOSITORY_GITHUB>
-cd integrated-umkm-intelligence
-
-python3.11 -m venv .venv
-source .venv/bin/activate
-
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-
-cp .env.example .env
-```
-
-### Windows PowerShell
+Dari direktori proyek, siapkan dependensi, Qdrant, dan Ollama:
 
 ```powershell
-git clone <URL_REPOSITORY_GITHUB>
-cd integrated-umkm-intelligence
-
-py -3.11 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-
-Copy-Item .env.example .env
+uv sync --locked
+docker compose up -d qdrant ollama
+docker compose exec ollama ollama pull qwen2.5:1.5b
+uv run python -m src.rag doctor
 ```
 
-Edit `.env`, lalu isi `OPENAI_API_KEY` dan `OPENAI_MODEL` sesuai model yang benar-benar tersedia pada akun/provider tim. Jangan mengisi secret di file Python atau mengunggah `.env` ke GitHub.
+Buat indeks hanya jika belum memakai snapshot yang dibagikan:
 
-> Catatan: `requirements.txt` memasang library fondasi. Model embedding `sentence-transformers` dapat mengunduh bobot model saat pertama kali digunakan. Instalasi `chromadb` dan `sentence-transformers` bisa memerlukan waktu dan ruang disk.
-
-## 5. Menjalankan aplikasi
-
-Setelah file `app/streamlit_app.py` dibuat/diimplementasikan:
-
-```bash
-streamlit run app/streamlit_app.py
+```powershell
+uv run python -m src.rag build
 ```
 
-Streamlit biasanya membuka aplikasi di `http://localhost:8501`.
+Gunakan `uv run python -m src.rag build --rebuild` jika korpus berubah atau koleksi sudah ada tetapi manifest indeks hilang. Unduhan awal model embedding dan tokenizer memerlukan internet. **Jangan rebuild jika ingin mempertahankan snapshot yang sudah dipulihkan.**
 
-Pada starter repository ini, file aplikasi utama belum diimplementasikan. Perintah di atas menjadi entry point yang akan digunakan setelah tim menyelesaikan halaman dan integrasi pipeline.
+Kemudian jalankan antarmuka:
 
-## 6. Menyiapkan corpus
-
-Masukkan dokumen sumber yang telah dikurasi ke subfolder `data/raw/` sesuai domain. Contoh:
-
-- `data/raw/oss_legalitas/`
-- `data/raw/bpom/`
-- `data/raw/halal/`
-- `data/raw/labeling/`
-- `data/raw/taxation/`
-- `data/raw/business_admin/`
-
-Isi `docs/source_inventory.csv` untuk mencatat minimal:
-`document_id`, `title`, `institution`, `document_type`, `domain`, `document_number`, `published_date`, `effective_date`, `status`, `source_url`, `accessed_at`, `file_path`, dan `supersedes_document_id` jika diketahui.
-
-Jaga keterlacakan setiap chunk ke dokumen sumber dan halaman/section asal. Periksa status serta tanggal berlaku dokumen; jangan mencampur regulasi lama dan baru tanpa penanda.
-
-## 7. Pengujian
-
-Jalankan unit test:
-
-```bash
-pytest -q
+```powershell
+uv run python -m streamlit run app.py --server.address 127.0.0.1
 ```
 
-Pemeriksaan style:
+Buka `http://127.0.0.1:8501`. Streamlit membaca `src/config.json` dan memakai port host `11435` untuk Ollama serta `6334` untuk Qdrant. Riwayat chat disimpan selama sesi; setiap pertanyaan diproses secara independen.
 
-```bash
-ruff check .
+## Mode retrieval dan filter
+
+Tiga mode tersedia melalui CLI maupun sidebar Streamlit:
+
+- `dense`: pencarian semantik di Qdrant dengan embedding `intfloat/multilingual-e5-small`.
+- `keyword`: BM25 (`rank_bm25`) atas judul, heading, dan isi chunk; berguna untuk istilah seperti `NIB`, `KBLI`, `SPP-IRT`, atau `BPJPH`.
+- `hybrid`: fusi dense dan keyword dengan reciprocal rank fusion; ini mode default di `src/config.json`.
+
+Filter dapat dikombinasikan:
+
+| Opsi | Arti |
+| --- | --- |
+| `--topic` | Topik persis seperti payload chunk, misalnya `Ketenagakerjaan`. |
+| `--status-hukum` | `BERLAKU`, `BERLAKU_DIUBAH`, atau `TERHIMPUN`. |
+| `--domain` | `pajak`, `legalitas`, `ketenagakerjaan`, `pembiayaan`, `bpom`, `ekspor`, `halal`, `administrasi`, atau `pangan`. |
+| `--instansi` | Bagian nama instansi penerbit, dicocokkan tanpa membedakan huruf besar/kecil. |
+| `--tahun` | Tahun terbit dokumen, format `YYYY`. |
+
+Filter domain, instansi, dan tahun diterjemahkan menjadi daftar `doc_id`; topik dan status memakai payload index Qdrant. Jika tidak ada dokumen yang cocok, retrieval mengembalikan hasil kosong tanpa memanggil model generasi.
+
+Contoh:
+
+```powershell
+uv run python -m src.rag ask "Berapa upah minimum Provinsi Sumatera Barat tahun 2025?" --mode hybrid --k 5
+uv run python -m src.rag ask "SPP-IRT NIB KBLI" --mode keyword --k 3
+uv run python -m src.rag ask "UMP Sumatera Barat" --domain ketenagakerjaan --tahun 2025 --mode keyword
+uv run python -m src.rag ask "Syarat NIB" --domain legalitas --instansi BKPM --mode hybrid
 ```
 
-Catat konfigurasi dan hasil evaluasi di `docs/evaluation_report.md`. Untuk evaluasi retrieval, gunakan pertanyaan benchmark dengan expected source IDs; laporkan metrik seperti Recall@K dan MRR sesuai rancangan eksperimen tim.
+Tambahkan `--generate` untuk meminta jawaban dari Ollama. Prompt ada di `prompts/generator_v1.md`; jawaban hanya diterima jika memuat sitasi `[S1]` yang valid. Jika konteks tidak cukup atau sitasi tidak valid, sistem mengembalikan `Informasi tidak ditemukan dalam dokumen yang dirujuk.`
 
-## 8. Alur kerja Git dan push ke GitHub
+## Pengujian
 
-Jika repository GitHub sudah dibuat:
-
-```bash
-git init
-git add .
-git status
-git commit -m "chore: initialize UMKM intelligence project structure"
-git branch -M main
-git remote add origin <URL_REPOSITORY_GITHUB>
-git push -u origin main
+```powershell
+uv run python -m unittest discover -s tests -v
 ```
 
-Jika repository sudah di-clone, tidak perlu menjalankan `git init` atau menambahkan remote lagi. Cukup:
-
-```bash
-git add .
-git commit -m "chore: add project scaffold"
-git push
-```
-
-Sebelum commit, periksa:
-
-```bash
-git status --short
-```
-
-Pastikan `.env`, dokumen internal/sensitif, file database, dan index vector lokal tidak ikut ter-stage.
-
-## 9. Kolaborasi tim
-
-- Buat branch per fitur, misalnya `feature/ingestion`, `feature/rag`, `feature/streamlit-ui`, dan `feature/evaluation`.
-- Sepakati format metadata dan skema chunk sebelum tiap anggota membuat pipeline sendiri.
-- Jangan mengubah nama field metadata tanpa koordinasi.
-- Lakukan integrasi bertahap sejak minggu pertama.
-- Commit perubahan kecil dengan pesan yang menjelaskan pekerjaan.
-
-## 10. Catatan keamanan, data, dan batasan
-
-- Jangan commit API key, credential, `.env`, atau data pribadi pemilik usaha.
-- Pastikan dokumen yang dikumpulkan boleh disimpan dan diproses untuk kebutuhan proyek; cantumkan sumber dan tanggal akses.
-- Jangan menyebut status checklist sebagai “compliant”, “approved”, atau keputusan resmi. Gunakan status seperti `Ready to review`, `Needs preparation`, `Need more information`, `Not assessed`, dan `Verify with authority`.
-- Sistem harus menyertakan sumber untuk klaim regulasi dan mengakui jika evidence tidak cukup.
-- Laporkan jumlah dokumen, chunk, benchmark, serta hasil evaluasi aktual; jangan mengklaim mencapai target jika belum.
-
-## 11. Langkah implementasi berikutnya
-
-1. Sepakati provider LLM, model, embedding, dan Chroma bersama tim.
-2. Implementasikan ingestion dan metadata.
-3. Implementasikan ekstraksi, cleaning, dan chunking.
-4. Bangun vector index dan baseline RAG.
-5. Tambahkan hybrid retrieval/metadata filtering bila baseline stabil.
-6. Integrasikan profil UMKM dan readiness checklist.
-7. Bangun dashboard Streamlit.
-8. Siapkan benchmark, evaluasi, dan dokumentasi batasan.
+Tes mencakup pemetaan domain, filter metadata, BM25, fusi hybrid, pemuatan prompt, validasi sitasi, generate dengan HTTP tiruan, dan alur Streamlit.
